@@ -1,0 +1,412 @@
+[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "Translation": "Auf"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "Translation": "An"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "Translation": "Aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_RECIRCULATION_STARTED",
+    "Translation": "Dosierung Rezi gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_FOLLOW_UP_STARTED",
+    "Translation": "Nachlauf gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_STARTED",
+    "Translation": "Anmischung gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_ALLOWANCE_ACTIVE",
+    "Translation": "Dosierfreigabe erteilt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_WARNING_OUT_ACTIVE",
+    "Translation": "Dosierwarnung Ab"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_EFFLUENT_STARTED",
+    "Translation": "Dosierung Effluent gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_RM_AUTO_ACTIVE",
+    "Translation": "Dosierung RM Auto aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_WATER_STARTED",
+    "Translation": "Dosierung Wasser gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_GPS_ACTIVE",
+    "Translation": "Dosierung GPS Aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_MIXING_STARTED",
+    "Translation": "Anmischung gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_STANDSTILL_ACTIVE",
+    "Translation": "Stillstand aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PUMPING_OUT_ACTIVE",
+    "Translation": "Abpumpen gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_CORN_STARTED",
+    "Translation": "Dosierung Mais gestartet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "Translation": "Zu"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "Translation": "Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "Translation": "Inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_RECIRCULATION_STOPPED",
+    "Translation": "Dosierung Rezi beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_FOLLOW_UP_STOPPED",
+    "Translation": "Nachlauf beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_STOPPED",
+    "Translation": "Anmischung beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_ALLOWANCE_INACTIVE",
+    "Translation": "Dosierfreigabe nicht erteilt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_WARNING_OUT_INACTIVE",
+    "Translation": "Dosierfreigabe erteilt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_EFFLUENT_STOPPED",
+    "Translation": "Dosierung Effluent gestoppt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_RM_AUTO_INACTIVE",
+    "Translation": "Dosierung RM Auto inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_WATER_STOPPED",
+    "Translation": "Dosierung Wasser gestoppt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_GPS_INACTIVE",
+    "Translation": "GPS Inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_MIXING_STOPPED",
+    "Translation": "Anmischung beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_STANDSTILL_INACTIVE",
+    "Translation": "Stillstand inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PUMPING_OUT_INACTIVE",
+    "Translation": "Abpumpen beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_CORN_STOPPED",
+    "Translation": "Dosierung Mais beendet"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Translation": "Ventil"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Translation": "Rührer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_MIXER",
+    "Translation": "Mischer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Translation": "Pumpe"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_SUBSTRATEPUMP",
+    "Translation": "Substratpumpe"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_FAN",
+    "Translation": "Lüfter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Translation": "Förderer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_COMPRESSOR",
+    "Translation": "Kompressor"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_GAS_COMPRESSOR",
+    "Translation": "Gasverdichter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_FLARE",
+    "Translation": "Fackel"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_CRUSHER",
+    "Translation": "Zerkleinerer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_DOOR",
+    "Translation": "Tür"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_TANK",
+    "Translation": "Behälter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Translation": "Gebläse"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_CONDENSATE_SHAFT",
+    "Translation": "Kondensatschacht"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Translation": "Streuwalze"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_RESIDUE_STORAGE",
+    "Translation": "Gärrestsbehälter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Translation": "Fermenter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FAULT_ACTIVE",
+    "Translation": "Störung aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FAULT_INACTIVE",
+    "Translation": "Störung inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_ACTIVE",
+    "Translation": "Quittierung aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_INACTIVE",
+    "Translation": "Quittierung inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_ACTIVE",
+    "Translation": "Fütterungsstop aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_INACTIVE",
+    "Translation": "Fütterungsstop inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "Translation": "Quittiertaster betätigt"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "Translation": "Störung quittiert"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_CLEARANCE_ACTIVE",
+    "Translation": "Freigabe aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_CLEARANCE_INACTIVE",
+    "Translation": "Freigabe inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_ACTIVE",
+    "Translation": "Freigabe umpumpen aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_INACTIVE",
+    "Translation": "Freigabe umpumpen inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "Modul 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Anlage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Plant"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Datum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Date"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Kennzeichen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Designator"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Komponente"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Component"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MESSAGE",
+    "Translation": "Meldung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MESSAGE",
+    "Translation": "Message"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DURATION",
+    "Translation": "Dauer (h)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DURATION",
+    "Translation": "Duration (h)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLC_TOGETHER",
+    "Translation": "SPS: Gemeinsam"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "Translation": "Wartung aktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "Translation": "Wartung inaktiv"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "Translation": "An (Linkslauf)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "Translation": "Aus (Linkslauf)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "Translation": "An (Rechtslauf)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "Translation": "Aus (Rechtslauf)"
+  }
+]

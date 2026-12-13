@@ -1,0 +1,80 @@
+[
+    {
+        "StartWord": 0,
+        "EndWord": 255,
+        "Allowed": false,
+        "Description": "Physical Input Area 1"
+    },
+    {
+        "StartWord": 256,
+        "EndWord": 511,
+        "Allowed": true,
+        "Description": "PFC Out Area"
+    },
+    {
+        "StartWord": 512,
+        "EndWord": 767,
+        "Allowed": false,
+        "Description": "Physical Output Area 1"
+    },
+    {
+        "StartWord": 768,
+        "EndWord": 1023,
+        "Allowed": true,
+        "Description": "PFC In Area"
+    },
+    {
+        "StartWord": 1024,
+        "EndWord": 4095,
+        "Allowed": false,
+        "Description": "Illegal Data Address"
+    },
+    {
+        "StartWord": 4096,
+        "EndWord": 12287,
+        "Allowed": false,
+        "Description": "Configuration Register"
+    },
+    {
+        "StartWord": 12288,
+        "EndWord": 24575,
+        "Allowed": true,
+        "Description": "NOVRAM 24kB (memory words)"
+    },
+    {
+        "StartWord": 24576,
+        "EndWord": 25339,
+        "Allowed": false,
+        "Description": "Physical Input Area 2"
+    },
+    {
+        "StartWord": 25340,
+        "EndWord": 28671,
+        "Allowed": false,
+        "Description": "Illegal Data Address"
+    },
+    {
+        "StartWord": 28672,
+        "EndWord": 29435,
+        "Allowed": false,
+        "Description": "Phyical Output Area 2"
+    },
+    {
+        "StartWord": 29436,
+        "EndWord": 32767,
+        "Allowed": false,
+        "Description": "Illegal Data Address"
+    },
+    {
+        "StartWord": 32768,
+        "EndWord": 36863,
+        "Allowed": false,
+        "Description": "NOVRAM 8kB"
+    },
+    {
+        "StartWord": 36864,
+        "EndWord": 65535,
+        "Allowed": false,
+        "Description": "Illegal Data Address"
+    }
+]

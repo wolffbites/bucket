@@ -1,0 +1,232 @@
+[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGA M1"
+  },
+  {
+    "LanguageIsoCode": "fr-FR",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGP M1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_SLURRY",
+    "Translation": "Gülle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_SLURRY",
+    "Translation": "Slurry"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_RECIRCULATION",
+    "Translation": "Rezirkulat"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_RECIRCULATION",
+    "Translation": "Recirculation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_WATER",
+    "Translation": "Wasser"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_WATER",
+    "Translation": "Water"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_GRAIN",
+    "Translation": "Getreide"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_GRAIN",
+    "Translation": "Grain"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_SOLID",
+    "Translation": "Feststoff"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_SOLID",
+    "Translation": "Solid"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_CORN",
+    "Translation": "Mais"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_CORN",
+    "Translation": "Corn"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_CDD_CORN",
+    "Translation": "HTK / Mais"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_CDD_CORN",
+    "Translation": "CDD / Corn"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_EFFLUENT",
+    "Translation": "Effluent"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_EFFLUENT",
+    "Translation": "Effluent"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUBSTANCE_RECIRCULATION_2",
+    "Translation": "Rezirkulat 2"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUBSTANCE_RECIRCULATION_2",
+    "Translation": "Recirculation 2"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIGESTER",
+    "Translation": "Fermenter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIGESTER",
+    "Translation": "Digester"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_POST_DIGESTER",
+    "Translation": "Gärrestbehälter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_POST_DIGESTER",
+    "Translation": "Post Digester"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MIXING",
+    "Translation": "Anmischung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MIXING",
+    "Translation": "Mixing"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Anlage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Plant"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Datum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Date"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_ACTUAL_AMOUNT",
+    "Translation": "Ist-Menge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_ACTUAL_AMOUNT",
+    "Translation": "Actual amount"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_TARGET_AMOUNT",
+    "Translation": "Soll-Menge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_TARGET_AMOUNT",
+    "Translation": "Target amount"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_UNIT_KG",
+    "Translation": "kg"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_UNIT_KG",
+    "Translation": "kg"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Kennzeichen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Designator"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Komponente"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Component"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_SOURCE",
+    "Translation": "Quelle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_SOURCE",
+    "Translation": "Source"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_TARGET",
+    "Translation": "Ziel"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_TARGET",
+    "Translation": "Target"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TOTAL_AMOUNT",
+    "Translation": "Gesamt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TOTAL_AMOUNT",
+    "Translation": "Total"
+  }
+]

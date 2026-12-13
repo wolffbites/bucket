@@ -1,0 +1,31 @@
+[
+  {
+    "id": "0",
+    "translationId": "TRANS_PLANT_0",
+    "timeZone": "W. Europe Standard Time",
+    "foreColorIdentification": "#1E0034",
+    "backColorIdentification": "#FA9EFA",
+    "emsConnectorIds": [
+      "2dabddac-e8f6-4916-bb1f-6b9bbae15c9c",
+      "393aa5ec-091a-4d33-8022-1677c6cc6d4d"
+    ]
+  },
+  {
+    "id": "1",
+    "translationId": "TRANS_PLANT_1",
+    "timeZone": "W. Europe Standard Time",
+    "foreColorIdentification": "#1E0034",
+    "backColorIdentification": "#FA9EFA",
+    "emsConnectorIds": [
+      "e43d8487-1ff7-4207-a61b-d39265f03e7f",
+      "59b0cf97-eef2-48dd-8639-bf22f534da98",
+      "ff372721-02fe-45af-8b97-9cac346d5b27",
+      "22c8fc11-b721-4189-8b19-084b1ea957a0",
+      "2dfc5d68-cede-4295-9a71-8877a35040ae",
+      "02b1f699-83af-4a93-9203-621fa8bd63c4",
+      "11e3bb95-a9ca-4d33-9945-aa016da4d464",
+      "4b601aac-dfb7-47b6-94f4-351624081289",
+      "53634d8e-5df9-46b5-84af-34aa9c8b9cbd"
+    ]
+  }
+]

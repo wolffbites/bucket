@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataFrame Anzeige</title>
+    <style>
+        .data {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .data th, .data td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+        .data th {
+            position: sticky;
+            top: 0;
+            background-color: #f1f1f1;
+            z-index: 10;
+        }
+        .fixed-row {
+            background-color: #d1e7dd;
+        }
+        .search-bar {
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .search-input {
+            width: 200px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>DataFrame Anzeige</h1>
+
+<!-- Suchleiste für die gesamte Tabelle -->
+<div class="search-bar">
+    <input type="text" id="search-input" class="search-input" placeholder="Suchen...">
+</div>
+
+<!-- Tabelle mit fixierten Zeilen -->
+<div>
+    <table class="data" id="data-table">
+        <thead>
+            <tr>
+                <th>Fixieren</th>
+                {% for title in titles %}
+                    <th>{{ title }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in tables[0].split('<tr>')[1:] %}
+                <tr>
+                    <td><input type="checkbox" class="row-checkbox"></td>
+                    {{ row|safe }}
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<script>
+    const checkboxes = document.querySelectorAll('.row-checkbox');
+    const rows = document.querySelectorAll('#data-table tbody tr');
+    const tableBody = document.querySelector('#data-table tbody');
+    let fixedRows = []; // Hier werden die fixierten Zeilen gespeichert
+    let fixedRowsCount = 0; // Zähler für die Anzahl der fixierten Zeilen
+
+    // Funktion, um Zeilen zu fixieren
+    checkboxes.forEach(checkbox => {
+    checkbox.addEventListener('change', function() {
+        const row = this.closest('tr');
+        const rowIndex = Array.from(rows).indexOf(row); // Finde den Index der Zeile
+
+        if (this.checked) {
+            // Fixiere die Zeile
+            row.classList.add('fixed-row');
+            row.style.position = 'sticky';
+            row.style.top = `${(fixedRowsCount + 1) * row.offsetHeight}px`; // Hier wird die Verschiebung auf Index 1 angepasst
+
+            // Zeile zu den fixierten Zeilen hinzufügen
+            fixedRows.push(row);
+            fixedRowsCount++;
+        } else {
+            // Entferne die Fixierung
+            row.classList.remove('fixed-row');
+            row.style.position = ''; // Normale Position
+            row.style.top = '';
+
+            // Entferne Zeile aus den fixierten Zeilen
+            fixedRows = fixedRows.filter(fixedRow => fixedRow !== row);
+            fixedRowsCount--;
+        }
+
+        // Aktuellen Zustand der Tabelle neu ordnen
+        rearrangeTable();
+    });
+});
+
+
+    // Funktion, um die Tabelle neu anzuordnen
+    function rearrangeTable() {
+        // Alle fixierten Zeilen zuerst in den DOM einfügen
+        fixedRows.forEach(fixedRow => {
+            if (!fixedRow.parentNode) {
+                tableBody.insertBefore(fixedRow, tableBody.firstChild);
+            }
+        });
+
+        // Alle nicht fixierten Zeilen nach den fixierten Zeilen anzeigen
+        rows.forEach(row => {
+            if (!row.classList.contains('fixed-row')) {
+                tableBody.appendChild(row);
+            }
+        });
+    }
+
+    // Suchfunktion für die gesamte Tabelle
+    document.getElementById('search-input').addEventListener('input', function() {
+        const searchTerm = this.value.toLowerCase();
+
+        // Iteriere über alle Zeilen der Tabelle
+        rows.forEach(row => {
+            const isFixedRow = row.classList.contains('fixed-row');
+            const cells = row.getElementsByTagName('td');
+            let rowContainsSearchTerm = false;
+
+            // Wenn es eine fixierte Zeile ist, überspringe die Suche
+            if (isFixedRow) {
+                row.style.display = ''; // Fixierte Zeilen immer anzeigen
+                return;
+            }
+
+            // Durchlaufe alle Zellen der Zeile und überprüfe, ob sie den Suchbegriff enthalten
+            for (let i = 0; i < cells.length; i++) {
+                const cellText = cells[i].textContent.toLowerCase();
+                if (cellText.includes(searchTerm)) {
+                    rowContainsSearchTerm = true;
+                    break;
+                }
+            }
+
+            // Zeige die Zeile oder verstecke sie basierend auf dem Suchbegriff
+            if (rowContainsSearchTerm) {
+                row.style.display = '';
+            } else {
+                row.style.display = 'none';
+            }
+        });
+    });
+
+    
+
+
+</script>
+
+</body>
+</html>

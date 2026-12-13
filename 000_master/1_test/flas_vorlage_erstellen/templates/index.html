@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Interaktive DataFrame Tabelle</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.11.5/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.11.5/js/dataTables.editor.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.11.5/css/jquery.dataTables.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Interaktive DataFrame Tabelle</h1>
+    <table id="dataframe" class="display">
+        <thead>
+            <tr>
+                {% for col in columns %}
+                <th>{{ col }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                {% for col in columns %}
+                <td contenteditable="true">{{ row[col] }}</td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <button id="saveBtn">Änderungen speichern</button>
+
+    <script>
+        $(document).ready(function () {
+            var table = $('#dataframe').DataTable({
+                paging: true,
+                searching: true,
+                ordering: true
+            });
+
+            $('#saveBtn').click(function () {
+                var data = [];
+                $('#dataframe tbody tr').each(function () {
+                    var row = {};
+                    $(this).find('td').each(function (index) {
+                        var colName = columns[index];
+
+                        row[colName] = $(this).text();
+                    });
+                    data.push(row);
+                });
+
+                $.ajax({
+                    url: "/update",
+                    type: "POST",
+                    contentType: "application/json",
+                    data: JSON.stringify({ data: data }),
+                    success: function (response) {
+                        alert("Daten erfolgreich gespeichert!");
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

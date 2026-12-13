@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordner auswählen</title>
+</head>
+<body>
+
+    <h1>Wähle einen Ordner</h1>
+    
+    <input type="file" id="folderInput" webkitdirectory mozdirectory />
+    <button onclick="submitFolder()">Ordner auswählen</button>
+
+    <div id="message"></div>
+
+    <script>
+        function submitFolder() {
+            const folderInput = document.getElementById('folderInput');
+            const folderPath = folderInput.files[0].webkitRelativePath.split('/')[0]; // Extrahiert den Ordnernamen
+
+            if (folderPath) {
+                fetch('/upload', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: `folderPath=${encodeURIComponent(folderPath)}`
+                })
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('message').textContent = data.message;
+                })
+                .catch(error => {
+                    document.getElementById('message').textContent = 'Fehler beim Senden der Daten!';
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+﻿{
+  "ContentItems": [
+    {
+      "Href": "/visualization",
+      "Icon": "pi-visibility",
+      "TranslationKey": "TRANS_VISUALIZATION",
+      "Description": "Visualisierung",
+      "ShowStatusBarItemsFromParent": false,
+      "RedirectTo": "/visualization/control-center/overview",
+      "Roles": [],
+      "SubItems": [
+        {
+          "Href": "/visualization/control-center",
+          "Icon": "pi-factory",
+          "TranslationKey": "TRANS_PLANT_0",
+          "Description": "",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/visualization/control-center/overview",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/visualization/control-center/overview",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_OVERVIEW",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        },
+        {
+          "Href": "/visualization/bgp-m1",
+          "Icon": "pi-factory",
+          "TranslationKey": "TRANS_PLANT_1",
+          "Description": "",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/visualization/bgp-m1/mixing",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/visualization/bgp-m1/mixing",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_MIXING",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/visualization/bgp-m1/digester",
+              "Icon": "pi-factory",
+              "TranslationKey": "Fermenter",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/visualization/bgp-m1/residue-storage",
+              "Icon": "pi-factory",
+              "TranslationKey": "Gärrestbehälter",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/visualization/bgp-m1/gas-processing",
+              "Icon": "pi-factory",
+              "TranslationKey": "Gasverarbeitung",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/visualization/bgp-m1/digester-circulation",
+              "Icon": "pi-factory",
+              "TranslationKey": "Umwälzung",
+              "Description": "",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        }
+      ],
+      "StatusBarItems": []
+    },
+    {
+      "Href": "/protocols",
+      "Icon": "pi-protocols",
+      "TranslationKey": "TRANS_PROTOCOLS",
+      "Description": "Protokolle",
+      "ShowStatusBarItemsFromParent": false,
+      "RedirectTo": "/protocols/dailyoverview",
+      "Roles": [],
+      "SubItems": [
+        {
+          "Href": "/protocols/dailyoverview/dummy",
+          "Icon": "pi-protocols-dailyoverview",
+          "TranslationKey": "TRANS_DAILY_OVERVIEWS",
+          "Description": "Tagesübersichten",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/protocols/dailyoverview",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/protocols/dailyoverview",
+              "Icon": "pi-all",
+              "TranslationKey": "TRANS_ALL",
+              "Description": "Alle",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/protocols/dailyoverview/1",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_PLANT_1",
+              "Description": "Guestrow Modul 1",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        },
+        {
+          "Href": "/protocols/feeding/dummy",
+          "Icon": "pi-protocols-feeding",
+          "TranslationKey": "TRANS_FEEDINGS",
+          "Description": "Fütterungen",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/protocols/feeding",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/protocols/feeding",
+              "Icon": "pi-all",
+              "TranslationKey": "TRANS_ALL",
+              "Description": "Alle",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/protocols/feeding/1",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_PLANT_1",
+              "Description": "Guestrow Modul 1",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        },
+        {
+          "Href": "/protocols/counterreading/dummy",
+          "Icon": "pi-protocols-counterreading",
+          "TranslationKey": "TRANS_COUNTER_READINGS",
+          "Description": "Zählerstände",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/protocols/counterreading",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/protocols/counterreading",
+              "Icon": "pi-all",
+              "TranslationKey": "TRANS_ALL",
+              "Description": "Alle",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/protocols/counterreading/1",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_PLANT_1",
+              "Description": "Guestrow Modul 1",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        },
+        {
+          "Href": "/protocols/errormessage/dummy",
+          "Icon": "pi-protocols-errormessage",
+          "TranslationKey": "TRANS_ERROR_MESSAGES",
+          "Description": "Betriebsdaten",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/protocols/errormessage",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/protocols/errormessage",
+              "Icon": "pi-all",
+              "TranslationKey": "TRANS_ALL",
+              "Description": "Alle",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/protocols/errormessage/1",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_PLANT_1",
+              "Description": "Biogasanlage 1",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        },
+        {
+          "Href": "/protocols/operatingdata/dummy",
+          "Icon": "pi-protocols-operatingdata",
+          "TranslationKey": "TRANS_OPERATING_DATA",
+          "Description": "Betriebsdaten",
+          "ShowStatusBarItemsFromParent": false,
+          "RedirectTo": "/protocols/operatingdata",
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": [
+            {
+              "Href": "/protocols/operatingdata",
+              "Icon": "pi-all",
+              "TranslationKey": "TRANS_ALL",
+              "Description": "Alle",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            },
+            {
+              "Href": "/protocols/operatingdata/1",
+              "Icon": "pi-factory",
+              "TranslationKey": "TRANS_PLANT_1",
+              "Description": "Biogasanlage 1",
+              "ShowStatusBarItemsFromParent": true,
+              "Roles": [],
+              "SubItems": [],
+              "StatusBarItems": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Href": "/measurementdata",
+      "Icon": "pi-equalizer",
+      "TranslationKey": "TRANS_MEASUREMENTDATA",
+      "Description": "Messdaten",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": []
+    },
+    {
+      "Href": "/configuration/plantparameter",
+      "Icon": "pi-plant-parameter",
+      "TranslationKey": "TRANS_PLANT_PARAMETER",
+      "Description": "Plant Parameter",
+      "ShowStatusBarItemsFromParent": false,
+      "RedirectTo": "/configuration/plantparameter/1",
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": [
+        {
+          "Href": "/configuration/plantparameter/1",
+          "Icon": "pi-factory",
+          "TranslationKey": "TRANS_PLANT_1",
+          "Description": "",
+          "ShowStatusBarItemsFromParent": true,
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": []
+        }
+      ]
+    },
+    {
+      "Href": "/configuration",
+      "RedirectTo": "/configuration/connectors",
+      "Icon": "pi-folder-managed",
+      "TranslationKey": "TRANS_CONFIGURATION",
+      "Description": "Konfiguration",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [
+        {
+          "Href": "/configuration/datamonitor",
+          "Icon": "pi-account-tree",
+          "TranslationKey": "TRANS_DATA_MONITOR",
+          "Description": "Datenmonitor",
+          "ShowStatusBarItemsFromParent": false,
+          "Roles": ["ProjectEngineer"],
+          "SubItems": [],
+          "StatusBarItems": []
+        },
+        {
+          "Href": "/configuration/connectors",
+          "Icon": "pi-lan",
+          "TranslationKey": "TRANS_CONNECTORS",
+          "Description": "Konnektoren",
+          "ShowStatusBarItemsFromParent": false,
+          "Roles": [],
+          "SubItems": [],
+          "StatusBarItems": []
+        },
+        {
+          "Href": "/configuration/plantimport",
+          "Icon": "pi-publish",
+          "TranslationKey": "TRANS_PLANT_IMPORT",
+          "Description": "Anlagenimport",
+          "ShowStatusBarItemsFromParent": false,
+          "Roles": [ "ProjectEngineer" ],
+          "SubItems": [],
+          "StatusBarItems": []
+        },
+        {
+          "Href": "/configuration/projecting",
+          "Icon": "pi-settings",
+          "TranslationKey": "TRANS_PROJECTING",
+          "Description": "Projektierung",
+          "ShowStatusBarItemsFromParent": false,
+          "Roles": [ "ProjectEngineer" ],
+          "SubItems": [],
+          "StatusBarItems": []
+        }
+      ],
+      "StatusBarItems": []
+    },
+    {
+      "Href": "/usermanagement/false",
+      "Icon": "pi-person",
+      "TranslationKey": "TRANS_EXIT_PRJECT_ENGINEER",
+      "Description": "Not ProjectEngineer",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [ "ProjectEngineer" ],
+      "SubItems": [],
+      "StatusBarItems": []
+    },
+
+    {
+      "Href": "/demo",
+      "Icon": "pi-restore",
+      "TranslationKey": "Demo-Neustart",
+      "Description": "Demo",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": []
+    }
+  ],
+  "FooterItems": [
+    {
+      "Href": "/about",
+      "Icon": "",
+      "TranslationKey": "TRANS_LEGAL_ABOUT",
+      "Description": "Über",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": []
+    },
+    {
+      "Href": "/imprint",
+      "Icon": "",
+      "TranslationKey": "TRANS_LEGAL_IMPRINT",
+      "Description": "Impressum",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": []
+    },
+    {
+      "Href": "/privacy",
+      "Icon": "",
+      "TranslationKey": "TRANS_LEGAL_PRIVACY",
+      "Description": "Datenschutz",
+      "ShowStatusBarItemsFromParent": false,
+      "Roles": [],
+      "SubItems": [],
+      "StatusBarItems": []
+    }
+  ]
+}

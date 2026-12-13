@@ -1,0 +1,2098 @@
+{
+  "id": "Diagrams/control-center/overview.json",
+  "version": "0.1",
+  "components": [
+    {
+      "instanceId": "ca7e2183-27a8-4371-a7d1-422ea50b1cdc",
+      "canvas": {
+        "posX": -600.0,
+        "posY": -500.0,
+        "width": 600.0,
+        "height": 1200.0,
+        "zIndex": -2,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": true,
+        "isTransparent": false
+      }
+    },
+    {
+      "instanceId": "18bb8f92-cf0c-4e39-b330-c84c1a626d11",
+      "canvas": {
+        "posX": -1470.0,
+        "posY": -947.5,
+        "width": 740.0000000000001,
+        "height": 135.0,
+        "zIndex": -1,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": true,
+        "isTransparent": false
+      }
+    },
+    {
+      "instanceId": "5fa70677-5254-49a6-9ac9-86aec482cb5d",
+      "canvas": {
+        "posX": -1475.0,
+        "posY": -1080.0,
+        "width": 250.0,
+        "height": 40.0,
+        "zIndex": 219,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "BGEA",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "1011a816-c3e4-476d-98ba-09be2ebdcee0",
+      "canvas": {
+        "posX": -1560.0,
+        "posY": -988.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 220,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "inactive-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.xBGEA_Bereit"
+        }
+      }
+    },
+    {
+      "instanceId": "68164476-02aa-46a8-aca6-0dc46bf31806",
+      "canvas": {
+        "posX": -1685.0,
+        "posY": -989.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 221,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Einspeisebereit",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "d84bbf42-bc78-4fc8-ba9e-e43bc76ee981",
+      "canvas": {
+        "posX": -1685.0,
+        "posY": -948.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 222,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Betrieb",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "99547581-68ea-43c1-90f8-26071a27e9a3",
+      "canvas": {
+        "posX": -1560.0,
+        "posY": -948.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 223,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "active-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.xBGEA_Betrieb"
+        }
+      }
+    },
+    {
+      "instanceId": "deeb9f90-f005-4661-9bbf-e75a7fd69733",
+      "canvas": {
+        "posX": -1684.0,
+        "posY": -905.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 224,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "GAA Bereit",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "6946ac0d-a2b2-42b5-961a-abba57643327",
+      "canvas": {
+        "posX": -1559.0,
+        "posY": -909.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 225,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "inactive-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Nach_Ontras.xBGAA_Bereit"
+        }
+      }
+    },
+    {
+      "instanceId": "eb3d492e-63b2-48a4-9281-e07fb8ea22f6",
+      "canvas": {
+        "posX": -1251.0,
+        "posY": -988.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 226,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "inactive-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.xBGEA_NotAus"
+        }
+      }
+    },
+    {
+      "instanceId": "d661bc84-1778-4a2f-844a-9cec17dfae65",
+      "canvas": {
+        "posX": -1376.0,
+        "posY": -989.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 227,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "NOT-Aus",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "ae5c99ef-d769-4ce9-8e25-235e502f3c6d",
+      "canvas": {
+        "posX": -1376.0,
+        "posY": -948.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 228,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Gas-Alarm",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "9b4f962a-7b0b-435f-bf4a-36cdb9f47fc4",
+      "canvas": {
+        "posX": -1251.0,
+        "posY": -948.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 229,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "inactive-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.xBGEA_Gasalarm"
+        }
+      }
+    },
+    {
+      "instanceId": "d0739206-6be8-46ec-b70b-b9f7f29a82de",
+      "canvas": {
+        "posX": -1375.0,
+        "posY": -905.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 230,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Brand-Alarm",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "0eb4bd84-6e71-4452-bf2d-0acb0b36e438",
+      "canvas": {
+        "posX": -1250.0,
+        "posY": -909.0,
+        "width": 20.0,
+        "height": 20.0,
+        "zIndex": 231,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "inactive-green",
+        "inactiveColor": "gray",
+        "emsItemNames": {
+          "ActiveEmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.xBGEA_Brandalarm"
+        }
+      }
+    },
+    {
+      "instanceId": "638c4d71-1c21-4e59-b7e9-55e63846729b",
+      "canvas": {
+        "posX": -1805.0,
+        "posY": -811.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 232,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Gas-Temperatur",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "e252127c-d636-474f-a1b4-a4b3b7d44f43",
+      "canvas": {
+        "posX": -1630.0,
+        "posY": -812.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 234,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Temperatur"
+        }
+      }
+    },
+    {
+      "instanceId": "845b425c-6799-4071-987d-692ed22431e4",
+      "canvas": {
+        "posX": -1805.0,
+        "posY": -771.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 235,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Eingangsdruck",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "874338d9-ae5e-4e4a-a4d0-48e0ef269ac8",
+      "canvas": {
+        "posX": -1629.0,
+        "posY": -772.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 236,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Druck"
+        }
+      }
+    },
+    {
+      "instanceId": "d2b4ef1c-4d79-4dce-b44d-1a2f0dbae19b",
+      "canvas": {
+        "posX": -1804.0,
+        "posY": -729.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 237,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Taupunkt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "8ca60b23-ea05-4624-b271-f241343319df",
+      "canvas": {
+        "posX": -1629.0,
+        "posY": -732.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 238,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Feuchte"
+        }
+      }
+    },
+    {
+      "instanceId": "5c4a7f6a-69fe-4c6b-bb42-8a4747cd1aa1",
+      "canvas": {
+        "posX": -1804.0,
+        "posY": -689.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 239,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Brennwert",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "7489a635-c2b7-4abe-b4d9-a365d0dfa843",
+      "canvas": {
+        "posX": -1628.0,
+        "posY": -693.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 240,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "kWh/m3",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Brennwert"
+        }
+      }
+    },
+    {
+      "instanceId": "6243214a-885d-4783-bb71-737a7d75a248",
+      "canvas": {
+        "posX": -1402.0,
+        "posY": -811.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 241,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "CH4-Gehalt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "3575e497-6036-4bac-ab80-92c7c246968f",
+      "canvas": {
+        "posX": -1227.0,
+        "posY": -812.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 242,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Methangehalt"
+        }
+      }
+    },
+    {
+      "instanceId": "78851f4b-91de-435f-9834-b6f6f28b96f5",
+      "canvas": {
+        "posX": -1402.0,
+        "posY": -771.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 243,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "H2S-Gehalt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "04522429-61d2-488f-8d69-af12318b7a12",
+      "canvas": {
+        "posX": -1226.0,
+        "posY": -772.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 244,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "ppm",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "3e2734e3-7545-4c1d-a6bd-7c4bb2d754bd",
+      "canvas": {
+        "posX": -1402.0,
+        "posY": -731.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 245,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "O2-Gehalt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "adbe1827-549f-466a-8ec1-7ee5b4c62abb",
+      "canvas": {
+        "posX": -1402.0,
+        "posY": -691.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 246,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "H2-Gehalt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "6f58b824-fab6-444c-a925-0c5f070d76bd",
+      "canvas": {
+        "posX": -1226.0,
+        "posY": -692.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 247,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "1f1ef992-75ee-455e-be8d-518fc8087bc5",
+      "canvas": {
+        "posX": -1227.0,
+        "posY": -732.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 248,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_O2"
+        }
+      }
+    },
+    {
+      "instanceId": "06fdd441-bcfa-46bf-92c6-2e48584cd514",
+      "canvas": {
+        "posX": -1226.0,
+        "posY": -653.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 249,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "7559f10a-644d-44ef-bc21-05576978a20e",
+      "canvas": {
+        "posX": -1402.0,
+        "posY": -652.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 250,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "CO2-Gehalt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "853724c5-d3c5-4ced-a786-11fc127ba160",
+      "canvas": {
+        "posX": -1630.0,
+        "posY": -652.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 251,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "m3/h",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Durchfluss"
+        }
+      }
+    },
+    {
+      "instanceId": "adc8ace8-b1b5-4bef-8e32-6a233464ac6c",
+      "canvas": {
+        "posX": -1806.0,
+        "posY": -651.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 252,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Durchfluss",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "57f1d81c-2d9c-4ac2-aea7-104a40989bdd",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -983.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 253,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Kompressor Drehzahl",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "971ebd9c-c9cd-43dd-8c24-52c079602239",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -987.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 254,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "U/min",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.DB_Daten_FLOTECH_Linie_E.CompressorSpeed.Actual"
+        }
+      }
+    },
+    {
+      "instanceId": "d8dd6b22-c13c-4437-a478-3ef28823cf1a",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -943.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 255,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Wasserpumpe Drehzahl",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "b17b0752-1f86-4df7-937c-f6c64b07955f",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -947.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 256,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "U/min",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "b13efb89-3911-412f-bc71-eddc836bd4b4",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -903.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 257,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "AIT02 Wobbe",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "7f90dc96-f167-43a9-a9f0-6108325621f8",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -863.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 258,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "AIT04 Taupunkt",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "7fd5a3cd-d2b9-4b02-a98d-a5c6f5882f10",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -867.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 259,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "5fa57207-1460-43fb-8b9d-ef8c569ae1c4",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -907.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 260,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "kWh/m3",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_O2"
+        }
+      }
+    },
+    {
+      "instanceId": "ba1145a3-26e8-44cd-aae6-1a9b1c06cc1a",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -828.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 261,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": " ",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "bea3e1d3-d388-4cdd-aab9-73a2bc7dcf30",
+      "canvas": {
+        "posX": -759.0,
+        "posY": -824.0,
+        "width": 280.0,
+        "height": 22.0,
+        "zIndex": 262,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Faktor Wasservolumenstrom",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "3ba1b21d-d612-4879-9e97-d3cd4487a54f",
+      "canvas": {
+        "posX": -765.0,
+        "posY": -784.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 263,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "LIT08 ScrubFüllstand",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "bd635683-c9cb-4828-9af3-e866228867cf",
+      "canvas": {
+        "posX": -530.0,
+        "posY": -788.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 264,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "mm",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Methangehalt"
+        }
+      }
+    },
+    {
+      "instanceId": "5560d50b-a8aa-4440-ac88-6bbd158cebbd",
+      "canvas": {
+        "posX": -765.0,
+        "posY": -744.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 265,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "LIT07 StripFüllstand",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "4710f93c-fdec-4da3-ba86-af249f64dc54",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -748.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 266,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "mm",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "9aecaed3-9cad-4c64-8136-572278a28a68",
+      "canvas": {
+        "posX": -765.0,
+        "posY": -704.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 267,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "LIT09 FlashFüllstand",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "f0898b36-3cca-47fa-82b0-45e6086ed46a",
+      "canvas": {
+        "posX": -530.0,
+        "posY": -708.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 270,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "mm",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_O2"
+        }
+      }
+    },
+    {
+      "instanceId": "0bbd9328-4af7-436d-b776-546c4116053b",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -629.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 271,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "4f638c13-edb4-40b7-9d7d-405148e040ea",
+      "canvas": {
+        "posX": -760.0,
+        "posY": -625.0,
+        "width": 280.0,
+        "height": 22.0,
+        "zIndex": 272,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Leistung Wasserpumpe",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "9e856ed6-0cdc-4489-b3b2-ae0f9af58257",
+      "canvas": {
+        "posX": -763.0,
+        "posY": -584.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 273,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Wasservolumenstrom",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "c59a1449-fa31-4e2c-bc07-9e88a1cfdc58",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -588.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 274,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "l/min",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Methangehalt"
+        }
+      }
+    },
+    {
+      "instanceId": "23db1bab-6061-4c2d-93d0-16875ba259c2",
+      "canvas": {
+        "posX": -763.0,
+        "posY": -544.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 275,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT 01",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "7252f62d-3680-4f17-b928-184c7d3a97dc",
+      "canvas": {
+        "posX": -527.0,
+        "posY": -548.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 276,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "4cfc4e8d-746d-4e6c-8b28-fcb05b607950",
+      "canvas": {
+        "posX": -763.0,
+        "posY": -504.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 277,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT 02",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "73fb1a06-796f-445d-abc7-296f3ebc2f27",
+      "canvas": {
+        "posX": -763.0,
+        "posY": -464.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 278,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT03",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "97aa96c3-8bce-42ec-8858-6e8a7bb85fcf",
+      "canvas": {
+        "posX": -527.0,
+        "posY": -468.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 279,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "cef1c83f-45a2-4f9a-9845-def5fe8fde21",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -508.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 280,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_O2"
+        }
+      }
+    },
+    {
+      "instanceId": "e6b0911c-c3a8-48cb-9a77-e0ff364fbcd6",
+      "canvas": {
+        "posX": -527.0,
+        "posY": -429.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 281,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "517d271d-9ea0-4474-8dca-f4eaf2283a75",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -425.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 282,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT04",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "eed2de5b-dba8-48ce-98c5-74b89aa27fab",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -385.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 283,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT05",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "29d975c6-4e09-4bbc-8b2e-7beae5922203",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -389.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 284,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Methangehalt"
+        }
+      }
+    },
+    {
+      "instanceId": "b6f970d0-3b83-4b56-bb16-5f48c1a51446",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -345.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 285,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "PIT10",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "9f79600c-ac6c-4e5d-9545-e7ee377a641c",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -349.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 286,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "c75d9095-b792-42fa-b951-80da453c8bf0",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -305.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 287,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Delta p",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "90bed168-9bff-4bd7-a547-f89520ec8174",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -265.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 288,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "TIT 01",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "4f9ae3ec-bbff-44f0-ad4f-e461bf511153",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -269.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 289,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "c8be215a-b85a-4939-9c41-5dde0ab9f0c1",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -309.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 290,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.DB_Daten_FLOTECH_Linie_E.CompressorPressure.ActualStage1DiffPress"
+        }
+      }
+    },
+    {
+      "instanceId": "ef72f09c-bdf7-4679-b216-968910b4b3db",
+      "canvas": {
+        "posX": -528.0,
+        "posY": -230.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 291,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "18cd80f1-9e08-4bf4-81f3-aad99e694fab",
+      "canvas": {
+        "posX": -764.0,
+        "posY": -226.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 292,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "TIT 03",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "a2fd9b3e-2ec4-4662-ab46-d14ffc9fa4e0",
+      "canvas": {
+        "posX": -765.0,
+        "posY": -184.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 293,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "TIT05",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "37f88a63-17cd-402f-8306-311e5e0da7d9",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -188.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 294,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "2fad2fa0-e45c-4727-be65-04b3925d7c1b",
+      "canvas": {
+        "posX": -529.0,
+        "posY": -149.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 295,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "e50281b9-dfd2-484c-b067-a3513d82a3a9",
+      "canvas": {
+        "posX": -766.0,
+        "posY": -145.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 296,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "TIT06",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "280796a4-0269-4e91-93c6-ebfb4b6088a1",
+      "canvas": {
+        "posX": -766.0,
+        "posY": -105.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 297,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "TIT601",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "61972a2f-37cb-48b9-b525-ab1d3c118dcb",
+      "canvas": {
+        "posX": -531.0,
+        "posY": -109.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 298,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_Methangehalt"
+        }
+      }
+    },
+    {
+      "instanceId": "fb125616-6b2e-4ef3-9568-9b5dc893606c",
+      "canvas": {
+        "posX": -766.0,
+        "posY": -65.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 299,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Wasservolumen Ges.",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "a0badb00-cb7f-445c-8bf2-83df1b97f869",
+      "canvas": {
+        "posX": -530.0,
+        "posY": -69.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 300,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "m3",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2S"
+        }
+      }
+    },
+    {
+      "instanceId": "891bedf9-9f34-4e53-9d75-416c142b7198",
+      "canvas": {
+        "posX": -766.0,
+        "posY": -25.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 301,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "YV 06",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "0283bf00-8ff7-45a3-87f0-8a1e9358c2c3",
+      "canvas": {
+        "posX": -766.0,
+        "posY": 15.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 302,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "YV14",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "639f8eb4-c896-44a1-8e97-c1f16265a4cf",
+      "canvas": {
+        "posX": -530.0,
+        "posY": 10.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 303,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_H2"
+        }
+      }
+    },
+    {
+      "instanceId": "14f3caab-6604-4aa0-be64-8ebe5a25c202",
+      "canvas": {
+        "posX": -531.0,
+        "posY": -29.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 304,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_O2"
+        }
+      }
+    },
+    {
+      "instanceId": "533dfd26-b5e3-4878-a593-7ecc1bbe9204",
+      "canvas": {
+        "posX": -530.0,
+        "posY": 49.5,
+        "width": 140.0,
+        "height": 25.0,
+        "zIndex": 305,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 2,
+        "unitWidth": 5,
+        "emsItemNames": {
+          "EmsItemName": "Spinne_Siemens_SPS.Daten_Von_Ontras.rBGEA_CO2"
+        }
+      }
+    },
+    {
+      "instanceId": "abb63c47-63a9-4e0c-88d0-f1c0c4d0d275",
+      "canvas": {
+        "posX": -766.0,
+        "posY": 54.0,
+        "width": 190.0,
+        "height": 22.0,
+        "zIndex": 306,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "YV15",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "9bf32673-423c-47f1-9ade-715a77a8e652",
+      "canvas": {
+        "posX": -595.0,
+        "posY": -1063.0,
+        "width": 250.0,
+        "height": 40.0,
+        "zIndex": 307,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Line E",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "",
+        "verticalAlign": "",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    }
+  ]
+}

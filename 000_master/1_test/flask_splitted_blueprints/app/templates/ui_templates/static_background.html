@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    body {
+        background-image: url("{{ url_for('static', filename='background/wolf.jpg') }}");
+        background-size: cover; /* Deckt den gesamten Hintergrund ab */
+        /*background-position: center;  Zentriert das Bild am oberen rand des Fensters */
+    }
+</style>
+
+{% endblock %}

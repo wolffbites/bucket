@@ -1,0 +1,150 @@
+[
+ {
+    "comment": "BGA M1 Anmischung A",
+    "sourceTranslationId": "TRANS_MIXING_SOURCE_TEST",
+    "sourceReferenceDesignator": "A_B1601",
+    "emsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Stillstand",
+    "emsActualAmount": "BGA.M1.Anlage_A.VQ_A_B1601_Ist_Kompo",
+    "emsTargetAmount": "BGA.M1.Anlage_A.VQ_A_B1601_Soll_Kompo",
+    "target": 1,
+    "emsActiveComponent": "BGA.M1.Anlage_A.A_B1601.RunCompo",
+    "componentConversionType": "array",
+    "components": [
+      {
+        "index": 1,
+        "translationId": "TRANS_SUBSTANCE_RECIRCULATION_A_TEST"
+      },
+      {
+        "index": 2,
+        "translationId": "TRANS_SUBSTANCE_WATER"
+      },
+      {
+        "index": 4,
+        "translationId": "TRANS_SUBSTANCE_CDD_CORN"
+      },
+      {
+        "index": 7,
+        "translationId": "TRANS_SUBSTANCE_EFFLUENT"
+      }
+    ],
+    "targets": [
+      {
+        "index": 1,
+        "referenceDesignator": "A_B2101",
+        "translationId": "TRANS_DIGESTER"
+      }
+    ],
+    "processTriggerFirst": true
+  },
+ {
+    "comment": "BGA M1 Anmischung B",
+    "sourceTranslationId": "TRANS_MIXING",
+    "sourceReferenceDesignator": "B_B1601",
+    "emsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Stillstand",
+    "emsActualAmount": "BGA.M1.Anlage_B.VQ_B_B1601_Ist_Kompo",
+    "emsTargetAmount": "BGA.M1.Anlage_B.VQ_B_B1601_Soll_Kompo",
+    "target": 1,
+    "emsActiveComponent": "BGA.M1.Anlage_B.B_B1601.RunCompo",
+    "componentConversionType": "array",
+    "components": [
+      {
+        "index": 1,
+        "translationId": "TRANS_SUBSTANCE_RECIRCULATION"
+      },
+      {
+        "index": 2,
+        "translationId": "TRANS_SUBSTANCE_WATER_B_TEST"
+      },
+      {
+        "index": 6,
+        "translationId": "TRANS_SUBSTANCE_CDD_CORN"
+      },
+      {
+        "index": 7,
+        "translationId": "TRANS_SUBSTANCE_EFFLUENT"
+      }
+    ],
+    "targets": [
+      {
+        "index": 1,
+        "referenceDesignator": "A_B2101",
+        "translationId": "TRANS_DIGESTER_TARGET_TEST"
+      }
+    ],
+    "processTriggerFirst": true
+  },
+ {
+    "comment": "BGA M1 Anmischung C",
+    "sourceTranslationId": "TRANS_MIXING",
+    "sourceReferenceDesignator": "C_B1601",
+    "emsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Stillstand",
+    "emsActualAmount": "BGA.M1.Anlage_C.VQ_C_B1601_Ist_Kompo",
+    "emsTargetAmount": "BGA.M1.Anlage_C.VQ_C_B1601_Soll_Kompo",
+    "target": 1,
+    "emsActiveComponent": "BGA.M1.Anlage_C.C_B1601.RunCompo",
+    "componentConversionType": "array",
+    "components": [
+      {
+        "index": 1,
+        "translationId": "TRANS_SUBSTANCE_RECIRCULATION"
+      },
+      {
+        "index": 2,
+        "translationId": "TRANS_SUBSTANCE_WATER"
+      },
+      {
+        "index": 4,
+        "translationId": "TRANS_SUBSTANCE_CDD_CORN_C_TEST"
+      },
+      {
+        "index": 7,
+        "translationId": "TRANS_SUBSTANCE_EFFLUENT"
+      }
+    ],
+    "targets": [
+      {
+        "index": 1,
+        "referenceDesignator": "D_B2101",
+        "translationId": "TRANS_DIGESTER"
+      }
+    ],
+    "processTriggerFirst": true
+  },
+ {
+    "comment": "BGA M1 Anmischung D",
+    "sourceTranslationId": "TRANS_MIXING",
+    "sourceReferenceDesignator": "D_B1601",
+    "emsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Stillstand",
+    "emsActualAmount": "BGA.M1.Anlage_D.VQ_D_B1601_Ist_Kompo",
+    "emsTargetAmount": "BGA.M1.Anlage_D.VQ_D_B1601_Soll_Kompo",
+    "target": 1,
+    "emsActiveComponent": "BGA.M1.Anlage_D.D_B1601.RunCompo",
+    "componentConversionType": "array",
+    "components": [
+      {
+        "index": 1,
+        "translationId": "TRANS_SUBSTANCE_RECIRCULATION"
+      },
+      {
+        "index": 2,
+        "translationId": "TRANS_SUBSTANCE_WATER"
+      },
+      {
+        "index": 6,
+        "translationId": "TRANS_SUBSTANCE_CDD_CORN"
+      },
+      {
+        "index": 7,
+        "translationId": "TRANS_SUBSTANCE_EFFLUENT_D_Test"
+      }
+    ],
+    "targets": [
+      {
+        "index": 1,
+        "referenceDesignator": "D_B2101",
+        "translationId": "TRANS_DIGESTER"
+      }
+    ],
+    "processTriggerFirst": true
+  }
+]

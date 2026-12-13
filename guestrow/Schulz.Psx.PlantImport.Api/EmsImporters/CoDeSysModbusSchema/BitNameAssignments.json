@@ -1,0 +1,259 @@
+[
+  {
+    "Name": "Ventil PC->SPS",
+    "Regex": "^VI(?!_V110603|_V160503|_V160505)\\w*_V\\d{6}(_Ventil)?$",
+    "BitNames": {
+      "0": "Auto",
+      "1": "Manual",
+      "2": "ManualOpen",
+      "3": "ManualClosed"
+    }
+  },
+  {
+    "Name": "spezial Antrieb M1102 SPS->PC ",
+    "Regex": "^VQ\\w*_M1102",
+    "BitNames": {
+      "1": "Fault"
+    }
+  },
+  {
+    "Name": "Ventil SPS->PC",
+    "Regex": "^VQ\\w*_V\\d{6}(_Ventil)?$",
+    "BitNames": {
+      "0": "Open",
+      "1": "Close",
+      "2": "MovingOpen",
+      "3": "MovingClose",
+      "4": "FaultOpen",
+      "5": "FaultClose",
+      "6": "AutoMode"
+    }
+  },
+  {
+    "Name": "Rührer SPS->PC",
+    "Regex": "^VQ\\w*_R\\d{4}$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "RunningLeft",
+      "4": "RunningRight",
+      "6": "AutoMode",
+      "7": "RepairSwitch"
+    }
+  },
+  {
+    "Name": "Foerderer SPS->PC",
+    "Regex": "^VQ\\w*_H\\d{4}$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "Bit_3",
+      "4": "Bit_4",
+      "5": "Bit_5",
+      "6": "AutoMode",
+      "7": "RepairSwitch"
+    }
+  },
+  {
+    "Name": "Lüfter SPS->PC",
+    "Regex": "^VQ\\w*_V\\d{4}$|^VQ_F1608$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "Bit_3",
+      "4": "Bit_4",
+      "6": "AutoMode",
+      "7": "RepairSwitch"
+    }
+  },
+  {
+    "Name": "Pumpe,  Zerkleinerer,  Förderer,  Lüfter, Rührer ohne Abschaltgewicht_R1602 PC->SPS",
+    "Regex": "^VI\\w*_P\\d{4}$|^VI\\w*_Z\\d{4}$|^VI\\w*_H\\d{4}$|^VI\\w*_V\\d{4}$|^VI(?!_Abschaltgewicht_R1602)\\w*_R\\d{4}$|^VI_F1608$",
+    "BitNames": {
+      "0": "Auto",
+      "1": "Manual",
+      "2": "ManualStart",
+      "3": "ManualLeft",
+      "4": "ManualRight",
+      "7": "Maintenance"
+    }
+  },
+  {
+    "Name": "Pumpen / Seperator / Zerkleinerer SPS->PC",
+    "Regex": "^VQ\\w*_P\\d{4}$|^VQ\\w*_Z\\d{4}$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "Bit_3",
+      "4": "Bit_4",
+      "5": "Bit_5",
+      "6": "AutoMode",
+      "7": "RepairSwitch"
+    }
+  },
+  {
+    "Name": "Drucklufttrockner SPS->PC",
+    "Regex": "^VQ_T2112$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault"
+    }
+  },
+
+  {
+    "Name": "Spezialantrieb VQ_V510133_Antrieb SPS->PC ",
+    "Regex": "^VQ_V\\d{6}_Antrieb$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "FaultTorqueOpen",
+      "4": "FaultTorqueClose"
+    }
+  },
+
+  {
+    "Name": "Fackel SPS->PC",
+    "Regex": "^VQ\\w*_A\\d{4}$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp",
+      "3": "Step2Active",
+      "6": "AutoMode",
+      "7": "RepairSwitch"
+    }
+  },
+  {
+    "Name": "Behaelter SPS->PC",
+    "Regex": "^VQ(?!_B1206)\\w*_B\\d{4}$",
+    "BitNames": {
+      "0": "LevelHH",
+      "1": "LevelH",
+      "2": "Bit_2",
+      "3": "LevelL",
+      "4": "LevelLL",
+      "5": "PressureHH",
+      "6": "PressureLL",
+      "7": "FaultContainerRupture"
+    }
+  },
+  {
+    "Name": "spezial Behaelter SPS->PC ",
+    "Regex": "^VQ\\w*_B1206$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault",
+      "2": "FaultStartUp"
+    }
+  },
+  {
+    "Name": "ORC SPS->PC",
+    "Regex": "^VQ_ORC_Status$",
+    "BitNames": {
+      "0": "Running",
+      "1": "Fault"
+    }
+  },
+  {
+    "Name": "Mischer_Ein PC->SPS",
+    "Regex": "VI.*Mischer_Ein$",
+    "BitNames": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "11": "11",
+      "12": "12",
+      "13": "13",
+      "14": "14",
+      "15": "15"
+    }
+  },
+  {
+    "Name": "Auto_Nachlauf PC->SPS",
+    "Regex": "VI.*Auto_Nachlauf$",
+    "BitNames": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "11": "11",
+      "12": "12",
+      "13": "13",
+      "14": "14",
+      "15": "15"
+    }
+  },
+  {
+    "Name": "Anmischung Status PC->SPS",
+    "Regex": "VI.*Anmischung\\.Status$",
+    "BitNames": {
+      "0": "Auto",
+      "1": "Manual",
+      "15": "Auto_Nachlauf"
+    }
+  },
+  {
+    "Name": "Fermenter Fütterung Status PC->SPS",
+    "Regex": "VI.*Rezeptnr\\.Status$",
+    "BitNames": {
+      "0": "Freigabe"
+    }
+  },
+  {
+    "Name": "Fermenter Freigabe Fütterung SPS->PC",
+    "Regex": "VQ_Fermenter_Freigabe_Fuetterung$",
+    "BitNames": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8"
+    }
+  },
+  {
+    "Name": "Materialfluss und Dosierkomponenten Störmeldungen SPS->PC",
+    "Regex": "VQ.*_S_.*$",
+    "BitNames": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "11": "11",
+      "12": "12",
+      "13": "13",
+      "14": "14",
+      "15": "15"
+    }
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGA M1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGP M1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Anlage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Plant"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Kennzeichen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Designator"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Komponente"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Component"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DESIGNATION",
+    "Translation": "Bezeichnung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DESIGNATION",
+    "Translation": "Designation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Wert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Value"
+  }
+]

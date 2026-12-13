@@ -1,0 +1,168 @@
+{% extends "base.html" %}
+
+
+{% block head %}
+
+<style>
+
+    body {
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        min-height: 100vh;
+
+        background: radial-gradient(ellipse at bottom, #0d1d31 0%, #0c0d13 100%);
+
+        overflow: hidden;
+
+        position: relative; /* Für die Positionierung der Sterne */
+
+    }
+
+
+    .stars {
+
+        position: fixed;
+
+        top: 0;
+
+        left: 0;
+
+        width: 100%;
+
+        height: 120%;
+
+        transform: rotate(-45deg);
+
+        overflow: hidden; /* Verhindert, dass Sterne außerhalb des Containers angezeigt werden */
+
+    }
+
+
+    .star {
+
+        position: absolute;
+
+        width: 2px; /* Breite der Sterne */
+
+        height: 2px; /* Höhe der Sterne */
+
+        background: white; /* Farbe der Sterne */
+
+        border-radius: 50%; /* Runde Sterne */
+
+        animation: fall linear infinite; /* Animation für fallende Sterne */
+
+    }
+
+
+    @keyframes fall {
+
+        0% {
+
+            transform: translateY(-100vh); /* Startposition außerhalb des Bildschirms */
+
+        }
+
+        100% {
+
+            transform: translateY(100vh); /* Endposition außerhalb des Bildschirms */
+
+        }
+
+    }
+
+
+    /* Generiere Sterne mit unterschiedlichen Positionen und Geschwindigkeiten */
+
+    .star:nth-child(1) { left: 10%; animation-duration: 5s; }
+
+    .star:nth-child(2) { left: 20%; animation-duration: 7s; }
+
+    .star:nth-child(3) { left: 30%; animation-duration: 6s; }
+
+    .star:nth-child(4) { left: 40%; animation-duration: 8s; }
+
+    .star:nth-child(5) { left: 50%; animation-duration: 4s; }
+
+    .star:nth-child(6) { left: 60%; animation-duration: 9s; }
+
+    .star:nth-child(7) { left: 70%; animation-duration: 5s; }
+
+    .star:nth-child(8) { left: 80%; animation-duration: 6s; }
+
+    .star:nth-child(9) { left: 90%; animation-duration: 7s; }
+
+    /* Füge hier weitere Sterne hinzu, wenn gewünscht */
+
+</style>
+
+{% endblock %}
+
+
+
+
+{% block content %}
+<h1>Willkommen in den Einstellungen!</h1>
+
+<p>Hier kannst du die Einstellungen hinklatschen</p>
+
+<div class="stars">
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+</div>
+
+</div>
+{% endblock %}

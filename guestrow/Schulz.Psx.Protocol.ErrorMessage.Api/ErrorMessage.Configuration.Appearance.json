@@ -1,0 +1,32 @@
+[
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_LEVEL_WARNING",
+    "ForeColorIdentification": "#FFD02F",
+    "BackColorIdentification": ""
+  },
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_LEVEL_FAULT",
+    "ForeColorIdentification": "#FF0833",
+    "BackColorIdentification": ""
+  },
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_LEVEL_CRITICAL",
+    "ForeColorIdentification": "#C90023",
+    "BackColorIdentification": "#F2BB00"
+  },
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_LEVEL_INFO",
+    "ForeColorIdentification": "#1E75F0",
+    "BackColorIdentification": ""
+  },
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_STATUS_ACTIVE",
+    "ForeColorIdentification": "#FFFFFF",
+    "BackColorIdentification": "#FF0833"
+  },
+  {
+    "TranslationId": "TRANS_ERROR_MESSAGE_STATUS_INACTIVE",
+    "ForeColorIdentification": "#262626",
+    "BackColorIdentification": "#D9D9D9"
+  }
+]

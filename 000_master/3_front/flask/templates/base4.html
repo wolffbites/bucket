@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Flask Navigation{% endblock %}</title>
+    <style>
+        :root {
+            --background-color: #ffffff;
+            --text-color: #000000;
+            --navbar-background: #333;
+            --navbar-text: #ffffff;
+            --navbar-hover: #555;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .navbar {
+            background-color: var(--navbar-background);
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .navbar a {
+            color: var(--navbar-text);
+            text-align: center;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        .navbar a:hover {
+            background-color: var(--navbar-hover);
+        }
+
+        .content {
+            margin-bottom: 50px; /* Platz für die Taskleiste */
+            padding: 20px;
+        }
+
+        .toggle-button {
+            cursor: pointer;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/einstellungen">Einstellungen</a>
+        <a href="/projekt/neu">Neu</a>
+        <a href="/projekt/öffnen">Öffnen</a>
+        <a href="/projekt/duplizieren">Duplizieren</a>
+        <button class="toggle-button" id="darkModeToggle">Toggle Dark Mode</button>
+    </div>
+
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+
+    <script>
+        const toggleButton = document.getElementById('darkModeToggle');
+        toggleButton.addEventListener('click', () => {
+            const isDarkMode = document.body.classList.toggle('dark-mode');
+            if (isDarkMode) {
+                document.documentElement.style.setProperty('--background-color', '#000000');
+                document.documentElement.style.setProperty('--text-color', '#ffffff');
+                document.documentElement.style.setProperty('--navbar-background', '#444');
+                document.documentElement.style.setProperty('--navbar-text', '#ffffff');
+                document.documentElement.style.setProperty('--navbar-hover', '#666');
+            } else {
+                document.documentElement.style.setProperty('--background-color', '#ffffff');
+                document.documentElement.style.setProperty('--text-color', '#000000');
+                document.documentElement.style.setProperty('--navbar-background', '#333');
+                document.documentElement.style.setProperty('--navbar-text', '#ffffff');
+                document.documentElement.style.setProperty('--navbar-hover', '#555');
+            }
+        });
+    </script>
+
+</body>
+</html>

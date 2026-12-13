@@ -1,0 +1,337 @@
+{% extends "base.html" %}
+
+{% block title %}Startseite{% endblock %}
+
+{% block content %}
+<h1>Willkommen auf der Startseite!</h1>
+<p>Dies ist die Startseite deiner Flask-Anwendung.</p>
+<!--  -->
+
+<!--  Ausgabe von Listen und Dictionaries als HTML -->
+<h2>Meine Obstliste</h2>
+<ul>
+    {% for item in data_list %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+
+
+<!-- Pandas -->
+<h2>Benutzerdaten als DataFrame</h2>
+{% for table in tables %}
+    <div class="table-responsive">
+        {{ table | safe }}
+    </div>
+{% endfor %}
+
+<!--  -->
+<!-- Paginierung und Filterung von Daten -->
+
+
+
+<!-- Formular zur Benutzereingabe -->
+<h2>Formular zur Eingabe von Daten</h2>
+<form method="POST" action="/submit_form1">
+    <label for="username">Benutzername:</label>
+    <input type="text" id="username" name="username" required>
+    <label for="email">E-Mail:</label>
+    <input type="email" id="email" name="email" required>
+    <button type="submit">Absenden</button>
+</form>
+
+<!-- Zeichnen auf einem Canvas (Freihandzeichnung) -->
+<h2>Zeichnen Sie etwas!</h2>
+<canvas id="drawingCanvas" width="400" height="400" style="border: 1px solid black;"></canvas>
+<br>
+<button onclick="clearCanvas()">Canvas zurücksetzen</button>
+
+<!-- Datei-Upload mit Vorschau -->
+<h2>Wählen Sie ein Bild</h2>
+<input type="file" id="fileInput" onchange="previewImage(event)">
+<br>
+<img id="preview" src="" alt="Bildvorschau" style="max-width: 200px; display: none;">
+
+<!-- 360-Grad-Drehregler -->
+<h2>Produktansicht (360°)</h2>
+<img id="product" src="product_1.jpg" alt="Produkt" style="width: 300px; height: 300px;">
+<br>
+<input type="range" min="1" max="10" step="1" value="1" id="imageRange" onchange="updateImage()">
+
+<!-- Sprachsteuerung (Spracherkennung) -->
+<h2>Sprich etwas</h2>
+<button onclick="startDictation()">Spracheingabe starten</button>
+<input type="text" id="textInput" placeholder="Gesprochener Text erscheint hier...">
+
+<!-- Slider mit dynamischer Eingabe -->
+<h2>Schieberegler mit dynamischer Eingabe</h2>
+<label for="slider">Wähle einen Wert:</label>
+<input type="range" id="slider" min="0" max="100" value="50" step="1" oninput="updateSliderValue()">
+<span id="sliderValue">50</span>
+
+<!-- Farbauswahl -->
+<h2>Wähle eine Farbe</h2>
+<form method="POST" action="/submit_color">
+    <label for="color">Farbauswahl:</label>
+    <input type="color" id="color" name="color" value="#ff0000" required>
+    <br><br>
+    <button type="submit">Absenden</button>
+</form>
+
+<!-- Autocomplete -->
+<h2>Autovervollständigung für die Eingabe</h2>
+<form method="POST" action="/submit_autocomplete">
+    <label for="city">Stadt:</label>
+    <input type="text" id="city" name="city" list="cities" required>
+    <datalist id="cities">
+        <option value="Berlin">
+        <option value="Hamburg">
+        <option value="München">
+        <option value="Köln">
+        <option value="Frankfurt">
+        <option value="Stuttgart">
+    </datalist>
+    <br><br>
+    <button type="submit">Absenden</button>
+</form>
+
+
+<!-- Button, der eine Flask-Route auslöst -->
+<h2>Aktion über Button auslösen</h2>
+<button id="actionButton">Klicke hier, um eine Aktion auszuführen</button>
+
+<p id="response"></p>
+
+<!-- Ajax-Anfrage -->
+<h2>Ajax-Anfrage</h2>
+<button id="ajaxButton">Daten mit Ajax laden</button>
+<p id="ajaxResponse"></p>
+
+<!-- Dateiupload -->
+<h2>Dateiupload</h2>
+<form method="POST" action="/upload" enctype="multipart/form-data">
+    <label for="file">Wähle eine Datei zum Hochladen:</label>
+    <input type="file" id="file" name="file" required>
+    <button type="submit">Datei hochladen</button>
+</form>
+
+<!-- DropDown -->
+<h2>Wähle eine Kategorie</h2>
+<form method="POST" action="/submit_form_2">
+    <label for="category">Kategorie:</label>
+    <select id="category" name="category" required>
+        <option value="" disabled selected>Bitte wähle eine Kategorie</option>
+        <option value="technology">Technologie</option>
+        <option value="sports">Sport</option>
+        <option value="music">Musik</option>
+        <option value="travel">Reisen</option>
+        <option value="food">Essen</option>
+    </select>
+    <br><br>
+    <button type="submit">Absenden</button>
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Dynamisches Formular -->
+<h2>Dynamisches Formular</h2>
+<form id="dynamicForm" method="POST" action="/submit_dynamic_form">
+    <label for="user_type">Benutzertyp:</label>
+    <select id="user_type" name="user_type" onchange="showAdditionalFields()">
+        <option value="normal">Normaler Benutzer</option>
+        <option value="admin">Administrator</option>
+    </select>
+
+    <div id="additional_fields" style="display:none;">
+        <label for="admin_code">Admin-Code:</label>
+        <input type="text" id="admin_code" name="admin_code">
+    </div>
+
+    <button type="submit">Absenden</button>
+</form>
+
+<!-- Interaktive Diagramme -->
+<h2>Interaktive Diagramme</h2>
+<canvas id="myChart" width="400" height="200"></canvas>
+
+<!-- Interaktive Karten oder Standortabfrage (mit Geolocation) -->
+<div id="map" style="width: 100%; height: 400px;"></div>
+
+
+<!-- Reset-Funktion (Formular zurücksetzen) -->
+<button type="button" onclick="document.getElementById('dynamicForm').reset();">Formular zurücksetzen</button>
+
+
+<script>
+    // JavaScript für Button, der eine Flask-Route auslöst
+    document.getElementById('actionButton').addEventListener('click', function() {
+        fetch('/trigger_action', {
+            method: 'GET',
+        })
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('response').textContent = 'Aktion erfolgreich: ' + data.message;
+        })
+        .catch(error => console.error('Fehler:', error));
+    });
+
+    // JavaScript für Ajax-Anfrage
+    document.getElementById('ajaxButton').addEventListener('click', function() {
+        fetch('/get_data', {
+            method: 'GET',
+        })
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('ajaxResponse').textContent = 'Erhaltene Daten: ' + data.value;
+        })
+        .catch(error => console.error('Fehler:', error));
+    });
+
+    // JavaScript für Dynamische Formularfelder
+    function showAdditionalFields() {
+    var userType = document.getElementById('user_type').value;
+    var additionalFields = document.getElementById('additional_fields');
+    if (userType === 'admin') {
+        additionalFields.style.display = 'block';
+    } else {
+        additionalFields.style.display = 'none';
+    }
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+var ctx = document.getElementById('myChart').getContext('2d');
+var myChart = new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Januar', 'Februar', 'März', 'April', 'Mai'],
+        datasets: [{
+            label: 'Umsatz',
+            data: [100, 200, 150, 300, 250],
+            borderColor: 'rgba(75, 192, 192, 1)',
+            borderWidth: 1
+        }]
+    }
+});
+</script>
+
+
+<!-- Interaktive Karten oder Standortabfrage (mit Geolocation) -->
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+<script>
+  function initMap() {
+    var map = new google.maps.Map(document.getElementById('map'), {
+      zoom: 8,
+      center: { lat: -34.397, lng: 150.644 }
+    });
+    var marker = new google.maps.Marker({
+      position: { lat: -34.397, lng: 150.644 },
+      map: map
+    });
+  }
+</script>
+
+
+<!-- Farbauswahl -->
+<script>
+    var canvas = document.getElementById('drawingCanvas');
+    var ctx = canvas.getContext('2d');
+    var drawing = false;
+  
+    canvas.addEventListener('mousedown', function(e) {
+      drawing = true;
+      ctx.moveTo(e.offsetX, e.offsetY);
+    });
+  
+    canvas.addEventListener('mousemove', function(e) {
+      if (drawing) {
+        ctx.lineTo(e.offsetX, e.offsetY);
+        ctx.stroke();
+      }
+    });
+  
+    canvas.addEventListener('mouseup', function() {
+      drawing = false;
+    });
+  
+    function clearCanvas() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+</script>
+
+<!-- Datei-Upload mit Vorschau -->
+<script>
+    function previewImage(event) {
+      var reader = new FileReader();
+      reader.onload = function() {
+        var output = document.getElementById('preview');
+        output.src = reader.result;
+        output.style.display = 'block';
+      };
+      reader.readAsDataURL(event.target.files[0]);
+    }
+</script>
+
+<!-- 360-Grad-Drehregler -->
+<script>
+    var images = [
+      'product_1.jpg', 'product_2.jpg', 'product_3.jpg', 'product_4.jpg', 'product_5.jpg',
+      'product_6.jpg', 'product_7.jpg', 'product_8.jpg', 'product_9.jpg', 'product_10.jpg'
+    ];
+    
+    function updateImage() {
+      var index = document.getElementById('imageRange').value - 1;
+      document.getElementById('product').src = images[index];
+    }
+</script>
+
+<!-- Sprachsteuerung (Spracherkennung) -->
+<script>
+    var recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+  
+    function startDictation() {
+      recognition.start();
+    }
+  
+    recognition.onresult = function(event) {
+      var transcript = event.results[0][0].transcript;
+      document.getElementById('textInput').value = transcript;
+    };
+  
+    recognition.onerror = function(event) {
+      console.log('Fehler:', event.error);
+    };
+</script>
+
+<!-- Slider mit dynamischer Eingabe -->
+<script>
+    function updateSliderValue() {
+      var value = document.getElementById('slider').value;
+      document.getElementById('sliderValue').textContent = value;
+    }
+</script>
+
+
+
+<!--  -->
+<!--  -->
+<!--  -->
+<!--  -->
+<!--  -->
+
+
+{% endblock %}

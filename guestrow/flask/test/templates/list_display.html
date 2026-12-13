@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Startseite{% endblock %}
+
+{% block content %}
+<h1>Willkommen auf der Startseite!</h1>
+<p>Dies ist die Startseite deiner Flask-Anwendung.</p>
+
+
+<h2>Meine Obstliste</h2>
+<ul>
+    {% for item in data_list %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
+
+
+
+
+
+
+

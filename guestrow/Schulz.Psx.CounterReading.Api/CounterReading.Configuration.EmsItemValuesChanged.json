@@ -1,0 +1,33 @@
+[
+ {
+    "emsCounterReading": "BGA.M1.Gemeinsam.VQ_V5101_Gasmenge",
+    "scalingFactor": 1,
+    "decimalPlaces": 0,
+    "uiUnit": "m³",
+    "isMinToHour": false,
+    "referenceDesignator": "V5101",
+    "equipmentTranslationId": "Verdichter",
+    "counterTranslationId": "Gasmenge"
+  },
+ 
+ {
+    "emsCounterReading": "BGA.M1.Datensammler.VQ_M1_Durchflussm",
+    "scalingFactor": 1,
+    "decimalPlaces": 0,
+    "uiUnit": "m³",
+    "isMinToHour": false,
+    "referenceDesignator": "",
+    "equipmentTranslationId": "Durchflussmesser",
+    "counterTranslationId": "Durchflussmenge"
+  },
+ {
+    "emsCounterReading": "BGA.M1.Datensammler.VQ_Sickerwasser_Durchflussm",
+    "scalingFactor": 1,
+    "decimalPlaces": 0,
+    "uiUnit": "m³",
+    "isMinToHour": false,
+    "referenceDesignator": "",
+    "equipmentTranslationId": "Durchflussmesser",
+    "counterTranslationId": "Sickerwasser Durchflussmenge"
+  }
+]

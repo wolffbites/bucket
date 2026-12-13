@@ -1,0 +1,2722 @@
+[
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Auto_Umwaelzen",
+    "MessageOnTranslationId": "Automatisches Umwälzen aktiv",
+    "MessageOffTranslationId": "Automatisches Umwälzen inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Begleitheizung",
+    "MessageOnTranslationId": "Begleitheizung aktiv",
+    "MessageOffTranslationId": "Begleitheizung inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_DauerfuetterungRM",
+    "MessageOnTranslationId": "Dauerfütterung aktiv",
+    "MessageOffTranslationId": "Dauerfütterung inaktiv",
+    "ReferenceDesignator": "B_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_DauerfuetterungRM",
+    "MessageOnTranslationId": "Dauerfütterung aktiv",
+    "MessageOffTranslationId": "Dauerfütterung inaktiv",
+    "ReferenceDesignator": "B_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_DauerfuetterungRM",
+    "MessageOnTranslationId": "Dauerfütterung aktiv",
+    "MessageOffTranslationId": "Dauerfütterung inaktiv",
+    "ReferenceDesignator": "B_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_DauerfuetterungRM",
+    "MessageOnTranslationId": "Dauerfütterung aktiv",
+    "MessageOffTranslationId": "Dauerfütterung inaktiv",
+    "ReferenceDesignator": "B_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Trafost_G1_MS_Einsp_1",
+    "MessageOnTranslationId": "MS Einspeisung 1 aktiv",
+    "MessageOffTranslationId": "MS Einspeisung 1 inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Trafostation G1",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Trafost_G1_MS_Einsp_2",
+    "MessageOnTranslationId": "MS Einspeisung 2 aktiv",
+    "MessageOffTranslationId": "MS Einspeisung 2 inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Trafostation G1",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Trafost_G1_MS_Trafo",
+    "MessageOnTranslationId": "MS Trafo aktiv",
+    "MessageOffTranslationId": "MS Trafo inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Trafostation G1",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Sickerwasser_Pumpwerk_bereit",
+    "MessageOnTranslationId": "Bereit",
+    "MessageOffTranslationId": "Nicht bereit",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Sickerwasserpumpe",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Trafost_G1_NS_Abgang_Anlage",
+    "MessageOnTranslationId": "NS Abgang Anlage aktiv",
+    "MessageOffTranslationId": "NS Abgang Anlage inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Trafostation G1",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_TLD_Regelung_Biogas",
+    "MessageOnTranslationId": "Tragluftdach Regelung Biogas aktiv",
+    "MessageOffTranslationId": "Tragluftdach Regelung Biogas inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_TLD_Regelung_Luft",
+    "MessageOnTranslationId": "Tragluftdach Regelung Luft aktiv",
+    "MessageOffTranslationId": "Tragluftdach Regelung Luft inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_TLD_Schnee_Sturm",
+    "MessageOnTranslationId": "Tragluftdach Regelung Schnee und Sturm aktiv",
+    "MessageOffTranslationId": "Tragluftdach Regelung Schnee und Sturm inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_TLD_Regelung_Niveau",
+    "MessageOnTranslationId": "Tragluftdach Reglung nach Niveau aktiv",
+    "MessageOffTranslationId": "Tragluftdach Reglung nach Niveau inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Dosfrei",
+    "MessageOnTranslationId": "TRANS_DOSING_ALLOWANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_ALLOWANCE_INACTIVE",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Dosfrei",
+    "MessageOnTranslationId": "TRANS_DOSING_ALLOWANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_ALLOWANCE_INACTIVE",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Dosfrei",
+    "MessageOnTranslationId": "TRANS_DOSING_ALLOWANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_ALLOWANCE_INACTIVE",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Dosfrei",
+    "MessageOnTranslationId": "TRANS_DOSING_ALLOWANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_ALLOWANCE_INACTIVE",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.A_B1601.RunCompo.4",
+    "MessageOnTranslationId": "TRANS_DOSING_CORN_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_CORN_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.C_B1601.RunCompo.4",
+    "MessageOnTranslationId": "TRANS_DOSING_CORN_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_CORN_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.B_B1601.RunCompo.7",
+    "MessageOnTranslationId": "TRANS_DOSING_EFFLUENT_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_EFFLUENT_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.A_B1601.RunCompo.7",
+    "MessageOnTranslationId": "TRANS_DOSING_EFFLUENT_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_EFFLUENT_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.D_B1601.RunCompo.7",
+    "MessageOnTranslationId": "TRANS_DOSING_EFFLUENT_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_EFFLUENT_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.C_B1601.RunCompo.7",
+    "MessageOnTranslationId": "TRANS_DOSING_EFFLUENT_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_EFFLUENT_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Nachlauf",
+    "MessageOnTranslationId": "TRANS_DOSING_FOLLOW_UP_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_FOLLOW_UP_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Nachlauf",
+    "MessageOnTranslationId": "TRANS_DOSING_FOLLOW_UP_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_FOLLOW_UP_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Nachlauf",
+    "MessageOnTranslationId": "TRANS_DOSING_FOLLOW_UP_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_FOLLOW_UP_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Nachlauf",
+    "MessageOnTranslationId": "TRANS_DOSING_FOLLOW_UP_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_FOLLOW_UP_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.B_B1601.RunCompo.6",
+    "MessageOnTranslationId": "TRANS_DOSING_GPS_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_GPS_INACTIVE",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.D_B1601.RunCompo.6",
+    "MessageOnTranslationId": "TRANS_DOSING_GPS_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_GPS_INACTIVE",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Mischen",
+    "MessageOnTranslationId": "TRANS_DOSING_MIXING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_MIXING_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Mischen",
+    "MessageOnTranslationId": "TRANS_DOSING_MIXING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_MIXING_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Mischen",
+    "MessageOnTranslationId": "TRANS_DOSING_MIXING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_MIXING_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Mischen",
+    "MessageOnTranslationId": "TRANS_DOSING_MIXING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_MIXING_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Abpumpen",
+    "MessageOnTranslationId": "TRANS_DOSING_PUMPING_OUT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_PUMPING_OUT_INACTIVE",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Abpumpen",
+    "MessageOnTranslationId": "TRANS_DOSING_PUMPING_OUT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_PUMPING_OUT_INACTIVE",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Abpumpen",
+    "MessageOnTranslationId": "TRANS_DOSING_PUMPING_OUT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_PUMPING_OUT_INACTIVE",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Abpumpen",
+    "MessageOnTranslationId": "TRANS_DOSING_PUMPING_OUT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_PUMPING_OUT_INACTIVE",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.B_B1601.RunCompo.1",
+    "MessageOnTranslationId": "TRANS_DOSING_RECIRCULATION_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_RECIRCULATION_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.A_B1601.RunCompo.1",
+    "MessageOnTranslationId": "TRANS_DOSING_RECIRCULATION_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_RECIRCULATION_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.D_B1601.RunCompo.1",
+    "MessageOnTranslationId": "TRANS_DOSING_RECIRCULATION_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_RECIRCULATION_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.C_B1601.RunCompo.1",
+    "MessageOnTranslationId": "TRANS_DOSING_RECIRCULATION_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_RECIRCULATION_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_RM_Auto",
+    "MessageOnTranslationId": "TRANS_DOSING_RM_AUTO_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_RM_AUTO_INACTIVE",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_RM_Auto",
+    "MessageOnTranslationId": "TRANS_DOSING_RM_AUTO_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_RM_AUTO_INACTIVE",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_RM_Auto",
+    "MessageOnTranslationId": "TRANS_DOSING_RM_AUTO_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_RM_AUTO_INACTIVE",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_RM_Auto",
+    "MessageOnTranslationId": "TRANS_DOSING_RM_AUTO_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_RM_AUTO_INACTIVE",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Stillstand",
+    "MessageOnTranslationId": "TRANS_DOSING_STANDSTILL_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_STANDSTILL_INACTIVE",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Stillstand",
+    "MessageOnTranslationId": "TRANS_DOSING_STANDSTILL_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_STANDSTILL_INACTIVE",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Stillstand",
+    "MessageOnTranslationId": "TRANS_DOSING_STANDSTILL_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_STANDSTILL_INACTIVE",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Stillstand",
+    "MessageOnTranslationId": "TRANS_DOSING_STANDSTILL_ACTIVE",
+    "MessageOffTranslationId": "TRANS_DOSING_STANDSTILL_INACTIVE",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_B1601_Anmischung",
+    "MessageOnTranslationId": "TRANS_DOSING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_B1601_Anmischung",
+    "MessageOnTranslationId": "TRANS_DOSING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B1601_Anmischung",
+    "MessageOnTranslationId": "TRANS_DOSING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_B1601_Anmischung",
+    "MessageOnTranslationId": "TRANS_DOSING_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.B_B1601.RunCompo.2",
+    "MessageOnTranslationId": "TRANS_DOSING_WATER_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_WATER_STOPPED",
+    "ReferenceDesignator": "B_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.A_B1601.RunCompo.2",
+    "MessageOnTranslationId": "TRANS_DOSING_WATER_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_WATER_STOPPED",
+    "ReferenceDesignator": "A_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.D_B1601.RunCompo.2",
+    "MessageOnTranslationId": "TRANS_DOSING_WATER_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_WATER_STOPPED",
+    "ReferenceDesignator": "D_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.C_B1601.RunCompo.2",
+    "MessageOnTranslationId": "TRANS_DOSING_WATER_STARTED",
+    "MessageOffTranslationId": "TRANS_DOSING_WATER_STOPPED",
+    "ReferenceDesignator": "C_B1601",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rührwerke",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.PCB_Stoerung_aktiv",
+    "MessageOnTranslationId": "TRANS_FAULT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_FAULT_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.PCB_T_Quitt",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.PCB_T_Quitt",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rührwerke",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Quittierung_Stoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_ACKNOWLEDGE_MALFUNCTION_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Freigabe_Bedienstation",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Freigabe_Bedienstation",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Freigabe_Bedienstation",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Freigabe_Bedienstation",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.PCB_Freigabe_Umpumpen",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.PCB_Freigabe_Umpumpen",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_CLEARANCE_TRANSFER_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Wartung_C_H1115_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "C_H1115",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Wartung_C_H1107_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "C_H1107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_C_P1604_Wartung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "C_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_A_P1604_Wartung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "A_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Wartung_A_H1107_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "A_H1107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Wartung_A_H1115_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "A_H1115",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_P1604_Wartung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "D_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Wartung_D_H1915_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "D_H1915",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Wartung_D_H1907_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "D_H1907",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Wartung_B_H1907_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "B_H1907",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Wartung_B_H1915_Aktiv",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "B_H1915",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_B_P1604_Wartung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "B_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_I_B3201_Wartung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MAINTENANCE_INACTIVE",
+    "ReferenceDesignator": "I_B3201",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_TANK",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_B_V210133.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V210133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_A_V210133.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V210133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_B_V210131.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V210131",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_A_V210131.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V210131",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V410155.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "V410155",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V410408.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "V410408",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_C_V210161.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210161",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_D_V210161.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210161",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_CD_V131306.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "CD_V131306",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V410153.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "V410153",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V410106.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "V410106",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V131309.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V131309",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160505.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160505",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160119.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160119",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160410.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160410",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160405.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160405",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V220123.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V220123",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V210127.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V210127",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V190701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V190701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160503.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160503",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160103.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V160101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "B_V160101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_C_V210133.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_D_V210133.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_C_V210131.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210131",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_D_V210131.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210131",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160107.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_AB_V140411.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "AB_V140411",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_AB_V160603.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "AB_V160603",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160405.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160405",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V210803.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V210803",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_AB_V160701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "AB_V160701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V110701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V110701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V210127.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V210127",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V210621.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V210621",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V220123.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V220123",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160503.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160503",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160103.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V220101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V220101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160505.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160505",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V160412.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V160412",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V131309.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "A_V131309",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V210127.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210127",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V220101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V220101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160503.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160503",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160103.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V131309.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V131309",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160412.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160412",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V210803.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210803",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V210161.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210161",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V210621.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210621",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V190701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V190701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160505.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160505",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V210165.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V210165",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160107.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160405.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160405",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V160101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "D_V160101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160503.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160503",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_V160701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "CD_V160701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V210161.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210161",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160103.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160405.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160405",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160410.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160410",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160101.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160119.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160119",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V220123.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V220123",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_V131306.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "CD_V131306",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_V160603.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "CD_V160603",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V131309.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V131309",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_V140411.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "CD_V140411",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V210165.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210165",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V110701.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V110701",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V160505.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V160505",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V210127.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "C_V210127",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OPEN",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_CLOSE",
+    "ReferenceDesignator": "V510133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.PCB_Rufalarm_Sammel_deaktiviert",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Sofort_zur_Anlage",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Sofort",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Gaswarnung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Gaswarnung",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Max_Druck_Fermenter",
+    "MessageOnTranslationId": "Maximum überschritten aktiv",
+    "MessageOffTranslationId": "Maximum überschritten inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Fermenterdruck",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Quittierung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Quittierung",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Gasalarm",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Gasalarm",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Anmischung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Anmischung",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_NotAus",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Notaus",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Sammelstoerung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm Allgemein",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Rufalarm_Gasverarbeitung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.PCB_Rufalarm_Sammel_deaktiviert",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Rufalarm",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_D_B2101_FS_Messung_Messbereich_verlassen",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "D_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Sickerwasser_Pumpe",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Sickerwasserpumpe",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Mittelwert_C_B2101",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "C_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_RESIDUE_STORAGE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Mittelwert_A_B2101",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "A_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Mittelwert_B_B2101",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "B_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_RESIDUE_STORAGE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Mittelwert_D_B2101",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "D_B2101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_DIGESTER",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Mittelwert_B4101",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "B4101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_RESIDUE_STORAGE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V510133_Antrieb.Running",
+    "MessageOnTranslationId": "Antrieb aktiv",
+    "MessageOffTranslationId": "Antrieb inaktiv",
+    "ReferenceDesignator": "V510133",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_VALVE",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_T2112.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "T2112",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_F1608.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_INACTIVE",
+    "ReferenceDesignator": "F1608",
+    "EquipmentTranslationId": "Abluftbehandlung",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_P4401.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4401",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V2107.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V2107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V5102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V5102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_P5302.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P5302",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V2111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V2111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_P5301.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P5301",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V4110.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V4110",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_P3102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P3102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V7102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V7102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_P5303.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P5303",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V7202.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V7202",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V4111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V4111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_D_P3102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_P3102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_I_P3202.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "I_P3202",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_V5101.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V5101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_GAS_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.VQ_P4104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_H1915.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_H1915",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V2111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_V2111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_R1602.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V2110.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_V2110",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_V1605.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_V1605",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_P1604.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_H1903.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_H1903",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_H1904.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_H1904",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_H1901.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_H1901",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_H1907.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_H1907",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_P4402.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4402",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_H1107.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_H1107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V2110.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_V2110",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V1605.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_V1605",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_P1105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_P1105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_H1115.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_H1115",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_AB_P1607.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "AB_P1607",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_R1602.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_H1103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_H1103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_H1104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_H1104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_AB_V1606.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "AB_V1606",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_H1101.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_H1101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_P2108.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_P2108",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_V2111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_V2111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_P1604.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_P2202.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_P2202",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V2111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_V2111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_H1904.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_H1904",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_H1915.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_H1915",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_P2108.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_P2108",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_R1602.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_P1604.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V2110.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_V2110",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_H1903.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_H1903",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_H1901.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_H1901",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_H1907.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_H1907",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_V1605.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_V1605",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_H1104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_H1104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V2111.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_V2111",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_P2202.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_P2202",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_P4204.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4204",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_R1602.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_H1107.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_H1107",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_V1606.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "CD_V1606",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V1605.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_V1605",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_FAN",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_CD_P1607.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "CD_P1607",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_P1105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_P1105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_H1115.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_H1115",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_SPREADING_ROLLER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_P1604.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_P1604",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_H1103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_H1103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_V2110.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_V2110",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_BLOWER",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_H1101.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_H1101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_CONVEYOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2104.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2104.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2102.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2102.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2105.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2105.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2105.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2105.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2103.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2103.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2104.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2104.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2103.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2103.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2104.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_A_R2104.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "A_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4102.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4102.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2102.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2102.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2102.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2102.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4103.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4103.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_R4103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "R4103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2105.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2105.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2105.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2105.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2105.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2105",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2103.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2103.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2102.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2102.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_C_R2102.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "C_R2102",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2103.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2103.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_D_R2103.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "D_R2103",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2104.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2104.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Ruehrwerke.VQ_B_R2104.Running",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "B_R2104",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_CD_V1606_Filterueberwachung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "CD_V1606",
+    "EquipmentTranslationId": "Filterüberwachung",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_CD_V1606_Thermostat_Ein",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "CD_V1606",
+    "EquipmentTranslationId": "Thermostat",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_AB_V1606_Filterueberwachung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "AB_V1606",
+    "EquipmentTranslationId": "Filterüberwachung",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_AB_V1606_Thermostat_Ein",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "AB_V1606",
+    "EquipmentTranslationId": "Thermostat",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.PCB_P4401_Stop",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4401",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_V5101_Druckregelung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V5101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_GAS_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_V5101_Soll_Durchfluss_Leitwarte",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V5101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_GAS_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_V5101_PI_Regelung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "V5101",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_GAS_COMPRESSOR",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.PCB_P4402_Stop",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_MESSAGE_ON",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_MESSAGE_OFF",
+    "ReferenceDesignator": "P4402",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_R1602.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "B_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_R1602.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "A_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_R1602.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "D_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_R1602.RunningLeft",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "C_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_P4401.Bit_3",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "P4401",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_P4402.Bit_3",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_LEFT_INACTIVE",
+    "ReferenceDesignator": "P4402",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.VQ_B_R1602.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "B_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.VQ_A_R1602.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "A_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.VQ_D_R1602.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "D_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.VQ_C_R1602.RunningRight",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "C_R1602",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_AGITATOR",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_AB.VQ_P4401.Bit_4",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "P4401",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung AB"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Umwaelzung_CD.VQ_P4402.Bit_4",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_RUNNING_RIGHT_INACTIVE",
+    "ReferenceDesignator": "P4402",
+    "EquipmentTranslationId": "TRANS_EQUIPMENT_PUMP",
+    "Bereich": "Umwaelzung CD"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_C.PCB_Bedienstation_Stop_Fuetterung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage C"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_A.PCB_Bedienstation_Stop_Fuetterung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage A"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_D.PCB_Bedienstation_Stop_Fuetterung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage D"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Anlage_B.PCB_Bedienstation_Stop_Fuetterung",
+    "MessageOnTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_ACTIVE",
+    "MessageOffTranslationId": "TRANS_OPERATING_DATA_STOP_FEEDING_INACTIVE",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Bedienstation",
+    "Bereich": "Anlage B"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Datensammler.PCB_Trafost_G1_Warnung",
+    "MessageOnTranslationId": "Warnung aktiv",
+    "MessageOffTranslationId": "Warnung inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Trafostation G1",
+    "Bereich": ""
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCB_Umwaelzen_Wechselbetrieb",
+    "MessageOnTranslationId": "Wechselbetrieb Umwälzen aktiv",
+    "MessageOffTranslationId": "Wechselbetrieb Umwälzen inaktiv",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "",
+    "Bereich": ""
+  }
+]

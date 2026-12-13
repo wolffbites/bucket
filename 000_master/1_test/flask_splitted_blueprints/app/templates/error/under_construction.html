@@ -1,0 +1,54 @@
+
+
+
+
+
+{% extends "base.html" %}
+
+{% block head %}
+
+<style>
+    /* Das gesamte Body-Element zentriert alles in der Mitte */
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;  /* Horizontal zentrieren */
+        align-items: center;      /* Vertikal zentrieren */
+        height: 100vh;            /* Höhe des Viewports */
+        background-color: #f0f0f0;
+    }
+    .container {
+        text-align: center;
+    }
+    .container img {
+        max-width: 100%;
+        height: auto;
+        max-height: 400px;  /* Optional: maximale Höhe des Bildes */
+    }
+    .message {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    a {
+        font-size: 18px;
+        color: #007bff;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <!-- Bild in der Mitte der Seite -->
+    <img src="{{ url_for('static', filename='images/under-construction.png') }}" alt="Under Construction">
+    <p class="message">Die von dir angeforderte Seite konnte nicht gefunden werden. Bitte überprüfe die URL oder gehe zurück zur <a href="/">Startseite</a>.</p>
+</div>
+
+
+{% endblock %}

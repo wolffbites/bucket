@@ -1,0 +1,147 @@
+[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_DIGESTER_B2101",
+    "Translation": "Fermenter (B2101)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_PRESSURE",
+    "Translation": "Druck"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_GAS_ANALYSIS",
+    "Translation": "Gasanalyse"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_O2",
+    "Translation": "O2"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_CH4",
+    "Translation": "CH4"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_H2S",
+    "Translation": "H2S"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_ACTUAL_FEED_TEMP",
+    "Translation": "Vorlauftemperatur"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_ACTUAL_DIGESTER_TEMP",
+    "Translation": "Fermentertemperatur"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_DIGESTER_FEED_TEMP",
+    "Translation": "Vorlauftemperatur Fernwärme"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_ACTIVE_POWER",
+    "Translation": "Generatorwirkleistung"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_CHP",
+    "Translation": "BHKW (U5201)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_ETCETERA",
+    "Translation": "Sonstige"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DATA_FILLING_LEVEL_CORN_BUNKER",
+    "Translation": "Füllstand Maisbunker"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROFILE_1",
+    "Translation": "Profil 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_DIGESTER_DATA_PRESSURE",
+    "Translation": "Druck Fermenter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_NAME",
+    "Translation": "Name"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_NAME",
+    "Translation": "Name"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PATH",
+    "Translation": "Vollständiger Pfad"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PATH",
+    "Translation": "Full path"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE_TIME_USER",
+    "Translation": "Zeitstempel (Benutzer)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE_TIME_USER",
+    "Translation": "Timestamp (User)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE_TIME_UTC",
+    "Translation": "Zeitstempel (UTC)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE_TIME_UTC",
+    "Translation": "Timestamp (UTC)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Wert (skaliert)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Value (scaled)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_UNIT",
+    "Translation": "Einheit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_UNIT",
+    "Translation": "Unit"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FULL_NAME",
+    "Translation": "Datenpunkt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FULL_NAME",
+    "Translation": "Datapoint"
+  }
+]

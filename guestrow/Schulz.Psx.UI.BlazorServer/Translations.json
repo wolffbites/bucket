@@ -1,0 +1,3386 @@
+﻿[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HOME",
+    "Translation": "Home"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HOME",
+    "Translation": "Home"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_VISUALIZATION",
+    "Translation": "Visualisierung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_VISUALIZATION",
+    "Translation": "Visualization"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOLS",
+    "Translation": "Protokolle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOLS",
+    "Translation": "Protocols"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_1HOUR",
+    "Translation": "1 Stunde"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_1HOUR",
+    "Translation": "1 hour"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_TODAY",
+    "Translation": "Heute"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_TODAY",
+    "Translation": "Today"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_24HOURS",
+    "Translation": "24 Stunden"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_24HOURS",
+    "Translation": "24 hours"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CURRENTWEEK",
+    "Translation": "Aktuelle Woche"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CURRENTWEEK",
+    "Translation": "Current week"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_7DAYS",
+    "Translation": "7 Tage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_7DAYS",
+    "Translation": "7 days"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CURRENTMONTH",
+    "Translation": "Aktueller Monat"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CURRENTMONTH",
+    "Translation": "Current month"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_30DAYS",
+    "Translation": "30 Tage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_30DAYS",
+    "Translation": "30 days"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_90DAYS",
+    "Translation": "90 Tage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_90DAYS",
+    "Translation": "90 days"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_180DAYS",
+    "Translation": "180 Tage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_180DAYS",
+    "Translation": "180 days"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CUSTOM",
+    "Translation": "Benutzerdefiniert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_CUSTOM",
+    "Translation": "Custom"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_DATA",
+    "Translation": "Betriebsdaten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OPERATING_DATA",
+    "Translation": "Operating Data"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ERROR_MESSAGES",
+    "Translation": "Störmeldungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ERROR_MESSAGES",
+    "Translation": "Error Messages"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDINGS",
+    "Translation": "Feedings"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDINGS",
+    "Translation": "Fütterungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COUNTER_READINGS",
+    "Translation": "Counter Readings"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COUNTER_READINGS",
+    "Translation": "Zählerstände"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DAILY_OVERVIEWS",
+    "Translation": "Tagesübersichten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DAILY_OVERVIEWS",
+    "Translation": "Daily Overviews"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONFIGURATION",
+    "Translation": "Konfiguration"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONFIGURATION",
+    "Translation": "Configuration"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATA_MONITOR",
+    "Translation": "Datenmonitor"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATA_MONITOR",
+    "Translation": "Data Monitor"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS",
+    "Translation": "Konnektoren"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS",
+    "Translation": "Connectors"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_IMPORT",
+    "Translation": "Anlagenimport"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_IMPORT",
+    "Translation": "Plant Import"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_PARAMETER",
+    "Translation": "Anlagenparameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_PARAMETER",
+    "Translation": "Plant Parameter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MIXING",
+    "Translation": "Anmischung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MIXING",
+    "Translation": "Mixing"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIGESTION",
+    "Translation": "Fermentation"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIGESTION",
+    "Translation": "Digestion"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIGESTION_2",
+    "Translation": "Fermentation 2"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIGESTION_2",
+    "Translation": "Digestion 2"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GAS_CONVERTING",
+    "Translation": "Gasverarbeitung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GAS_CONVERTING",
+    "Translation": "Gas Converting"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Anlage"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT",
+    "Translation": "Plant"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OVERVIEW",
+    "Translation": "Übersicht"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OVERVIEW",
+    "Translation": "Overview"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_MESSAGE_TIMEOUT",
+    "Translation": "Zu viele Einträge für ausgewählte Filtereinstellungen vorhanden. Bitte Filter einschränken."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_MESSAGE_TIMEOUT",
+    "Translation": "Too many entries for current filter settings. Please restrict filter."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_MESSAGE_NO_DATA",
+    "Translation": "Keine Einträge für ausgewählte Filtereinstellungen vorhanden. Bitte Filter anpassen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_MESSAGE_NO_DATA",
+    "Translation": "No entries found for current filter settings. Please adjust filter."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Datum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE",
+    "Translation": "Date"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Kennzeichen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SHORT_REFERENCE_DESIGNATOR",
+    "Translation": "Designator"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Komponente"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COMPONENT",
+    "Translation": "Component"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MESSAGE",
+    "Translation": "Meldung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MESSAGE",
+    "Translation": "Message"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DURATION",
+    "Translation": "Dauer (h)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DURATION",
+    "Translation": "Duration (h)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FROM",
+    "Translation": "Von"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FROM",
+    "Translation": "From"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TO",
+    "Translation": "Bis"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TO",
+    "Translation": "To"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DESIGNATION",
+    "Translation": "Bezeichnung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DESIGNATION",
+    "Translation": "Designation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Wert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_VALUE",
+    "Translation": "Value"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SEARCH",
+    "Translation": "Suche ..."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SEARCH",
+    "Translation": "Search ..."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AUTO_REFRESH",
+    "Translation": "Auto-Refresh"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AUTO_REFRESH",
+    "Translation": "Auto refresh"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHOW_AGGREGATED_VALUES",
+    "Translation": "Zeige aggregierte Werte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SHOW_AGGREGATED_VALUES",
+    "Translation": "Show aggregated values"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_SUM",
+    "Translation": "Summe"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_SUM",
+    "Translation": "Sum"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MEAN",
+    "Translation": "Durchschnitt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MEAN",
+    "Translation": "Mean"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MINIMUM",
+    "Translation": "Minimum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MINIMUM",
+    "Translation": "Minimum"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MAXIMUM",
+    "Translation": "Maximum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AGGREGATION_VALUE_MAXIMUM",
+    "Translation": "Maximum"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GO_TO_PAGE",
+    "Translation": "Gehe zu Seite"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GO_TO_PAGE",
+    "Translation": "Go to page"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ENTRIES",
+    "Translation": "Einträge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ENTRIES",
+    "Translation": "entries"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_LEGAL_ABOUT",
+    "Translation": "Über"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_LEGAL_ABOUT",
+    "Translation": "About"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_LEGAL_IMPRINT",
+    "Translation": "Impressum"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_LEGAL_IMPRINT",
+    "Translation": "Imprint"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_LEGAL_PRIVACY",
+    "Translation": "Datenschutz"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_LEGAL_PRIVACY",
+    "Translation": "Privacy"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ALL",
+    "Translation": "Alle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ALL",
+    "Translation": "All"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_0",
+    "Translation": "Leitwarte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_0",
+    "Translation": "Control Center"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGA M1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGP M1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_VAR_NOT_ON_MODBUS_INTERFACE",
+    "Translation": "Variable not on modbus interface (intern variable / RefId '{0}')"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_VAR_NOT_ON_MODBUS_INTERFACE",
+    "Translation": "Variable nicht auf der Modbus Schnittstelle (Interne Variable / RefId '{0}')"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_OUT_OF_RANGE",
+    "Translation": "ByteAddress '{0}' not in range ({1})"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_OUT_OF_RANGE",
+    "Translation": "Byte Adresse '{0}' nicht im Bereich ({1})"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_DATATYPE_NOT_SUPPORTED",
+    "Translation": "Datatype '{0}' not supported"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_DATATYPE_NOT_SUPPORTED",
+    "Translation": "Datentyp '{0}' wird nicht unterstützt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_DATATYPE_NOT_SUPPORTED",
+    "Translation": "Datatype '{0}' with id '{1}' not supported"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_DATATYPE_NOT_SUPPORTED",
+    "Translation": "Datentyp '{0}' mit der id '{1}' wird nicht unterstützt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_UNKNOWN_DATATYPE",
+    "Translation": "Couldn't read WAGO datatype with id '{0}'"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_CODESYS_UNKNOWN_DATATYPE",
+    "Translation": "WAGO Datentyp mit der ID '{0}' konnte nicht gelesen werden"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_FULLNAME_DUPLICATE",
+    "Translation": "Fullname already exists"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_FULLNAME_DUPLICATE",
+    "Translation": "Variablenname existiert bereits"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_PSXSCHEMA_NAME_EMPTY",
+    "Translation": "Name can not be empty"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_PSXSCHEMA_NAME_EMPTY",
+    "Translation": "Name darf nicht leer sein"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_IMPORTED",
+    "Translation": "Imported"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_IMPORTED",
+    "Translation": "Importiert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_FAILED",
+    "Translation": "Failed"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_FAILED",
+    "Translation": "Fehlgeschlagen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_WARNING",
+    "Translation": "Imported with warning"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_WARNING",
+    "Translation": "Warnung mit Warnung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_SKIPPED",
+    "Translation": "Skipped"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_SKIPPED",
+    "Translation": "Übersprungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_NOT_SUPPORTED",
+    "Translation": "Not supported"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_NOT_SUPPORTED",
+    "Translation": "Nicht unterstützt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_UNKNOWN_STATUS",
+    "Translation": "Unknown status"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_STATUS_UNKNOWN_STATUS",
+    "Translation": "Unbekannter Status"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_SELECT_CONNECTOR",
+    "Translation": "Select connector"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_SELECT_CONNECTOR",
+    "Translation": "Konnektor auswählen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_SELECT_FILE",
+    "Translation": "Select file..."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_SELECT_FILE",
+    "Translation": "Datei auswählen..."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_SELECTION_HELP",
+    "Translation": "Alternatively, drag and drop the file here"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_SELECTION_HELP",
+    "Translation": "Alternativ hier Datei per Drag und Drop fallenlassen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_CONNECTOR_MUST_BE_SELECTED",
+    "Translation": "A connector must be selected"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_CONNECTOR_MUST_BE_SELECTED",
+    "Translation": "Ein Konnektor muss ausgewählt sein"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_MUST_BE_SELECTED",
+    "Translation": "A file must be selected"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_MUST_BE_SELECTED",
+    "Translation": "Eine Datei muss ausgewählt sein"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_WRONG_FILE_EXTENSION",
+    "Translation": "The selected file has an invalid file extension. Allowed file extensions are '{0}'"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_WRONG_FILE_EXTENSION",
+    "Translation": "Die ausgewählte Datei hat eine ungültige Dateiendung. Erlaubte Dateiendungen sind '{0}'"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_TO_BIG",
+    "Translation": "The selected file is to big ({0} MB). The maximum allowed file size is {1} MB"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_TO_BIG",
+    "Translation": "Die ausgewählte Datei ist zu groß ({0} MB). Die maximal zulässige Dateigröße ist {1} MB"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_NOT_ACCESSIBLE",
+    "Translation": "The selected file couldn't be opened"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_FILE_NOT_ACCESSIBLE",
+    "Translation": "Die ausgewählte Datei konnte nicht geöffnet werden"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_IMPORT_WITH_ERRORS",
+    "Translation": "Plantimport finished with errors ({0} successfull, {1} not imported [see status for more])"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_IMPORT_WITH_ERRORS",
+    "Translation": "Anlagenimport mit Fehlern abgeschlossen ({0} erfolgreich, {1} nicht importiert [siehe Status für mehr])"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_IMPORT_SUCCEEDED",
+    "Translation": "Plant-import completed successfully ({0} successfull)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_IMPORT_SUCCEEDED",
+    "Translation": "Anlagenimport erfolgreich abgeschlossen ({0} erfolgreich)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_VARIABLE_PREFIX",
+    "Translation": "Variable-prefix"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_VARIABLE_PREFIX",
+    "Translation": "Variablen-Präfix"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_IMPORT_ENTRY",
+    "Translation": "Import-entry"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_IMPORT_ENTRY",
+    "Translation": "Import-Eintrag"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_INFO",
+    "Translation": "Info"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTIMPORT_HEADER_INFO",
+    "Translation": "Info"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE_START",
+    "Translation": "Kommt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE_START",
+    "Translation": "Comes"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATE_END",
+    "Translation": "Geht"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATE_END",
+    "Translation": "Goes"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_LEVEL",
+    "Translation": "Typ"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_LEVEL",
+    "Translation": "Level"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOURCE",
+    "Translation": "Konnektor"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOURCE",
+    "Translation": "Connector"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOURCE_DETAILS",
+    "Translation": "Datenpunkt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOURCE_DETAILS",
+    "Translation": "Item"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_ACTUAL_AMOUNT",
+    "Translation": "Ist-Menge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_ACTUAL_AMOUNT",
+    "Translation": "Actual amount"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_TARGET_AMOUNT",
+    "Translation": "Soll-Menge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_TARGET_AMOUNT",
+    "Translation": "Target amount"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_UNIT_KG",
+    "Translation": "kg"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_UNIT_KG",
+    "Translation": "kg"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DAILY_OVERVIEW_TOTAL",
+    "Translation": "Gesamt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DAILY_OVERVIEW_TOTAL",
+    "Translation": "Total"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_SOURCE",
+    "Translation": "Quelle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_SOURCE",
+    "Translation": "Source"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_TARGET",
+    "Translation": "Ziel"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_TARGET",
+    "Translation": "Target"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING",
+    "Translation": "Projektierung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING",
+    "Translation": "Projecting"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_USECASE",
+    "Translation": "Anwendungsfall"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_USECASE",
+    "Translation": "Use-Case"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_CONFIGURATION",
+    "Translation": "Konfiguration"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_CONFIGURATION",
+    "Translation": "Configuration"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_SHOW_CHANGES",
+    "Translation": "Änderungen anzeigen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_SHOW_CHANGES",
+    "Translation": "Show changes"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_NO_CONFIGURATION",
+    "Translation": "Es wurde keine Konfiguration ausgewählt."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_NO_CONFIGURATION",
+    "Translation": "No configuration has been selected."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_ORIGINAL_FILE",
+    "Translation": "Original"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_ORIGINAL_FILE",
+    "Translation": "Original"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_MODIFIED_FILE",
+    "Translation": "Geändert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_MODIFIED_FILE",
+    "Translation": "Modified"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_ERRORMESSAGES",
+    "Translation": "Protokoll (\"Störmeldungen\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_ERRORMESSAGES",
+    "Translation": "Protocol (\"Errormessages\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_OPERATINGDATA",
+    "Translation": "Protokoll (\"Betriebsdaten\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_OPERATINGDATA",
+    "Translation": "Protocol (\"Operating data\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_FEEDINGS",
+    "Translation": "Protokoll (\"Fütterungen\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_FEEDINGS",
+    "Translation": "Protocol (\"Feedings\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_COUNTERREADINGS",
+    "Translation": "Protokoll (\"Zählerstände\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_COUNTERREADINGS",
+    "Translation": "Protocol (\"Counter readings\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_DAILYOVERVIEW",
+    "Translation": "Protokoll (\"Tagesübersicht\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PROTOCOL_DAILYOVERVIEW",
+    "Translation": "Protocol (\"Daily overview\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECTING_PLANTPARAMETER",
+    "Translation": "Anlagenparameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECTING_PLANTPARAMETER",
+    "Translation": "Plant parameter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_APPEARANCE",
+    "Translation": "Aussehen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_APPEARANCE",
+    "Translation": "Appearance"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_CONNECTORSTATUSCHANGED",
+    "Translation": "Auslöser (Statusänderung von Konnektor)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_CONNECTORSTATUSCHANGED",
+    "Translation": "Trigger (status change of connector)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Auslöser (Wertänderung von Datenpunkt)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ERRORMESSAGE_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Trigger (value change of data point)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATINGDATA_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Auslöser (Wertänderung von Datenpunkt)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OPERATINGDATA_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Trigger (value change of data point)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Auslöser (Wertänderung von Datenpunkt)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Trigger (value change of data point)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COUNTERREADING_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Zählerstand (Wertänderung von Datenpunkt)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COUNTERREADING_CONFIGURATION_ITEMVALUECHANGED",
+    "Translation": "Counter reading (value change of data point)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DAILYOVERVIEW_CONFIGURATION_AUTOMATIC",
+    "Translation": "Automatisch (aus Fütterung und Zählerstand)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DAILYOVERVIEW_CONFIGURATION_AUTOMATIC",
+    "Translation": "Automatic (from feeding und counter reading)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTPARAMETER_CONFIGURATION_PARAMETERS",
+    "Translation": "Parameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTPARAMETER_CONFIGURATION_PARAMETERS",
+    "Translation": "Parameters"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONFIGURATION_TRANSLATION",
+    "Translation": "Übersetzungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONFIGURATION_TRANSLATION",
+    "Translation": "Translations"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONFIGURATION_APPSETTINGS",
+    "Translation": "Sonstige (\"AppSettings\")"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONFIGURATION_APPSETTINGS",
+    "Translation": "Other (\"Appsettings\")"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_CREATE_NEW",
+    "Translation": "Neuen Konnektor erstellen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_CREATE_NEW",
+    "Translation": "Create new connector"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_TITLE",
+    "Translation": "Konnektor '{0}' löschen?"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_TITLE",
+    "Translation": "Delete connector '{0}'?"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_DESCRIPTION",
+    "Translation": "Der Konnektor mit allen dazugehörenden Datenpunkten wird unwiderruflich gelöscht."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_DESCRIPTION",
+    "Translation": "The connector with all associated data points will be irrevocable deleted."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_BUTTON_CONFIRM",
+    "Translation": "Löschen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_BUTTON_CONFIRM",
+    "Translation": "Delete"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_BUTTON_CANCEL",
+    "Translation": "Abbrechen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_MASTER_DELETE_BUTTON_CANCEL",
+    "Translation": "Cancel"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_NAME",
+    "Translation": "Name"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_NAME",
+    "Translation": "Name"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_TYPE",
+    "Translation": "Typ"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_TYPE",
+    "Translation": "Type"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_DESCRIPTION",
+    "Translation": "Beschreibung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_DESCRIPTION",
+    "Translation": "Description"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_CONFIGURATION",
+    "Translation": "Konfiguration"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_CONFIGURATION",
+    "Translation": "Configuration"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_EDIT_CONFIGURATION",
+    "Translation": "Bearbeiten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_EDIT_CONFIGURATION",
+    "Translation": "Edit"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_POLLING_INTERVAL",
+    "Translation": "Polling Interval"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_POLLING_INTERVAL",
+    "Translation": "Polling interval"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_STATUS",
+    "Translation": "Status"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_LAST_CHANGE_METADATA",
+    "Translation": "Letzte Änderung - Metadata"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_LAST_CHANGE_METADATA",
+    "Translation": "Last change - metadata"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_ENABLE",
+    "Translation": "An"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_ENABLE",
+    "Translation": "On"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_DISABLE",
+    "Translation": "Aus"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_DISABLE",
+    "Translation": "Off"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_READ_WRITE",
+    "Translation": "Voll-Zugriff"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_READ_WRITE",
+    "Translation": "Full Access"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_READ_ONLY",
+    "Translation": "Lese-Zugriff"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_READ_ONLY",
+    "Translation": "Read Access"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_CONNECTORID",
+    "Translation": "Konnektor-ID"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_DETAIL_CONNECTORID",
+    "Translation": "Connector-ID"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_URL",
+    "Translation": "Url"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_URL",
+    "Translation": "Url"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_PORT",
+    "Translation": "Port"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_PORT",
+    "Translation": "Port"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_SLAVEID",
+    "Translation": "SlaveID"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_SLAVEID",
+    "Translation": "SlaveID"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_ENDIANESS",
+    "Translation": "Endianess"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_ENDIANESS",
+    "Translation": "Endianess"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_BYTESWAP",
+    "Translation": "ByteSwap"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_MODBUS_BYTESWAP",
+    "Translation": "ByteSwap"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_URL",
+    "Translation": "Url"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_URL",
+    "Translation": "Url"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_USERNAME",
+    "Translation": "Nutzername"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_USERNAME",
+    "Translation": "Username"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_PASSWORD",
+    "Translation": "Passwort"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_PASSWORD",
+    "Translation": "Password"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_PUBLISHING_INTERVAL",
+    "Translation": "PublishingInterval"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_PUBLISHING_INTERVAL",
+    "Translation": "PublishingInterval"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_SAMPLING_INTERVAL",
+    "Translation": "SamplingInterval"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_SAMPLING_INTERVAL",
+    "Translation": "SamplingInterval"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_SAMPLING_QUEUE_SIZE",
+    "Translation": "SamplingQueueSize"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_SAMPLING_QUEUE_SIZE",
+    "Translation": "SamplingQueueSize"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_DISCARD_OLDEST",
+    "Translation": "DiscardOldest"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_DISCARD_OLDEST",
+    "Translation": "DiscardOldest"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_TOTAL_QUEUE_SIZE",
+    "Translation": "TotalQueueSize"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONNECTORS_CONFIG_OPCUA_TOTAL_QUEUE_SIZE",
+    "Translation": "TotalQueueSize"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_CONFIGURATION_DISPLAYNAME",
+    "Translation": "Messdaten konfiguration"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_CONFIGURATION_DISPLAYNAME",
+    "Translation": "Measurement data configuration"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA",
+    "Translation": "Messdaten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA",
+    "Translation": "Measurement data"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DISPLAYABLE_DATA",
+    "Translation": "Anzuzeigende Messdaten:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DISPLAYABLE_DATA",
+    "Translation": "Displayable measurement data:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_BUTTON_RESET",
+    "Translation": "Reset"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_BUTTON_RESET",
+    "Translation": "Reset"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CHART_NO_DATA",
+    "Translation": "Keine Daten verfügbar"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CHART_NO_DATA",
+    "Translation": "No data available"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OTHER",
+    "Translation": "Sonstige"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OTHER",
+    "Translation": "Other"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AUTO",
+    "Translation": "Auto"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AUTO",
+    "Translation": "Auto"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SEMI-AUTO",
+    "Translation": "Halb-Auto"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SEMI-AUTO",
+    "Translation": "Semi-Auto"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MANUAL",
+    "Translation": "Hand"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MANUAL",
+    "Translation": "Manual"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLOATINGPOINT_NDECIMALPLACES",
+    "Translation": "Der Wert darf maximal {0} Dezimalstellen haben."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLOATINGPOINT_NDECIMALPLACES",
+    "Translation": "Value must have maximum {0} decimal places."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLOATINGPOINT_NMAXDIGITS",
+    "Translation": "Der Wert darf maximal {0} Ziffern haben."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLOATINGPOINT_NMAXDIGITS",
+    "Translation": "Value must have maximum {0} digits."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HH_MM_INVALID_FORMAT",
+    "Translation": "Ungültiges Zeitformat im Feld {0}."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HH_MM_INVALID_FORMAT",
+    "Translation": "Invalid time format in field {0}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HH_MM_INVALID_LIMITS",
+    "Translation": "Der Zeitwert im Feld {0} muss zwischen {1} und {2} liegen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HH_MM_INVALID_LIMITS",
+    "Translation": "Time value of {0} must be between {1} and {2}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MM_SS_INVALID_LIMITS",
+    "Translation": "Der Zeitwert im Feld {0} muss zwischen {1} und {2} liegen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MM_SS_INVALID_LIMITS",
+    "Translation": "Time value of {0} must be between {1} and {2}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MM_SS_INVALID_FORMAT",
+    "Translation": "Ungültiges Zeitformat im Feld {0}."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MM_SS_INVALID_FORMAT",
+    "Translation": "Invalid time format in field {0}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HH_MM_SS_INVALID_FORMAT",
+    "Translation": "Ungültiges Zeitformat im Feld {0}."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HH_MM_SS_INVALID_FORMAT",
+    "Translation": "Invalid time format in field {0}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HH_MM_SS_INVALID_LIMITS",
+    "Translation": "Der Zeitwert im Feld {0} muss zwischen {1} und {2} liegen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HH_MM_SS_INVALID_LIMITS",
+    "Translation": "Time value of {0} must be between {1} and {2}."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_TITLE",
+    "Translation": "Parameter gespeichert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_TITLE",
+    "Translation": "Parameters were saved"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_BODY",
+    "Translation": "Die geänderten Parameter wurden erfolgreich gespeichert."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_BODY",
+    "Translation": "The changed parameters were successfully saved."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_SAVED_PARAMETERS_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_TITLE",
+    "Translation": "Bitte Eingaben korrigieren"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_TITLE",
+    "Translation": "Please correct your entries"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_BODY_LINE_1",
+    "Translation": "Eine oder mehrere Eingaben sind ungültig."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_BODY_LINE_1",
+    "Translation": "One or more entries are invalid."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_BODY_LINE_2",
+    "Translation": "Bitte korrigiere die markierten Felder."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_BODY_LINE_2",
+    "Translation": "Please correct the marked fields."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_INCORRECT_PARAMETERS_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_NUMBER",
+    "Translation": "Feld '{0}' muss eine Zahl sein."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_NUMBER",
+    "Translation": "Field '{0}' must be a number."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONFIGURATION_EDITOR_LAST_ERROR_MESSAGE_HEADER",
+    "Translation": "Letzter Fehler (bitte beheben und erneut speichern):"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONFIGURATION_EDITOR_LAST_ERROR_MESSAGE_HEADER",
+    "Translation": "Last error (please fix and save again):"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_NO_INPUT",
+    "Translation": "Die Eingabe ist leer."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_NO_INPUT",
+    "Translation": "The input is empty."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_MISSING_PROPERTY",
+    "Translation": "Fehlende Eigenschaft:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_MISSING_PROPERTY",
+    "Translation": "Missing Property:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_INPUT_WITH_LINE_AND_POSITION",
+    "Translation": "Fehler in Zeile {0}, Position {1}:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_INPUT_WITH_LINE_AND_POSITION",
+    "Translation": "Error in line {0}, position {1}:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_GENERAL_ERROR",
+    "Translation": "Allgemeiner Fehler:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_GENERAL_ERROR",
+    "Translation": "General error:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTDIAGRAM_DIALOG_CONTROL",
+    "Translation": "Handsteuerung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTDIAGRAM_DIALOG_CONTROL",
+    "Translation": "Manual Control"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANTDIAGRAM_DIALOG_PARAMETER",
+    "Translation": "Parameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANTDIAGRAM_DIALOG_PARAMETER",
+    "Translation": "Parameters"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DURATIONS",
+    "Translation": "Zeiten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DURATIONS",
+    "Translation": "Durations"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TO_TIME",
+    "Translation": "Bis Uhrzeit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TO_TIME",
+    "Translation": "To time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FROM_TIME",
+    "Translation": "Von Uhrzeit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FROM_TIME",
+    "Translation": "From time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATING_TIME",
+    "Translation": "Betriebsdauer"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OPERATING_TIME",
+    "Translation": "Operating time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_BREAK_DURATION",
+    "Translation": "Pausendauer"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_BREAK_DURATION",
+    "Translation": "Break duration"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_VALVE",
+    "Translation": "Ventil"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_VALVE",
+    "Translation": "Valve"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ON",
+    "Translation": "An"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ON",
+    "Translation": "On"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OFF",
+    "Translation": "Aus"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OFF",
+    "Translation": "Off"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MULTIPLE_BOOLEAN_DROPDOWN_SELECT_OPTION",
+    "Translation": "Bitte eine Option wählen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MULTIPLE_BOOLEAN_DROPDOWN_SELECT_OPTION",
+    "Translation": "Please choose an option"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLOATINGPOINT_GREATER_THAN",
+    "Translation": "Der Wert muss größer oder gleich {0} sein"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLOATINGPOINT_GREATER_THAN",
+    "Translation": "Value must be greater or equal to {0}"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLOATINGPOINT_LESS_THAN",
+    "Translation": "Der Wert muss kleiner oder gleich {0} sein"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLOATINGPOINT_LESS_THAN",
+    "Translation": "Value must be less or equal to {0}"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_VALUE",
+    "Translation": "Gültig: {0} - {1}"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_VALUE",
+    "Translation": "Valid: {0} - {1}"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_INVALID_CALCULATION",
+    "Translation": "Ungültige Berechnung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_INVALID_CALCULATION",
+    "Translation": "Invalid calculation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_TRANSLATION_CONFIGURATION_DISPLAYNAME",
+    "Translation": "Übersetzungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_TRANSLATION_CONFIGURATION_DISPLAYNAME",
+    "Translation": "Translations"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PUMP",
+    "Translation": "Pumpe"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PUMP",
+    "Translation": "Pump"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONTROL_MANUAL_OPERATION",
+    "Translation": "Ansteuerung (Handbetrieb)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONTROL_MANUAL_OPERATION",
+    "Translation": "Control (manual operation)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SETPOINT",
+    "Translation": "Sollwert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SETPOINT",
+    "Translation": "Setpoint"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MIN_TIME",
+    "Translation": "von Uhrzeit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MIN_TIME",
+    "Translation": "Min. time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MAX_TIME",
+    "Translation": "bis Uhrzeit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MAX_TIME",
+    "Translation": "Max. time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONVEYOR",
+    "Translation": "Förderer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONVEYOR_PROCESS",
+    "Translation": "Fördervorgang"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONVEYOR",
+    "Translation": "Conveyor"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONTROL_MODE",
+    "Translation": "Steuerungsmodus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PUMP_PROCESS",
+    "Translation": "Pumpvorgang"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONTROL_MODE",
+    "Translation": "Control mode"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONTROL_ACCORDING_TO",
+    "Translation": "Steuerung nach"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONTROL_ACCORDING_TO",
+    "Translation": "According to"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SUMMER",
+    "Translation": "Sommer"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SUMMER",
+    "Translation": "Summer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_WINTER",
+    "Translation": "Winter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_WINTER",
+    "Translation": "Winter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AGITATOR",
+    "Translation": "Rührer"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AGITATOR",
+    "Translation": "Agitator"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPEN",
+    "Translation": "Auf"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_OPEN",
+    "Translation": "Open"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CLOSE",
+    "Translation": "Zu"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CLOSE",
+    "Translation": "Close"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLARE",
+    "Translation": "Fackel"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLARE",
+    "Translation": "Flare"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SLURRY",
+    "Translation": "Gülle"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SLURRY",
+    "Translation": "SLURRY"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_REZICULATE",
+    "Translation": "Rezirkulat"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_REZICULATE",
+    "Translation": "Recirculate"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CEREALS",
+    "Translation": "Getreide"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CEREALS",
+    "Translation": "Cereals"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_WATER",
+    "Translation": "Wasser"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_WATER",
+    "Translation": "Water"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CORN",
+    "Translation": "Mais"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CORN",
+    "Translation": "Corn"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_AMOUNT",
+    "Translation": "Menge"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_AMOUNT",
+    "Translation": "Amount"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FLOW_RATE",
+    "Translation": "Durchsatz"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FLOW_RATE",
+    "Translation": "Flow rate"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONTROL",
+    "Translation": "Steuerung"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CHP",
+    "Translation": "BHKW"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_PERFORMANCE_ACCORDING_TO_PRESSURE",
+    "Translation": "Leistung nach Druck"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_60_ON",
+    "Translation": "60% - Ein"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_60_OFF",
+    "Translation": "60% - Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_70_ON",
+    "Translation": "70% - Ein"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_70_OFF",
+    "Translation": "70% - Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_80_ON",
+    "Translation": "80% - Ein"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_80_OFF",
+    "Translation": "80% - Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_90_ON",
+    "Translation": "90% - Ein"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_90_OFF",
+    "Translation": "90% - Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_100_ON",
+    "Translation": "100% - Ein"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_CHP_100_OFF",
+    "Translation": "100% - Aus"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEED_RATE",
+    "Translation": "Durchsatz"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TIMES",
+    "Translation": "Zeiten"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATION_DURATION",
+    "Translation": "Betriebsdauer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_OPERATION_RANGE",
+    "Translation": "Betriebsbereich"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TURN_ON_PRESSURE",
+    "Translation": "Einschaltdruck"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TURN_OFF_PRESSURE",
+    "Translation": "Ausschaltdruck"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_RUN",
+    "Translation": "Testlauf"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_STARTING_TIME",
+    "Translation": "Startzeit"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RELEASE",
+    "Translation": "Freigabe"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SHREDDER_AND_PUMP",
+    "Translation": "Zerkleinerer + Pumpe"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_INTERVAL",
+    "Translation": "Fütterungsabstand"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FIXED_TIMES",
+    "Translation": "Feste Zeiten"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_ACCORDING_TO",
+    "Translation": "Fütterung nach"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_KNOCKER",
+    "Translation": "Klopfer"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECT_ENGINEER_MODE_ON",
+    "Translation": "Projektierer-Ansicht aktiviert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECT_ENGINEER_MODE_ON",
+    "Translation": "Project engineer view mode is ON"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROJECT_ENGINEER_MODE_EXPLANATION",
+    "Translation": "Gilt nur innerhalb dieses Tabs. Um zur Anwender-Ansicht zurückzukehren, entweder Seite neu laden oder Schaltfläche im Navigationsmenü nutzen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROJECT_ENGINEER_MODE_EXPLANATION",
+    "Translation": "Only applies within this tab. To return to the user view, either reload the page or use the button in the navigation menu."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EXIT_PRJECT_ENGINEER",
+    "Translation": "Zur Anwender-Ansicht"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_EXIT_PRJECT_ENGINEER",
+    "Translation": "Exit to User Mode View"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENT_CHART_FILTER_MESSAGE_NO_DATA",
+    "Translation": "Keine Daten für ausgewählte Filtereinstellungen vorhanden. Bitte Filter anpassen."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENT_CHART_FILTER_MESSAGE_NO_DATA",
+    "Translation": "No data found for current filter settings. Please adjust filter."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_RECIRCULATION",
+    "Translation": "Dosierparameter - Rezirkulat"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_RECIRCULATION",
+    "Translation": "Dosing Parameters - Recirculation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_WATER",
+    "Translation": "Dosierparameter - Wasser"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_WATER",
+    "Translation": "Dosing Parameters - Water"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_SOLID",
+    "Translation": "Dosierparameter - Feststoff"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_SOLID",
+    "Translation": "Dosing Parameters - Solid"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_EFFLUENT",
+    "Translation": "Dosierparameter - Effluent"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DOSING_PARAMETERS_EFFLUENT",
+    "Translation": "Dosing Parameters - Effluent"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING",
+    "Translation": "Fütterung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING",
+    "Translation": "Feeding"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_HEATING",
+    "Translation": "Heizung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_HEATING",
+    "Translation": "Heating"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SERVICE",
+    "Translation": "Service"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SERVICE",
+    "Translation": "Service"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SEPARATION",
+    "Translation": "Separation"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SEPARATION",
+    "Translation": "Separation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DEMO",
+    "Translation": "Demo"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DEMO",
+    "Translation": "Demo"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ACCORDION_1",
+    "Translation": "Akkordeon 1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ACCORDION_1",
+    "Translation": "Accordion 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GROUP_1",
+    "Translation": "Gruppe 1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GROUP_1",
+    "Translation": "Group 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_BOOLEAN",
+    "Translation": "Boolean"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_BOOLEAN",
+    "Translation": "Boolean"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_MODE",
+    "Translation": "Fütterungsmodus"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_MODE",
+    "Translation": "Feeding Mode"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDCONTROL",
+    "Translation": "Feedcontrol"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDCONTROL",
+    "Translation": "Feedcontrol"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TIME_PATTERN",
+    "Translation": "Zeitraster"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TIME_PATTERN",
+    "Translation": "Time Pattern"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ENABLE",
+    "Translation": "Auf"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ENABLE",
+    "Translation": "Enabled"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MAX_DOSING_TIME_1",
+    "Translation": "Max. Dosierungzeit 1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MAX_DOSING_TIME_1",
+    "Translation": "Max. DosingTime 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MAX_DOSING_TIME_2",
+    "Translation": "Max. Dosierungzeit 2"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MAX_DOSING_TIME_2",
+    "Translation": "Max. DosingTime 2"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEED_CONTROL_SET_LEVEL",
+    "Translation": "Futterkontrollebene"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEED_CONTROL_SET_LEVEL",
+    "Translation": "Feed Control Level"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MAX_RUNOUT_TIME_1",
+    "Translation": "Max. Auslaufzeit"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MAX_RUNOUT_TIME_1",
+    "Translation": "Max Runout Time"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_ALARM_SETTINGS",
+    "Translation": "Alarmeinstellungen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_ALARM_SETTINGS",
+    "Translation": "Alarm Settings"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATION",
+    "Translation": "Telefonkanal Sammelstörung deaktivieren"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATION",
+    "Translation": "Deactivate alarm telephone calls"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATED_FROM",
+    "Translation": "Von:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATED_FROM",
+    "Translation": "From:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATED_TO",
+    "Translation": "Bis:"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PHONE_ALARM_DEACTIVATED_TO",
+    "Translation": "To:"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SET_POINT_PRESSURE",
+    "Translation": "Drucksollwert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SET_POINT_PRESSURE",
+    "Translation": "Set point Pressure"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SETPOINT_KP",
+    "Translation": "Sollwert KP"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SETPOINT_KP",
+    "Translation": "Set Point KP"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SETPOINT_TI",
+    "Translation": "Sollwert TI"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SETPOINT_TI",
+    "Translation": "Set Point TI"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_STARTVALUE",
+    "Translation": "Startwert"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_STARTVALUE",
+    "Translation": "Start Value"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_COUNTER_FLOWRATE_DIGESTATE",
+    "Translation": "Durchflussrate des Gärrestes"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_COUNTER_FLOWRATE_DIGESTATE",
+    "Translation": "Digestate flow rate"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECIPES",
+    "Translation": "Rezepte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECIPES",
+    "Translation": "Recipes"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECIPE",
+    "Translation": "Rezept"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECIPE",
+    "Translation": "Recipe"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECIPE_1",
+    "Translation": "Rezept 1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECIPE_1",
+    "Translation": "Recipe 1"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECIPE_2",
+    "Translation": "Rezept 2"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECIPE_2",
+    "Translation": "Recipe 2"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECYCLATE",
+    "Translation": "Rezirkulat"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECYCLATE",
+    "Translation": "Recyclate"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GRAIN",
+    "Translation": "Getreide"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GRAIN",
+    "Translation": "Grain"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOLID",
+    "Translation": "Feststoff"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOLID",
+    "Translation": "SOLID"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIGESTATE",
+    "Translation": "Gärrest"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIGESTATE",
+    "Translation": "Digestate"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TOTAL",
+    "Translation": "Gesamt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TOTAL",
+    "Translation": "Total"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MIXING_RECIPE",
+    "Translation": "Anmischung Rezepten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MIXING_RECIPE",
+    "Translation": "Mixing Recipes"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PARAMETER",
+    "Translation": "Parameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PARAMETER",
+    "Translation": "Parameter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MIX",
+    "Translation": "Rühren"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MIX",
+    "Translation": "Mix"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DAILY_QUANTITY",
+    "Translation": "Tagesmenge (m3/Tag)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DAILY_QUANTITY",
+    "Translation": "Daily quantity (m3/day)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDINGS_PER_DAY",
+    "Translation": "Fütterungen pro Tag"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDINGS_PER_DAY",
+    "Translation": "Feedings per day"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FEEDING_DURATION",
+    "Translation": "Dauer einer Fütterung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FEEDING_DURATION",
+    "Translation": "Duration of a feeding"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TIME_BETWEEN_FEEDING",
+    "Translation": "Zeit zwischen Fütterung"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TIME_BETWEEN_FEEDING",
+    "Translation": "Time between feedings"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CHECKSUM_PERCENTUALS",
+    "Translation": "Prüfsumme Anteile"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CHECKSUM_PERCENTUALS",
+    "Translation": "Checksum shares"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_QUANTITY_PER_OPERATION",
+    "Translation": "Menge pro Vorgang"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_QUANTITY_PER_OPERATION",
+    "Translation": "Quantity per operation"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TOTAL_DAILY_QUANTITY",
+    "Translation": "Gesamt (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TOTAL_DAILY_QUANTITY",
+    "Translation": "Total (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SLURRY_PERC",
+    "Translation": "Gülle (Eingabe Anteil)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SLURRY_PERC",
+    "Translation": "Slurry (Enter share)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECYCLATE_PERC",
+    "Translation": "Rezirkulat (Eingabe Anteil)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECYCLATE_PERC",
+    "Translation": "Recyclate (Enter share)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_WATER_PERC",
+    "Translation": "Wasser (Eingabe Anteil)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_WATER_PERC",
+    "Translation": "Water (Enter share)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GRAIN_PERC",
+    "Translation": "Getreide (Eingabe Anteil)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GRAIN_PERC",
+    "Translation": "Grain (Enter share)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOLID_PERC",
+    "Translation": "Mais (Eingabe Anteil)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOLID_PERC",
+    "Translation": "Corn (Enter share)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SLURRY_QUANTITY",
+    "Translation": "Gülle (Menge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SLURRY_QUANTITY",
+    "Translation": "Slurry (Quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECYCLATE_QUANTITY",
+    "Translation": "Rezirkulat (Menge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECYCLATE_QUANTITY",
+    "Translation": "Recyclate (Quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_WATER_QUANTITY",
+    "Translation": "Wasser (Menge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_WATER_QUANTITY",
+    "Translation": "Water (Quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GRAIN_QUANTITY",
+    "Translation": "Getreide (Menge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GRAIN_QUANTITY",
+    "Translation": "Grain (Quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOLID_QUANTITY",
+    "Translation": "Mais (Menge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOLID_QUANTITY",
+    "Translation": "Corn (Quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SLURRY_DAILY_QUANTITY",
+    "Translation": "Gülle (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SLURRY_DAILY_QUANTITY",
+    "Translation": "Slurry (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_RECYCLATE_DAILY_QUANTITY",
+    "Translation": "Rezirkulat (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_RECYCLATE_DAILY_QUANTITY",
+    "Translation": "Recyclate (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_WATER_DAILY_QUANTITY",
+    "Translation": "Wasser (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_WATER_DAILY_QUANTITY",
+    "Translation": "Water (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_GRAIN_DAILY_QUANTITY",
+    "Translation": "Getreide (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_GRAIN_DAILY_QUANTITY",
+    "Translation": "Grain (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_SOLID_DAILY_QUANTITY",
+    "Translation": "Mais (Tagesmenge)"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_SOLID_DAILY_QUANTITY",
+    "Translation": "Corn (Daily quantity)"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_CONTROL_CENTER",
+    "Translation": "Leitwarte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_CONTROL_CENTER",
+    "Translation": "Control Center"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATAMONITOR_DATA_NOT_FOUND",
+    "Translation": "Keine Datenpunkte gefunden."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATAMONITOR_DATA_NOT_FOUND",
+    "Translation": "No data points found."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATAMONITOR_DATA_POINTS",
+    "Translation": "Datenpunkte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATAMONITOR_DATA_POINTS",
+    "Translation": "Data points"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATAMONITOR_SEARCH_RESULTS_IN",
+    "Translation": "Suchergebnisse in"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATAMONITOR_SEARCH_RESULTS_IN",
+    "Translation": "Search results in"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DATAMONITOR_SEARCH",
+    "Translation": "Suche"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DATAMONITOR_SEARCH",
+    "Translation": "Search"
+  }, {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_DROPDOWN_DEFAULT",
+    "Translation": "Weitere Daten..."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_DROPDOWN_DEFAULT",
+    "Translation": "Further data..."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_TOTAL",
+    "Translation": "Gesamt"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_TOTAL",
+    "Translation": "Total"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_TRUE",
+    "Translation": "Wahr"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_TRUE",
+    "Translation": "true"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_FALSE",
+    "Translation": "Falsch"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_FALSE",
+    "Translation": "false"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_MULTIPLE_BOOL_FIELD_NAME",
+    "Translation": "Rezept Mix"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_MULTIPLE_BOOL_FIELD_NAME",
+    "Translation": "Recipe mix"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_SCALE_PARAMETERS",
+    "Translation": "Waagenparameter"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_TEST_PLANTDIAGRAM_DIALOGSETTING_SCALE_PARAMETERS",
+    "Translation": "Scale parameter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_COLUMN_FILTER",
+    "Translation": "Spalte filtern"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_COLUMN_FILTER",
+    "Translation": "Filter column"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_GRID_GREATERTHAN",
+    "Translation": "Größer als"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_GRID_GREATERTHAN",
+    "Translation": "Greather than"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_GRID_LESSTHAN",
+    "Translation": "Kleiner als"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_GRID_LESSTHAN",
+    "Translation": "Less than"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_GRID_GREATERTHANOREQUAL",
+    "Translation": "Größer als oder gleich"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_GRID_GREATERTHANOREQUAL",
+    "Translation": "Greather than or equal"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_GRID_LESSTHANOREQUAL",
+    "Translation": "Kleiner als oder gleich"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_GRID_LESSTHANOREQUAL",
+    "Translation": "Less than or equal"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_GRID_ALLOW_NULL_VALUES",
+    "Translation": "NULL Werte anzeigen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_GRID_ALLOW_NULL_VALUES",
+    "Translation": "Show NULL values"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_LIST_TYPEAHEAD",
+    "Translation": "Liste durchsuchen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_LIST_TYPEAHEAD",
+    "Translation": "Search list"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_TEXT_SEARCH_OPERATOR_CONTAINS",
+    "Translation": "Enthält"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_TEXT_SEARCH_OPERATOR_CONTAINS",
+    "Translation": "Contains"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_INVALID_DURATION_FORMAT",
+    "Translation": "Gültig ist eine Eingabe im Format {0}"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_INVALID_DURATION_FORMAT",
+    "Translation": "Valid input format is {0}"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_FILTER_INVALID_NUMERIC_VALUE",
+    "Translation": "Gültig ist eine ganze Zahl ohne Nachkommastellen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_FILTER_INVALID_NUMERIC_VALUE",
+    "Translation": "Valid input format is a whole number without decimal places"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_TITLE",
+    "Translation": "Daten exportieren"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_TITLE",
+    "Translation": "Export data"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DOWNLOAD_BUTTON",
+    "Translation": "Herunterladen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DOWNLOAD_BUTTON",
+    "Translation": "Download"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_EXPORT_FILE_TYPE",
+    "Translation": "Dateityp"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_EXPORT_FILE_TYPE",
+    "Translation": "File type"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_OK_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_CANCEL_BUTTON",
+    "Translation": "Abbrechen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_CANCEL_BUTTON",
+    "Translation": "Cancel"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_TITLE",
+    "Translation": "Bitte Filter anpassen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_TITLE",
+    "Translation": "Please adjust filter"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_LINE1",
+    "Translation": "Keine Daten vorhanden."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_LINE1",
+    "Translation": "No data available."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_LINE2",
+    "Translation": "Bitte den Filter so anpassen, dass Daten angezeigt werden."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DATA_NO_DATA_LINE2",
+    "Translation": "Please adjust the filter so that data is being displayed."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_TITLE",
+    "Translation": "Bitte Filter weiter einschränken"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_TITLE",
+    "Translation": "Please further restrict filters"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LINE1",
+    "Translation": "Zu viele Daten vorhanden."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LINE1",
+    "Translation": "Too much data available."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LINE2",
+    "Translation": "Bitte schränke den Filter weiter ein, z. B. durch eine kürzere Zeitspanne."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LINE2",
+    "Translation": "Please limit the filter further, i.e. by a shorter period of time."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LIMIT",
+    "Translation": "Mit dem ausgewählten Dateityp können maximal {0} Einträge exportiert werden."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_MAX_ROWCOUNT_LIMIT",
+    "Translation": "A maximum of {0} entries can be exported with the selected file type."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_NO_COLUMNS_SELECTED_TITLE",
+    "Translation": "Bitte Datenspalten wählen"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_NO_COLUMNS_SELECTED_TITLE",
+    "Translation": "Please select data columns"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_NO_COLUMNS_SELECTED_TEXT",
+    "Translation": "Es wurden keine Datenspalten ausgewählt."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_NO_COLUMNS_SELECTED_TEXT",
+    "Translation": "No data columns were selected."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_TITLE",
+    "Translation": "Export wird vorbereitet"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_TITLE",
+    "Translation": "Export is being prepared"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_MESSAGE_LINE1",
+    "Translation": "Die Vorbereitung dauert möglicherweise ein paar Minuten."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_MESSAGE_LINE1",
+    "Translation": "The preparation may take a few minutes."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_MESSAGE_LINE2",
+    "Translation": "Bitte bestätigen und warten bis der Download automatisch startet."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_DIALOG_EXPORT_DELAY_MESSAGE_LINE2",
+    "Translation": "Please confirm and wait until the download starts automatically."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_SHOW_ALL_ACTIVE",
+    "Translation": "Alle aktiven"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PROTOCOL_CHIP_SHOW_ALL_ACTIVE",
+    "Translation": "All active"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_TITLE",
+    "Translation": "Keine Daten"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_TITLE",
+    "Translation": "No data"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_LINE",
+    "Translation": "Keine Daten ausgewählt. Wähle mindestens einen Datenpunkt aus."
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_LINE",
+    "Translation": "No data selected. Choose at least one datapoint."
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_BUTTON",
+    "Translation": "Ok"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_MEASUREMENTDATA_DIALOG_EXPORT_DIAGRAM_NO_DATA_BUTTON",
+    "Translation": "Ok"
+  }
+]

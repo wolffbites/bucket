@@ -1,0 +1,5022 @@
+{
+  "id": "Diagrams/bgp-m1/gas-processing.json",
+  "version": "0.1",
+  "components": [
+    {
+      "instanceId": "a224f9b6-d0eb-49e5-8604-fa85294ab0f1",
+      "canvas": {
+        "posX": -2057.0,
+        "posY": -1024.5,
+        "width": 94.99999999999999,
+        "height": 94.99999999999999,
+        "zIndex": -39,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_T2112",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": -25.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "3bae5d5e-019a-4de4-a70a-85ba9abc4fc3",
+      "canvas": {
+        "posX": -2255.5,
+        "posY": -1080.5,
+        "width": 680.0,
+        "height": 240.99999999999997,
+        "zIndex": -38,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "079f8aff-b5b4-4292-9038-cfc2afbc99b7",
+      "canvas": {
+        "posX": -2595.0,
+        "posY": -2114.37,
+        "width": 76.25,
+        "height": 10.0,
+        "zIndex": -37,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "561b090a-6439-4d20-b15b-ca490b16cb63",
+      "canvas": {
+        "posX": -1826.25,
+        "posY": -1308.5,
+        "width": 94.5,
+        "height": 97.0,
+        "zIndex": -36,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "Abluftbehandlung",
+          "referenceDesignator": "F_1608",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "00e604be-dba6-445b-b864-b5081057ed9a",
+      "canvas": {
+        "posX": -2257.0,
+        "posY": -1024.5,
+        "width": 94.99999999999999,
+        "height": 94.99999999999999,
+        "zIndex": -34,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_V2111",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": -25.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "7068c136-c602-4c37-9582-0438fae5188d",
+      "canvas": {
+        "posX": -2255.5,
+        "posY": -1287.0,
+        "width": 680.0,
+        "height": 140.0,
+        "zIndex": -33,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "Wärmemengenzähler",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "04505817-69f8-4d37-88d4-a4b1edd0903c",
+      "canvas": {
+        "posX": -900.0,
+        "posY": -1281.0,
+        "width": 320.0,
+        "height": 106.0,
+        "zIndex": -31,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "1e61d668-047e-43b6-929e-17e0e1482b15",
+      "canvas": {
+        "posX": -697.0,
+        "posY": -1775.78,
+        "width": 550.9249636032712,
+        "height": 10.0,
+        "zIndex": -30,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "798fc47f-8c13-4664-883e-c64745b31431",
+      "canvas": {
+        "posX": -2567.5,
+        "posY": -1443.0,
+        "width": 59.99999334310151,
+        "height": 10.0,
+        "zIndex": -28,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Substrate",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_A.VQ_AB_V160603.Open",
+            "BGA.M1.Anlage_A.VQ_AB_V1606.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "12b8b552-41b2-4359-ae7f-29334171e6ea",
+      "canvas": {
+        "posX": -2383.75,
+        "posY": -1443.0,
+        "width": 232.49994674481025,
+        "height": 10.0,
+        "zIndex": -27,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Substrate",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_A.VQ_AB_V160603.Open",
+            "BGA.M1.Anlage_A.VQ_AB_V1606.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "a28ca7d9-ba52-4ff6-be75-9174fb45ef4d",
+      "canvas": {
+        "posX": -594.63,
+        "posY": -1985.62,
+        "width": 139.9933232836388,
+        "height": 10.0,
+        "zIndex": -25,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM2_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM3_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM4_QM1.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "ac51d1ae-fbb9-4b07-90cc-ffd9917f831c",
+      "canvas": {
+        "posX": -770.5,
+        "posY": -1620.0,
+        "width": 138.99999999999997,
+        "height": 10.0,
+        "zIndex": -24,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "338f612f-c65b-48a5-91c8-21171acae7ad",
+      "canvas": {
+        "posX": -1518.5,
+        "posY": -2077.0,
+        "width": 357.0,
+        "height": 10.0,
+        "zIndex": -23,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "18fadcb6-6ea3-43e8-afd1-d37231aebfa3",
+      "canvas": {
+        "posX": -1518.5,
+        "posY": -1942.0,
+        "width": 357.0000000000001,
+        "height": 10.0,
+        "zIndex": -22,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "f6d1391a-03b3-49d9-9f30-56a6a8c6dc0d",
+      "canvas": {
+        "posX": -2200.5,
+        "posY": -1943.0,
+        "width": 113.00000000000001,
+        "height": 10.0,
+        "zIndex": -21,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_D.VQ_D_V210161.Open",
+            "BGA.M1.Anlage_D.VQ_D_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "7327b893-bef3-44af-a59c-9c40b8fd9921",
+      "canvas": {
+        "posX": -2190.5,
+        "posY": -2078.0,
+        "width": 133.0,
+        "height": 10.0,
+        "zIndex": -20,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_C_V210161.Open",
+            "BGA.M1.Anlage_C.VQ_C_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "1cae0b31-a397-49de-9ec9-b34cfa9dc959",
+      "canvas": {
+        "posX": -960.5,
+        "posY": -1407.0,
+        "width": 199.0,
+        "height": 106.0,
+        "zIndex": -19,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "aa28a87a-1016-4198-959c-48f35892ddb7",
+      "canvas": {
+        "posX": -1080.5,
+        "posY": -1968.0,
+        "width": 199.0,
+        "height": 76.0,
+        "zIndex": -18,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Extox4",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "52dcf201-810a-447f-8f65-d09594e0ac9d",
+      "canvas": {
+        "posX": -926.0,
+        "posY": -1439.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 279,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol.-%",
+        "scalingFactor": 0.01,
+        "decimalPlaces": 2,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "CH4:",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_CH4_Messung"
+        }
+      }
+    },
+    {
+      "instanceId": "f69a059a-8ff8-46f8-9df2-a637aa3f28b1",
+      "canvas": {
+        "posX": -925.0,
+        "posY": -1410.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 280,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol.-%",
+        "scalingFactor": 0.01,
+        "decimalPlaces": 2,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "O2:",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_O2_Messung"
+        }
+      }
+    },
+    {
+      "instanceId": "74d76584-8dce-4bcd-9acb-14704f829636",
+      "canvas": {
+        "posX": -926.0,
+        "posY": -1380.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 281,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "ppm",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 0,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "H2S:",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_H2S_Messung"
+        }
+      }
+    },
+    {
+      "instanceId": "2d682761-9845-48b3-b3ee-e1313ed9bc35",
+      "canvas": {
+        "posX": -1046.0,
+        "posY": -1985.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 286,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol.-%",
+        "scalingFactor": 0.01,
+        "decimalPlaces": 2,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "CH4:",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Extox4_CH4_Messung"
+        }
+      }
+    },
+    {
+      "instanceId": "423c1a64-6a19-4755-a700-470063c85f3e",
+      "canvas": {
+        "posX": -1045.0,
+        "posY": -1956.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 287,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Vol.-%",
+        "scalingFactor": 0.01,
+        "decimalPlaces": 2,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "O2:",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Extox4_O2_Messung"
+        }
+      }
+    },
+    {
+      "instanceId": "93cf30d3-3005-49e0-bc43-344b9b98b2c9",
+      "canvas": {
+        "posX": -809.5,
+        "posY": -1314.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 291,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "mbar",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Regelgasdruck",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Regelgasdruck"
+        }
+      }
+    },
+    {
+      "instanceId": "34c04fd3-4931-4d06-be72-d093fc8af987",
+      "canvas": {
+        "posX": -809.5,
+        "posY": -1283.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 292,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Regelgasfüllstand",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Regelgasfuellstand"
+        }
+      }
+    },
+    {
+      "instanceId": "ee3a4118-ecf1-466c-96f9-80220402132e",
+      "canvas": {
+        "posX": -809.5,
+        "posY": -1251.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 294,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "m³",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 0,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Verfügbare Gasmenge",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasmenge"
+        }
+      }
+    },
+    {
+      "instanceId": "fb218c99-27a4-415e-ae86-fa8c46bb73c7",
+      "canvas": {
+        "posX": -875.0,
+        "posY": -1027.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 295,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "bar",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Förderdruck",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Datensammler.VQ_Sickerwasser_Foerderdruck"
+        }
+      }
+    },
+    {
+      "instanceId": "6d698ebc-9021-4fff-894b-423b5942a6da",
+      "canvas": {
+        "posX": -874.0,
+        "posY": -996.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 296,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "m³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Durchflussm.",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Datensammler.VQ_Sickerwasser_Durchflussm"
+        }
+      }
+    },
+    {
+      "instanceId": "aa7a9221-7d9f-4bb8-8d48-34d515bfc907",
+      "canvas": {
+        "posX": -795.0,
+        "posY": -1870.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 300,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "Modul 4",
+          "referenceDesignator": "",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasdurchfluss_Modul_4"
+        }
+      }
+    },
+    {
+      "instanceId": "c529e962-f07c-4dc5-af56-569dfd134f3b",
+      "canvas": {
+        "posX": -795.0,
+        "posY": -1838.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 302,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "Modul 3",
+          "referenceDesignator": "",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasdurchfluss_Modul_3"
+        }
+      }
+    },
+    {
+      "instanceId": "e0e7137d-8c3c-40d2-8bab-c5dff2a93e9b",
+      "canvas": {
+        "posX": -473.0,
+        "posY": -1870.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 304,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "Modul 5",
+          "referenceDesignator": "",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasdurchfluss_Modul_5"
+        }
+      }
+    },
+    {
+      "instanceId": "5e30d802-34f8-4856-bb9a-7744096a2a54",
+      "canvas": {
+        "posX": -473.0,
+        "posY": -1837.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 306,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "Gasspeicher",
+          "referenceDesignator": "",
+          "position": "left-center",
+          "offsetX": -10.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasdurchfluss_Gasspeicher"
+        }
+      }
+    },
+    {
+      "instanceId": "ec1a59f7-daea-455e-a903-2d0b6381acf5",
+      "canvas": {
+        "posX": -2133.0,
+        "posY": -1318.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 313,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "Vorlauftemp.",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Vorlauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "367a756a-7c31-424e-9b15-80ade78c9144",
+      "canvas": {
+        "posX": -2133.0,
+        "posY": -1283.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 314,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Vorlauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "6b3a958c-4414-4754-94e3-d45915e70349",
+      "canvas": {
+        "posX": -2133.0,
+        "posY": -1248.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 315,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Vorlauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "5bc7732f-8326-4274-942d-325416163aa9",
+      "canvas": {
+        "posX": -2003.0,
+        "posY": -1318.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 316,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "Rücklauftemp.",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Ruecklauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "939dcf2b-082e-4881-9c84-0a0c4ec01a78",
+      "canvas": {
+        "posX": -2003.0,
+        "posY": -1283.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 317,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Ruecklauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "25f83787-7882-4dfc-9c21-a30e8c58a660",
+      "canvas": {
+        "posX": -2003.0,
+        "posY": -1248.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 318,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "°C",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Ruecklauf_Temp"
+        }
+      }
+    },
+    {
+      "instanceId": "09feaf52-47fb-494f-81e2-0df54b774135",
+      "canvas": {
+        "posX": -1218.5,
+        "posY": -1774.82,
+        "width": 289.125,
+        "height": 10.0,
+        "zIndex": 326,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "58d269ff-9465-4de6-ba6e-0e2815baa6ec",
+      "canvas": {
+        "posX": -1304.0,
+        "posY": -2010.0,
+        "width": 200.0,
+        "height": 220.0,
+        "zIndex": 327,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": false,
+        "label": {
+          "text": "Gassammelbalken",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "1255e3d4-495c-440d-b7c8-3bfe15049fd7",
+      "canvas": {
+        "posX": -2036.5,
+        "posY": -2086.5,
+        "width": 335.0,
+        "height": 255.0,
+        "zIndex": 328,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterComponent, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterSettings, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "CounterEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Counter",
+          "TimeGridEmsItemName": "GDB_Feeding.VQ_FeedingParameters.TimeGrid",
+          "FeedcontrolEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Feedcontrol",
+          "RunningEmsItemName": "GDB_Feeding.VQ_MixingParameters.Running",
+          "PercentLevelBarRoofEmsItemName": "GDB_MeasurementLevel.VQ_B11_QQ1_BL1",
+          "PercentLevelBarTankEmsItemName": "GDB_MeasurementLevel.VQ_B11_HY1_BL1",
+          "IndicatorPositionHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.H",
+          "IndicatorPositionLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.L",
+          "IndicatorHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.H",
+          "IndicatorHHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.HH",
+          "IndicatorLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.L",
+          "IndicatorLLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.LL"
+        }
+      }
+    },
+    {
+      "instanceId": "f407de9b-9bfb-403f-b38b-d13c25518a54",
+      "canvas": {
+        "posX": -1859.5,
+        "posY": -2062.5,
+        "width": 335.0,
+        "height": 255.0,
+        "zIndex": 329,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterComponent, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterSettings, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "CounterEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Counter",
+          "TimeGridEmsItemName": "GDB_Feeding.VQ_FeedingParameters.TimeGrid",
+          "FeedcontrolEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Feedcontrol",
+          "RunningEmsItemName": "GDB_Feeding.VQ_MixingParameters.Running",
+          "PercentLevelBarRoofEmsItemName": "GDB_MeasurementLevel.VQ_B11_QQ1_BL1",
+          "PercentLevelBarTankEmsItemName": "GDB_MeasurementLevel.VQ_B11_HY1_BL1",
+          "IndicatorPositionHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.H",
+          "IndicatorPositionLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.L",
+          "IndicatorHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.H",
+          "IndicatorHHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.HH",
+          "IndicatorLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.L",
+          "IndicatorLLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.LL"
+        }
+      }
+    },
+    {
+      "instanceId": "acfaab87-d026-483d-afa3-6809fec87426",
+      "canvas": {
+        "posX": -2014.5,
+        "posY": -1991.5,
+        "width": 335.0,
+        "height": 255.0,
+        "zIndex": 330,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterComponent, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterSettings, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "CounterEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Counter",
+          "TimeGridEmsItemName": "GDB_Feeding.VQ_FeedingParameters.TimeGrid",
+          "FeedcontrolEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Feedcontrol",
+          "RunningEmsItemName": "GDB_Feeding.VQ_MixingParameters.Running",
+          "PercentLevelBarRoofEmsItemName": "GDB_MeasurementLevel.VQ_B11_QQ1_BL1",
+          "PercentLevelBarTankEmsItemName": "GDB_MeasurementLevel.VQ_B11_HY1_BL1",
+          "IndicatorPositionHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.H",
+          "IndicatorPositionLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.L",
+          "IndicatorHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.H",
+          "IndicatorHHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.HH",
+          "IndicatorLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.L",
+          "IndicatorLLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.LL"
+        }
+      }
+    },
+    {
+      "instanceId": "8c595c94-977c-483d-9062-0ab85311f741",
+      "canvas": {
+        "posX": -1837.5,
+        "posY": -1967.5,
+        "width": 335.0,
+        "height": 255.0,
+        "zIndex": 331,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterComponent, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Digester.DigesterSettings, Schulz.Psx.Ui.Components.PlantDiagram.Digester",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "CounterEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Counter",
+          "TimeGridEmsItemName": "GDB_Feeding.VQ_FeedingParameters.TimeGrid",
+          "FeedcontrolEmsItemName": "GDB_Feeding.VQ_FeedingParameters.Feedcontrol",
+          "RunningEmsItemName": "GDB_Feeding.VQ_MixingParameters.Running",
+          "PercentLevelBarRoofEmsItemName": "GDB_MeasurementLevel.VQ_B11_QQ1_BL1",
+          "PercentLevelBarTankEmsItemName": "GDB_MeasurementLevel.VQ_B11_HY1_BL1",
+          "IndicatorPositionHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.H",
+          "IndicatorPositionLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VI_B11_HY1_BL1.L",
+          "IndicatorHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.H",
+          "IndicatorHHTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.HH",
+          "IndicatorLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.L",
+          "IndicatorLLTankEmsItemName": "GDB_MeasurementLimitMonitoring.VQ_B11_HY1_BL1.LL"
+        }
+      }
+    },
+    {
+      "instanceId": "b20b0724-6df9-4e28-af2d-d093ad522476",
+      "canvas": {
+        "posX": -2083.0,
+        "posY": -2175.5,
+        "width": 40.00000000000002,
+        "height": 43.0,
+        "zIndex": 338,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "3ab41347-5289-410b-aaba-37b6fc03c81a",
+      "canvas": {
+        "posX": -2082.91,
+        "posY": -2176.0,
+        "width": 52.000000000000064,
+        "height": 22.0,
+        "zIndex": 339,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "C",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "center",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "c21f4bad-331c-46fc-a0f1-31a068129f16",
+      "canvas": {
+        "posX": -2548.5,
+        "posY": -2078.0,
+        "width": 85.0,
+        "height": 10.0,
+        "zIndex": 344,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_C_V210161.Open",
+            "BGA.M1.Anlage_C.VQ_C_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "a2f77299-7544-4c75-80e0-3e1a58264ccf",
+      "canvas": {
+        "posX": -2548.5,
+        "posY": -1943.0,
+        "width": 85.0,
+        "height": 10.0,
+        "zIndex": 346,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_D.VQ_D_V210161.Open",
+            "BGA.M1.Anlage_D.VQ_D_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "0d696d07-b5dd-4db6-ba2d-f32af24fa18a",
+      "canvas": {
+        "posX": -2382.0,
+        "posY": -1943.0,
+        "width": 166.0,
+        "height": 10.0,
+        "zIndex": 348,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_D.VQ_D_V210161.Open",
+            "BGA.M1.Anlage_D.VQ_D_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "77dc7fa1-efab-42a6-801c-4640edf58942",
+      "canvas": {
+        "posX": -2382.0,
+        "posY": -2078.0,
+        "width": 166.0,
+        "height": 10.0,
+        "zIndex": 349,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_C_V210161.Open",
+            "BGA.M1.Anlage_C.VQ_C_V210165.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "f3ddfe9e-d356-4c0f-840a-20c195e5545c",
+      "canvas": {
+        "posX": -2486.5,
+        "posY": -2079.0,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 350,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_C_V210161",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_C_V210161",
+        "widthInPixel": 570.0,
+        "parameterSettings": [
+          {
+            "translationId": "Stellgröße",
+            "referenceDesignator": "",
+            "items": [
+              {
+                "componentTypeName": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerComponent, Schulz.Psx.Ui.Components.PlantParameter",
+                "settings": {
+                  "$type": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerSettings, Schulz.Psx.Ui.Components.PlantParameter",
+                  "unitName": "%",
+                  "max": 100,
+                  "min": 0,
+                  "scalingFactor": 0.1,
+                  "isReadOnly": false,
+                  "isVisible": true,
+                  "translationId": "Handsollwert",
+                  "referenceDesignator": "",
+                  "emsItemNames": {
+                    "EmsItemName": "BGA.M1.Anlage_C.VI_C_V210161_Handsollwert"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210161.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_C_V210161.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210161.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "d5357cf3-bce9-4fe5-a724-a82f688e1a97",
+      "canvas": {
+        "posX": -2486.5,
+        "posY": -1943.0,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 351,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_D_V210161",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_D_V210161",
+        "widthInPixel": 570.0,
+        "parameterSettings": [
+          {
+            "translationId": "Stellgröße",
+            "referenceDesignator": "",
+            "items": [
+              {
+                "componentTypeName": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerComponent, Schulz.Psx.Ui.Components.PlantParameter",
+                "settings": {
+                  "$type": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerSettings, Schulz.Psx.Ui.Components.PlantParameter",
+                  "unitName": "%",
+                  "max": 100,
+                  "min": 0,
+                  "scalingFactor": 0.1,
+                  "isReadOnly": false,
+                  "isVisible": true,
+                  "translationId": "Handsollwert",
+                  "referenceDesignator": "",
+                  "emsItemNames": {
+                    "EmsItemName": "BGA.M1.Anlage_D.VI_D_V210161_Handsollwert"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210161.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_C_V210161.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210161.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "3a625a4b-c7c3-41f9-b6ab-d90ac1eb2a42",
+      "canvas": {
+        "posX": -2279.0,
+        "posY": -2079.0,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 352,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_C_V210165",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_C_V210165",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_C_V210165.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_C_V210165.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "b3024185-4401-475b-97c1-a20ac6dfe0f6",
+      "canvas": {
+        "posX": -2279.0,
+        "posY": -1943.0,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 353,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_D_V210165",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_D_V210165",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_D.VQ_D_V210165.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_D.VI_D_V210165.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "7b7d363c-acd4-4736-a3ee-d2b9acd960d2",
+      "canvas": {
+        "posX": -1035.5,
+        "posY": -1620.0,
+        "width": 351.0000000000001,
+        "height": 10.0,
+        "zIndex": 354,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "1078c747-f02f-4ad3-ac5e-8b1c77d76e17",
+      "canvas": {
+        "posX": -1215.9,
+        "posY": -1619.6,
+        "width": 15.2,
+        "height": 15.2,
+        "zIndex": 355,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeCounterClockwise.PipeCounterClockwiseComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeCounterClockwise",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeCounterClockwise.PipeCounterClockwiseSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeCounterClockwise",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "66197de9-368b-4440-b1a9-4f98072f4ea0",
+      "canvas": {
+        "posX": -1048.0,
+        "posY": -1620.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 357,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_V5101",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_V5101",
+        "widthInPixel": 570.0,
+        "parameterSettings": [
+          {
+            "translationId": "",
+            "referenceDesignator": "",
+            "items": [
+              {
+                "componentTypeName": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerComponent, Schulz.Psx.Ui.Components.PlantParameter",
+                "settings": {
+                  "$type": "Schulz.Psx.Ui.Components.PlantParameter.Components.Integer.IntegerSettings, Schulz.Psx.Ui.Components.PlantParameter",
+                  "unitName": "%",
+                  "max": 100,
+                  "min": 0,
+                  "scalingFactor": 0.1,
+                  "isReadOnly": false,
+                  "isVisible": true,
+                  "translationId": "Handsollwert",
+                  "referenceDesignator": "",
+                  "emsItemNames": {
+                    "EmsItemName": "BGA.M1.Gemeinsam.VI_V5101_Handsollwert"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Gemeinsam.VI_V5101.Auto",
+            "ManualEmsItemName": "BGA.M1.Gemeinsam.VI_V5101.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_V5101.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_V5101.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_V5101.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "53702cfc-29c8-49cf-9b54-035bc99ffae7",
+      "canvas": {
+        "posX": -849.0,
+        "posY": -1620.0,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 358,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_V510133",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_V510133",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.Auto",
+            "ManualEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_V510133_Ventil.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_V510133_Ventil.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "2825132d-3c44-4c47-8782-872f302a3690",
+      "canvas": {
+        "posX": -800.0,
+        "posY": -1985.0,
+        "width": 139.9933232836388,
+        "height": 10.0,
+        "zIndex": 362,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM2_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM3_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM4_QM1.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "423ee629-a5ad-4d93-958f-6c3c5ae570d3",
+      "canvas": {
+        "posX": -940.5,
+        "posY": -2085.0,
+        "width": 167.00000000000006,
+        "height": 10.0,
+        "zIndex": 366,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "Gasverarbeitung",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM2_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM3_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM4_QM1.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "6481b954-1cb5-440c-9e1a-8441a16cc0eb",
+      "canvas": {
+        "posX": -698.0,
+        "posY": -2085.0,
+        "width": 320.0,
+        "height": 70.0,
+        "zIndex": 367,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": false,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "0233890c-901a-47f4-b78d-8fe0ff79ffd3",
+      "canvas": {
+        "posX": -2288.8750532551894,
+        "posY": -1509.01,
+        "width": 110.75,
+        "height": 10.0,
+        "zIndex": 368,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Warmwater",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_A.VQ_AB_P1607.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "7f46aac0-9f85-48c1-861a-2941ea1bf7a4",
+      "canvas": {
+        "posX": -2318.2500532551894,
+        "posY": -1527.63,
+        "width": 147.75,
+        "height": 10.0,
+        "zIndex": 369,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Coldwater",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_A.VQ_AB_P1607.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "0c9c3f82-5457-44be-8d62-a540dccdc188",
+      "canvas": {
+        "posX": -2303.5000532551894,
+        "posY": -1447.5,
+        "width": 40.0,
+        "height": 25.0,
+        "zIndex": 370,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Heating.HeatingComponent, Schulz.Psx.Ui.Components.PlantDiagram.Heating",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Heating.HeatingSettings, Schulz.Psx.Ui.Components.PlantDiagram.Heating",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {}
+      }
+    },
+    {
+      "instanceId": "62a2e3a2-932d-4810-a3f4-fefd8aa09513",
+      "canvas": {
+        "posX": -2289.5000532551894,
+        "posY": -1520.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 372,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_AB_P1607",
+          "position": "right-top",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.AutoMode",
+          "position": "right-bottom",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_AB_P1607",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_A.VI_AB_P1607.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_A.VI_AB_P1607.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_P1607.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_P1607.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_P1607.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "b1af4716-600c-4a34-af3b-80337badbb3f",
+      "canvas": {
+        "posX": -2294.0000532551894,
+        "posY": -1579.5,
+        "width": 35.0,
+        "height": 45.0,
+        "zIndex": 373,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve.ThreeWayValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve.ThreeWayValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve",
+        "wayStraightAndSidewaysActiveAboveValue": 5.0,
+        "wayStraightActiveAboveValue": 95.0,
+        "flipWaySideways": true,
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_AB_V160701",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ControlValueEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160701_Stellgroesse",
+          "FaultEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "e32c5676-8234-4b61-94d2-53dd83b4c574",
+      "canvas": {
+        "posX": -2205.5000532551894,
+        "posY": -1577.0,
+        "width": 110.0,
+        "height": 25.0,
+        "zIndex": 376,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160701_Stellgroesse"
+        }
+      }
+    },
+    {
+      "instanceId": "31848977-96a6-4bd5-a980-f1a66b0b4407",
+      "canvas": {
+        "posX": -2517.0000532551894,
+        "posY": -1443.5,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 377,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_AB_V160603",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_AB_V160603",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V160603.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V160603.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "a218b0d5-aaa8-4fd8-877d-a6df8c0b3c9a",
+      "canvas": {
+        "posX": -2392.5000532551894,
+        "posY": -1442.0,
+        "width": 30.0,
+        "height": 30.0,
+        "zIndex": 378,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Fan.FanComponent, Schulz.Psx.Ui.Components.PlantDiagram.Fan",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Fan.FanSettings, Schulz.Psx.Ui.Components.PlantDiagram.Fan",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_AB_V1606",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "AutoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.AutoMode",
+          "FaultEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VAN",
+        "referenceDesignator": "M1_AB_V1606",
+        "widthInPixel": 570.0,
+        "parameterSettings": [],
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_A.VI_AB_V1606.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_A.VI_AB_V1606.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V1606.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_A.VQ_AB_V1606.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_A.VI_AB_V1606.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "f367f159-7e11-4e7a-a34f-d23738868fc9",
+      "canvas": {
+        "posX": -1962.25,
+        "posY": -1443.0,
+        "width": 235.49989348962083,
+        "height": 10.0,
+        "zIndex": 380,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Substrate",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_CD_V160603.Open",
+            "BGA.M1.Anlage_C.VQ_CD_V1606.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "5d2f6284-3cfb-42cc-9d14-0766ac2b297f",
+      "canvas": {
+        "posX": -1865.8750532551896,
+        "posY": -1509.01,
+        "width": 110.75,
+        "height": 10.0,
+        "zIndex": 382,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Warmwater",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_CD_P1607.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "31de9be6-ee35-4469-b0ca-12578d26e5d2",
+      "canvas": {
+        "posX": -1895.2500532551896,
+        "posY": -1527.63,
+        "width": 147.75,
+        "height": 10.0,
+        "zIndex": 383,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Coldwater",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_CD_P1607.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "02a8aca0-c1c7-4876-8e90-fb3318b65ba0",
+      "canvas": {
+        "posX": -1880.5000532551896,
+        "posY": -1447.5,
+        "width": 40.0,
+        "height": 25.0,
+        "zIndex": 384,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Heating.HeatingComponent, Schulz.Psx.Ui.Components.PlantDiagram.Heating",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Heating.HeatingSettings, Schulz.Psx.Ui.Components.PlantDiagram.Heating",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {}
+      }
+    },
+    {
+      "instanceId": "854b637d-eab3-409b-85e1-674f5ba69a62",
+      "canvas": {
+        "posX": -1866.5000532551896,
+        "posY": -1520.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 386,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_CD_P1607",
+          "position": "right-top",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.AutoMode",
+          "position": "right-bottom",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_CD_P1607",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_CD_P1607.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_CD_P1607.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_P1607.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_P1607.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_P1607.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "ba49961e-102d-4ce6-9a7d-fb2ae7c94f53",
+      "canvas": {
+        "posX": -1871.0000532551896,
+        "posY": -1579.5,
+        "width": 35.0,
+        "height": 45.0,
+        "zIndex": 387,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve.ThreeWayValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve.ThreeWayValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.ThreeWayValve",
+        "wayStraightAndSidewaysActiveAboveValue": 5.0,
+        "wayStraightActiveAboveValue": 95.0,
+        "flipWaySideways": true,
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_CD_V160701",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ControlValueEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160701_Stellgroesse",
+          "FaultEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "4d0afdb6-eca1-412b-9060-7deda3e858b3",
+      "canvas": {
+        "posX": -1782.5000532551896,
+        "posY": -1577.0,
+        "width": 110.0,
+        "height": 25.0,
+        "zIndex": 389,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 1,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160701_Stellgroesse"
+        }
+      }
+    },
+    {
+      "instanceId": "5efa4584-060e-4044-90e6-c271e06b5609",
+      "canvas": {
+        "posX": -2147.5,
+        "posY": -1443.0,
+        "width": 59.99999999999982,
+        "height": 10.0,
+        "zIndex": 390,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Substrate",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "BGA.M1.Anlage_C.VQ_CD_V160603.Open",
+            "BGA.M1.Anlage_C.VQ_CD_V1606.Running"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "2452c035-07f5-41e2-833e-f4a4c62f1e73",
+      "canvas": {
+        "posX": -2097.0000532551894,
+        "posY": -1443.5,
+        "width": 45.0,
+        "height": 25.0,
+        "zIndex": 391,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveComponent, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Valve.ValveSettings, Schulz.Psx.Ui.Components.PlantDiagram.Valve",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_CD_V160603",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultCloseEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.FaultClose",
+          "FaultOpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.FaultOpen",
+          "MovingCloseEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.MovingClose",
+          "MovingOpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.MovingOpen",
+          "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.Open"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VALVE",
+        "referenceDesignator": "M1_C_V160603",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.Manual",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.ManualOpen"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_OPEN",
+          "offCloseTranslationId": "TRANS_CLOSE",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V160603.Open",
+            "ManualInactiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.ManualClosed",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V160603.ManualOpen"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "be307946-2998-4cb1-8f9a-55e792ce2cba",
+      "canvas": {
+        "posX": -1969.5000532551896,
+        "posY": -1442.0,
+        "width": 30.0,
+        "height": 30.0,
+        "zIndex": 392,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Fan.FanComponent, Schulz.Psx.Ui.Components.PlantDiagram.Fan",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Fan.FanSettings, Schulz.Psx.Ui.Components.PlantDiagram.Fan",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_CD_V1606",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.AutoMode",
+          "FaultEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_VAN",
+        "referenceDesignator": "M1_CD_V1606",
+        "widthInPixel": 570.0,
+        "parameterSettings": [],
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_CD_V1606.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_CD_V1606.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V1606.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_CD_V1606.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_CD_V1606.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "491f4466-8ed6-40cc-954f-3f55d4275a9c",
+      "canvas": {
+        "posX": -1610.0,
+        "posY": -1692.0,
+        "width": 140.0,
+        "height": 90.0,
+        "zIndex": 393,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftComponent, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftSettings, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "Kondensatschacht",
+          "referenceDesignator": "M1_D_B3101",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "LevelPercentEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "59804715-5c43-43d5-b1b8-52768cb0f27d",
+      "canvas": {
+        "posX": -1612.0,
+        "posY": -1682.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 395,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_D_P3201",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "",
+          "FaultStartUpEmsItemName": "",
+          "RunningEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "b4439646-741d-405e-9b03-1816281634d4",
+      "canvas": {
+        "posX": -1549.0,
+        "posY": -1726.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 397,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_D_B3101.LevelHH"
+        }
+      }
+    },
+    {
+      "instanceId": "b708e36c-7dde-4cad-b185-d2825e1dd6ff",
+      "canvas": {
+        "posX": -1549.0,
+        "posY": -1669.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 401,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_D_B3101.LevelLL"
+        }
+      }
+    },
+    {
+      "instanceId": "fee4716a-9c0d-4a65-853a-a39d14df6521",
+      "canvas": {
+        "posX": -1475.0,
+        "posY": -1486.0,
+        "width": 140.0,
+        "height": 90.0,
+        "zIndex": 402,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftComponent, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftSettings, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "Kondensatschacht",
+          "referenceDesignator": "M1_B3201",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "LevelPercentEmsItemName": "BGA.M1.Gemeinsam.VQ_I_B3201_Fuellstand"
+        }
+      }
+    },
+    {
+      "instanceId": "2ff7f5a5-4c8c-41b8-a27e-12c0a7c891dd",
+      "canvas": {
+        "posX": -1477.0,
+        "posY": -1476.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 404,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_P3202",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Gemeinsam.VQ_I_P3202.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Gemeinsam.VQ_I_P3202.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Gemeinsam.VQ_I_P3202.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "b5e65fd7-a925-4a00-aa9a-872738b08647",
+      "canvas": {
+        "posX": -1414.0,
+        "posY": -1520.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 406,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_I_B3201.LevelHH"
+        }
+      }
+    },
+    {
+      "instanceId": "85e75205-be8d-4ef9-a51e-1cc0007c1360",
+      "canvas": {
+        "posX": -1414.0,
+        "posY": -1500.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 409,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "yellow",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_I_B3201.LevelH"
+        }
+      }
+    },
+    {
+      "instanceId": "40d1298a-184c-4bac-814a-c58a25d79878",
+      "canvas": {
+        "posX": -1414.0,
+        "posY": -1462.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 410,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_I_B3201.LevelLL"
+        }
+      }
+    },
+    {
+      "instanceId": "1934ac1d-d2db-4e36-8084-b54ce973a0b7",
+      "canvas": {
+        "posX": -1309.0,
+        "posY": -1486.0,
+        "width": 140.0,
+        "height": 90.0,
+        "zIndex": 411,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftComponent, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftSettings, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "Kondensatschacht",
+          "referenceDesignator": "M1_B3101",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "LevelPercentEmsItemName": "BGA.M1.Gemeinsam.VQ_B3101_Fuellstand"
+        }
+      }
+    },
+    {
+      "instanceId": "f033fc96-3a00-409e-812f-38f757fa3d00",
+      "canvas": {
+        "posX": -1311.0,
+        "posY": -1476.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 413,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_P3102",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Gemeinsam.VQ_P3102.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Gemeinsam.VQ_P3102.FaultStartUp",
+          "RunningEmsItemName": "BGA.M1.Gemeinsam.VQ_P3102.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "006ba8e8-6d02-4acb-8726-7919b45bc25a",
+      "canvas": {
+        "posX": -1248.0,
+        "posY": -1520.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 415,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_B3101.LevelHH"
+        }
+      }
+    },
+    {
+      "instanceId": "9e0ac335-2414-4cf2-9b4c-0dadca7a2112",
+      "canvas": {
+        "posX": -1248.0,
+        "posY": -1503.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 418,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "yellow",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_B3101.LevelH"
+        }
+      }
+    },
+    {
+      "instanceId": "2f850a09-7450-4f3f-b865-df68e7a52936",
+      "canvas": {
+        "posX": -1248.0,
+        "posY": -1463.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 419,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_B3101.LevelLL"
+        }
+      }
+    },
+    {
+      "instanceId": "4b3e5a72-25c2-42a5-8a1f-62cada0eb51d",
+      "canvas": {
+        "posX": -989.0,
+        "posY": -1124.0,
+        "width": 140.0,
+        "height": 90.0,
+        "zIndex": 420,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftComponent, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft.SilageWaterShaftSettings, Schulz.Psx.Ui.Components.PlantDiagram.SilageWaterShaft",
+        "scalingFactor": 0.1,
+        "label": {
+          "text": "Sickerwasser",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "LevelPercentEmsItemName": "BGA.M1.Datensammler.VQ_Sickerwasser_Fuellstand"
+        }
+      }
+    },
+    {
+      "instanceId": "60d11a60-a297-45a1-b451-24b9b7bf9568",
+      "canvas": {
+        "posX": -991.0,
+        "posY": -1114.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 422,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_Sickerwasser_Pumpe",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": -10.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "",
+          "FaultStartUpEmsItemName": "",
+          "RunningEmsItemName": "BGA.M1.Datensammler.PCB_Sickerwasser_Pumpe"
+        }
+      }
+    },
+    {
+      "instanceId": "908933bb-6833-42b3-bd9a-185bf6d6f35b",
+      "canvas": {
+        "posX": -929.0,
+        "posY": -1158.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 424,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Datensammler.PCS_Sickerwasser_Vorlage_VM"
+        }
+      }
+    },
+    {
+      "instanceId": "a56cd87a-bcb0-4402-99cb-9820d578181e",
+      "canvas": {
+        "posX": -929.0,
+        "posY": -1138.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 427,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Datensammler.PCS_Messwert_Sickerwasser_Fuellstand"
+        }
+      }
+    },
+    {
+      "instanceId": "d3b23261-b085-4f49-b0a0-0b7dcdda16f0",
+      "canvas": {
+        "posX": -657.8958293049425,
+        "posY": -1128.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 430,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "Pumpe nach Konzentratspeicher F u. G",
+          "referenceDesignator": "M1_P4204",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.Fault_StartUp",
+          "RunningEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_P4204",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Anlage_C.VI_P4204.Auto",
+            "ManualEmsItemName": "BGA.M1.Anlage_C.VI_P4204.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_P4204.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Anlage_C.VQ_P4204.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Anlage_C.VI_P4204.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "2323aedd-3afa-4d0c-8b15-0858339862c7",
+      "canvas": {
+        "posX": -2456.504170695058,
+        "posY": -1124.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 434,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "Heizung Schalträume",
+          "referenceDesignator": "M1_P5302",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.Fault_StartUp",
+          "RunningEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_P5302",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Gemeinsam.VI_P5302.Auto",
+            "ManualEmsItemName": "BGA.M1.Gemeinsam.VI_P5302.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_P5302.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_P5302.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_P5302.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "32d4835e-3c3f-46b9-9eee-b2ab63c30e08",
+      "canvas": {
+        "posX": -2455.0,
+        "posY": -1024.5,
+        "width": 94.99999999999999,
+        "height": 94.99999999999999,
+        "zIndex": 435,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "M1_V2107",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": -25.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "4fc542d7-8c80-42f3-9e5b-7722d449113e",
+      "canvas": {
+        "posX": -2482.5,
+        "posY": -1042.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 439,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "light-green",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2107.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "b583c5ac-e0d1-494d-940f-11155cc65cb5",
+      "canvas": {
+        "posX": -2057.3958293049427,
+        "posY": -1124.0,
+        "width": 40.0,
+        "height": 40.0,
+        "zIndex": 441,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpComponent, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Pump.PumpSettings, Schulz.Psx.Ui.Components.PlantDiagram.Pump",
+        "label": {
+          "text": "Heizung Keller / Halle",
+          "referenceDesignator": "M1_P5301",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.AutoMode",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "FaultEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.Fault",
+          "FaultStartUpEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.Fault_StartUp",
+          "RunningEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.Running"
+        }
+      },
+      "dialogSettings": {
+        "titleTranslationId": "TRANS_PUMP",
+        "referenceDesignator": "M1_P5301",
+        "widthInPixel": 570.0,
+        "modeSettings": {
+          "emsItemNames": {
+            "AutoModeEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.AutoMode",
+            "AutoEmsItemName": "BGA.M1.Gemeinsam.VI_P5301.Auto",
+            "ManualEmsItemName": "BGA.M1.Gemeinsam.VI_P5301.Manual",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_P5301.ManualStart"
+          }
+        },
+        "manualStateSettings": {
+          "onOpenTranslationId": "TRANS_ON",
+          "offCloseTranslationId": "TRANS_OFF",
+          "emsItemNames": {
+            "OpenEmsItemName": "BGA.M1.Gemeinsam.VQ_P5301.Running",
+            "ManualInactiveEmsItemName": "",
+            "ManualActiveEmsItemName": "BGA.M1.Gemeinsam.VI_P5301.ManualStart"
+          }
+        }
+      }
+    },
+    {
+      "instanceId": "c00c9f82-63af-4db6-8aec-39892b3ef28e",
+      "canvas": {
+        "posX": -1047.0,
+        "posY": -1546.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 488,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "%",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_Istwert"
+        }
+      }
+    },
+    {
+      "instanceId": "fa9ccb70-f0d7-4992-a3d8-8d55fcd78ec7",
+      "canvas": {
+        "posX": -1047.0,
+        "posY": -1514.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 489,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "mbar",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdruck"
+        }
+      }
+    },
+    {
+      "instanceId": "557c297b-375d-4684-9c6f-d8226e7a8a9c",
+      "canvas": {
+        "posX": -840.0,
+        "posY": -1546.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 490,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "m³",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 3,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_Gasmenge"
+        }
+      }
+    },
+    {
+      "instanceId": "f4797fce-2f40-4f5c-8aa9-99d0d627a853",
+      "canvas": {
+        "posX": -840.0,
+        "posY": -1514.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 491,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdurchfluss"
+        }
+      }
+    },
+    {
+      "instanceId": "a7e6584f-9e36-4d23-85e8-036288c253bd",
+      "canvas": {
+        "posX": -2534.0,
+        "posY": -1318.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 494,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "kW",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 0,
+        "label": {
+          "text": "",
+          "referenceDesignator": "Fernwärme Wärmeleistung",
+          "position": "right-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Leistung"
+        }
+      }
+    },
+    {
+      "instanceId": "79bfacce-b156-4102-9d82-d523ee6b5b0e",
+      "canvas": {
+        "posX": -2534.0,
+        "posY": -1283.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 495,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "kW",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 0,
+        "label": {
+          "text": "",
+          "referenceDesignator": "A_B2101 Fernwärme Wärmeleistung",
+          "position": "right-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Leistung"
+        }
+      }
+    },
+    {
+      "instanceId": "1258e3f3-25a8-4fbd-8fba-77bc71e6d91d",
+      "canvas": {
+        "posX": -2534.0,
+        "posY": -1248.0,
+        "width": 80.0,
+        "height": 20.0,
+        "zIndex": 496,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "kW",
+        "scalingFactor": 1.0,
+        "decimalPlaces": 0,
+        "label": {
+          "text": "",
+          "referenceDesignator": "D_B2101 Fernwärme Wärmeleistung",
+          "position": "right-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Leistung"
+        }
+      }
+    },
+    {
+      "instanceId": "e30420ae-8d9f-4f39-985c-02f21ca95706",
+      "canvas": {
+        "posX": -2482.5,
+        "posY": -1020.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 498,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2107.Fault"
+        }
+      }
+    },
+    {
+      "instanceId": "54dd2404-feb8-470d-9bfe-d97818d81bae",
+      "canvas": {
+        "posX": -1906.0900000000001,
+        "posY": -2152.5,
+        "width": 40.00000000000002,
+        "height": 43.0,
+        "zIndex": 501,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "b75a9378-f71b-4402-bee2-dbaca4b37f22",
+      "canvas": {
+        "posX": -1906.0,
+        "posY": -2153.0,
+        "width": 52.000000000000064,
+        "height": 22.0,
+        "zIndex": 502,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "B",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "center",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "e46b25bc-155f-4c30-8bd4-7bbdef2dfbf0",
+      "canvas": {
+        "posX": -2061.09,
+        "posY": -2080.5,
+        "width": 40.00000000000002,
+        "height": 43.0,
+        "zIndex": 503,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "b0841fb7-fb89-450f-9689-461f7eb852c6",
+      "canvas": {
+        "posX": -2061.0,
+        "posY": -2081.0,
+        "width": 52.000000000000064,
+        "height": 22.0,
+        "zIndex": 504,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "D",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "center",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "a124ee5d-456a-4b2b-a2f5-13eb061b8773",
+      "canvas": {
+        "posX": -1884.0900000000001,
+        "posY": -2056.5,
+        "width": 40.00000000000002,
+        "height": 43.0,
+        "zIndex": 506,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxComponent, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox.BackgroundBoxSettings, Schulz.Psx.Ui.Components.PlantDiagram.BackgroundBox",
+        "iconStyle": "",
+        "isDashed": false,
+        "isTransparent": true,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        }
+      }
+    },
+    {
+      "instanceId": "46d7e898-9806-4b39-8662-5391b2b281bf",
+      "canvas": {
+        "posX": -1884.0,
+        "posY": -2057.0,
+        "width": 52.000000000000064,
+        "height": 22.0,
+        "zIndex": 507,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "A",
+        "enableBoldStyle": true,
+        "isSmall": false,
+        "horizontalAlign": "center",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "eb6c35b6-7fa4-4bd0-86df-04a0c80d78fc",
+      "canvas": {
+        "posX": -2482.5,
+        "posY": -998.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 509,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2107.FaultStartUp"
+        }
+      }
+    },
+    {
+      "instanceId": "7e9ceacc-29e2-46b1-8c93-a8fe0f8f1425",
+      "canvas": {
+        "posX": -2439.0,
+        "posY": -1038.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 511,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Betrieb",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "dd29ed32-0fbd-4742-a1d8-cdaaad01b753",
+      "canvas": {
+        "posX": -2439.0,
+        "posY": -1017.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 512,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Störung",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "f4e22435-c159-4fba-aa47-0a5ccef5752e",
+      "canvas": {
+        "posX": -2438.5,
+        "posY": -994.0,
+        "width": 59.99999999999999,
+        "height": 22.0,
+        "zIndex": 513,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "St. Anlauf",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "911b241d-1d1d-42f4-8265-174105bc8559",
+      "canvas": {
+        "posX": -2284.495829304942,
+        "posY": -1042.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 515,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "light-green",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2111.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "963df443-c384-4906-a305-f8f6938d1f48",
+      "canvas": {
+        "posX": -2240.995829304942,
+        "posY": -1038.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 516,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Betrieb",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "7557c8c7-27a4-4483-95c1-031d040d8311",
+      "canvas": {
+        "posX": -2284.495829304942,
+        "posY": -1020.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 517,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2111.Fault"
+        }
+      }
+    },
+    {
+      "instanceId": "96d5e769-acdf-4db9-8608-e38aae19f190",
+      "canvas": {
+        "posX": -2240.995829304942,
+        "posY": -1017.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 518,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Störung",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "bbce59a1-3c80-45cb-9ca0-a26caf5d7ed9",
+      "canvas": {
+        "posX": -2284.495829304942,
+        "posY": -998.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 519,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_V2111.FaultStartUp"
+        }
+      }
+    },
+    {
+      "instanceId": "ea68bbe0-44a9-41ac-8e61-9b32a9ebb97b",
+      "canvas": {
+        "posX": -2240.495829304942,
+        "posY": -994.0,
+        "width": 59.99999999999999,
+        "height": 22.0,
+        "zIndex": 520,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "St. Anlauf",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "cf7b58a2-5094-4ec5-a323-a2bdd37b54c1",
+      "canvas": {
+        "posX": -2084.495829304942,
+        "posY": -1042.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 522,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "light-green",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_T2112.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "c036a36c-2345-4fe4-9754-c4313c9fc7fb",
+      "canvas": {
+        "posX": -2040.9958293049422,
+        "posY": -1038.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 523,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Betrieb",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "04c0f66d-4584-4d95-8827-85d1142f9b90",
+      "canvas": {
+        "posX": -2084.495829304942,
+        "posY": -1020.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 524,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_T2112.Fault"
+        }
+      }
+    },
+    {
+      "instanceId": "152de7ff-d3bc-4590-9ab6-dc4dc1871cb1",
+      "canvas": {
+        "posX": -2040.9958293049422,
+        "posY": -1017.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 525,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Störung",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "62b17e6c-d757-49ef-95aa-6a7670db0c67",
+      "canvas": {
+        "posX": -1853.0,
+        "posY": -1314.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 526,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "light-green",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_F1608.Running"
+        }
+      }
+    },
+    {
+      "instanceId": "c0cfd9f8-485f-438c-857a-f58e41f0718d",
+      "canvas": {
+        "posX": -1853.0,
+        "posY": -1292.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 527,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "red",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_F1608.Fault"
+        }
+      }
+    },
+    {
+      "instanceId": "93fa64ca-3d76-4415-9da4-ce8077b00621",
+      "canvas": {
+        "posX": -1809.5,
+        "posY": -1288.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 530,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Störung",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "746f4507-bfa8-46b8-9b67-4800532157bf",
+      "canvas": {
+        "posX": -1809.5,
+        "posY": -1311.0,
+        "width": 60.99999999999999,
+        "height": 22.0,
+        "zIndex": 531,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Betrieb",
+        "enableBoldStyle": false,
+        "isSmall": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "80beb4e4-a768-41b2-b0d6-eba1a7fb629b",
+      "canvas": {
+        "posX": -2595.0,
+        "posY": -2011.21,
+        "width": 126.56442146450533,
+        "height": 10.0,
+        "zIndex": 532,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "bdc6d3e0-4b33-4bf9-9b8f-aa05e4fc20e5",
+      "canvas": {
+        "posX": -2600.0,
+        "posY": -2078.0,
+        "width": 10.0,
+        "height": 10.0,
+        "zIndex": 533,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen.PipeStraightLeftOpenComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen.PipeStraightLeftOpenSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "be3c9c00-fa2a-4d5c-983f-cac090818b91",
+      "canvas": {
+        "posX": -2600.0,
+        "posY": -1943.0,
+        "width": 10.0,
+        "height": 10.0,
+        "zIndex": 535,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen.PipeStraightLeftOpenComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen.PipeStraightLeftOpenSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraightLeftOpen",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "06584dcc-6a95-42f8-9027-ccf1e1816965",
+      "canvas": {
+        "posX": -2595.0,
+        "posY": -1929.35,
+        "width": 18.28063862493034,
+        "height": 10.0,
+        "zIndex": 536,
+        "rotationAngle": 90.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          []
+        ]
+      }
+    },
+    {
+      "instanceId": "d8aa492d-04d6-4676-8190-9db529b99399",
+      "canvas": {
+        "posX": -595.0,
+        "posY": -1911.4,
+        "width": 15.2,
+        "height": 15.2,
+        "zIndex": 537,
+        "rotationAngle": 270.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeClockwise.PipeClockwiseComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeClockwise",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeClockwise.PipeClockwiseSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeClockwise",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM2_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM3_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM4_QM1.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "631e6f1b-3168-4582-84a2-193d949a81ec",
+      "canvas": {
+        "posX": -501.5,
+        "posY": -1908.8,
+        "width": 167.00000000000006,
+        "height": 10.0,
+        "zIndex": 538,
+        "rotationAngle": 180.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightComponent, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight.PipeStraightSettings, Schulz.Psx.Ui.Components.PlantDiagram.PipeStraight",
+        "pipeStyle": "Biogas",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "isOnMatrix": [
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM2_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM3_QM1.Open",
+            "GDB_Pump.VQ_B21_GP1_MA1.Running"
+          ],
+          [
+            "GDB_Valves.VQ_B21_QM1_QM1.Open",
+            "GDB_Valves.VQ_B21_QM4_QM1.Open"
+          ]
+        ]
+      }
+    },
+    {
+      "instanceId": "43e07eb2-d1dc-4161-bafa-568bc7c79181",
+      "canvas": {
+        "posX": -623.171186440678,
+        "posY": -1543.0,
+        "width": 96.34237288135593,
+        "height": 26.0,
+        "zIndex": 539,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelComponent, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.Label.LabelSettings, Schulz.Psx.Ui.Components.PlantDiagram.Label",
+        "content": "Modul 2",
+        "enableBoldStyle": false,
+        "isSmall": false,
+        "horizontalAlign": "left",
+        "verticalAlign": "center",
+        "isWhiteText": false,
+        "isMultiLine": false,
+        "color": "",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "VisibleEmsItemName": ""
+        }
+      }
+    },
+    {
+      "instanceId": "92f7a9d6-1c83-45bd-8d6e-38c0822a1b58",
+      "canvas": {
+        "posX": -615.0,
+        "posY": -1515.0,
+        "width": 110.0,
+        "height": 20.0,
+        "zIndex": 540,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueComponent, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.LiveValue.LiveValueSettings, Schulz.Psx.Ui.Components.PlantDiagram.LiveValue",
+        "unitName": "Nm³/h",
+        "scalingFactor": 0.1,
+        "decimalPlaces": 1,
+        "unitWidth": 4,
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "emsItemNames": {
+          "EmsItemName": "BGA.M1.Gemeinsam.VQ_Gasdurchfluss_Modul_2"
+        }
+      }
+    },
+    {
+      "instanceId": "db4e3a84-d1a4-4dd8-97bc-2da1e77e731f",
+      "canvas": {
+        "posX": -1248.0,
+        "posY": -1478.0,
+        "width": 12.0,
+        "height": 12.0,
+        "zIndex": 541,
+        "rotationAngle": 0.0
+      },
+      "controlType": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleComponent, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+      "controlSettings": {
+        "$type": "Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle.IndicatorCircleSettings, Schulz.Psx.Ui.Components.PlantDiagram.IndicatorCircle",
+        "activeColor": "yellow",
+        "inactiveColor": "gray",
+        "label": {
+          "text": "",
+          "referenceDesignator": "",
+          "position": "top-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0,
+          "enableBoldStyle": true
+        },
+        "hand": {
+          "autoModeEmsItemName": "",
+          "position": "bottom-center",
+          "offsetX": 0.0,
+          "offsetY": 0.0
+        },
+        "emsItemNames": {
+          "ActiveEmsItemName": "BGA.M1.Gemeinsam.VQ_B3101.LevelL"
+        }
+      }
+    }
+  ]
+}

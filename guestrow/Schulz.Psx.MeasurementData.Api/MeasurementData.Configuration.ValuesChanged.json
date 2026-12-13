@@ -1,0 +1,1817 @@
+{
+  "UnitInformations": [
+    {
+      "Unit": "°C",
+      "Min": 0,
+      "Max": 100,
+      "Interval": 10
+    },
+    {
+      "Unit": "°C₁",
+      "Min": 0,
+      "Max": 150,
+      "Interval": 10
+    },
+    {
+      "Unit": "°C₂",
+      "Min": -50,
+      "Max": 50,
+      "Interval": 10
+    },
+    {
+      "Unit": "°C₃",
+      "Min": -100,
+      "Max": 0,
+      "Interval": 10
+    },
+    {
+      "Unit": "m³/h",
+      "Min": 0,
+      "Max": 3000,
+      "Interval": 200
+    },
+    {
+      "Unit": "m³/h₁",
+      "Min": 0,
+      "Max": 200,
+      "Interval": 20
+    },
+    {
+      "Unit": "kW",
+      "Min": 0,
+      "Max": 1000,
+      "Interval": 100
+    },
+    {
+      "Unit": "%",
+      "Min": 0,
+      "Max": 100,
+      "Interval": 10
+    },
+    {
+      "Unit": "Vol.-%",
+      "Min": 0,
+      "Max": 100,
+      "Interval": 10
+    },
+    {
+      "Unit": "Vol.-%₁",
+      "Min": 0,
+      "Max": 5,
+      "Interval": 1
+    },
+    {
+      "Unit": "ppm",
+      "Min": 0,
+      "Max": 1000,
+      "Interval": 100
+    },
+    {
+      "Unit": "ppm₁",
+      "Min": 0,
+      "Max": 100,
+      "Interval": 10
+    },
+    {
+      "Unit": "mbar",
+      "Min": 0,
+      "Max": 10,
+      "Interval": 1
+    },
+    {
+      "Unit": "mbar₁",
+      "Min": 0,
+      "Max": 200,
+      "Interval": 20
+    },
+    {
+      "Unit": "bar",
+      "Min": 0,
+      "Max": 20,
+      "Interval": 2
+    },
+    {
+      "Unit": "kg",
+      "Min": 0,
+      "Max": 12000,
+      "Interval": 1000
+    },
+    {
+      "Unit": "t",
+      "Min": 0,
+      "Max": 50,
+      "Interval": 5
+    },
+    {
+      "Unit": "t₁",
+      "Min": 0,
+      "Max": 300,
+      "Interval": 20
+    }
+  ],
+  "RecordingItems": [
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Vorlauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Ruecklauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Vorlauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Ruecklauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Vorlauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Ruecklauf_Temp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Isttemp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Isttemp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Isttemp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Isttemp",
+      "Unit": "°C",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Durchfluss",
+      "Unit": "m³/h₁",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Durchfluss",
+      "Unit": "m³/h₁",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Durchfluss",
+      "Unit": "m³/h₁",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdurchfluss",
+      "Unit": "m³/h",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Leistung",
+      "Unit": "kW",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Leistung",
+      "Unit": "kW",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Leistung",
+      "Unit": "kW",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_1",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_2",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_3",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Mittelwert",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_1",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_2",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_3",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Mittelwert",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_1",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_2",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_3",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Mittelwert",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_1",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_2",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_3",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Mittelwert",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_1",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_2",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_3",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Mittelwert",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Fuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Fuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Fuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Fuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Fuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_Regelgasfuellstand",
+      "Unit": "%",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_CH4_Messung",
+      "Unit": "Vol.-%",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_O2_Messung",
+      "Unit": "Vol.-%₁",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_CH4_Messung",
+      "Unit": "Vol.-%",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_O2_Messung",
+      "Unit": "Vol.-%₁",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_CH4_Messung",
+      "Unit": "Vol.-%",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_O2_Messung",
+      "Unit": "Vol.-%₁",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_Extox4_CH4_Messung",
+      "Unit": "Vol.-%",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_Extox4_O2_Messung",
+      "Unit": "Vol.-%₁",
+      "ScalingFactor": 0.01,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_H2S_Messung",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_H2S_Messung",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_H2S_Messung",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_CH4_Messung_TLD",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_CH4_Messung_TLD",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_CH4_Messung_TLD",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_CH4_Messung_TLD",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_CH4_Messung_TLD",
+      "Unit": "ppm",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_Regelgasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdruck",
+      "Unit": "mbar₁",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Gasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Gasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Gasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Gasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Gasdruck",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Druck_Messung_TLD",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Druck_Messung_TLD",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Druck_Messung_TLD",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Druck_Messung_TLD",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Druck_Messung_TLD",
+      "Unit": "mbar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_P1604_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_P1604_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_P1604_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_P1604_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_P2202_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_P2202_Messwert_Druck",
+      "Unit": "bar",
+      "ScalingFactor": 0.1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B1601_Messwert_Waage",
+      "Unit": "kg",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B1601_Messwert_Waage",
+      "Unit": "kg",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B1601_Messwert_Waage",
+      "Unit": "kg",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    },
+    {
+      "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B1601_Messwert_Waage",
+      "Unit": "kg",
+      "ScalingFactor": 1,
+      "IntervalInMs": 500
+    }
+  ],
+  "Groups": [
+    {
+      "Comment": "",
+      "NameTranslationId": "Wärmemengenzähler",
+      "GroupItems": [
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Fernwärme"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#8000fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Vorlauf_Temp",
+                "TranslationId": "Vorlauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#0080fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Ruecklauf_Temp",
+                "TranslationId": "Rücklauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "m³/h₁",
+                "Color": "#408080",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Durchfluss",
+                "TranslationId": "Volumenstrom"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "kW",
+                "Color": "#804040",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fernwaerme.Leistung",
+                "TranslationId": "Wärmeleistung"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "A_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Fermenter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#fe0000",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Vorlauf_Temp",
+                "TranslationId": "Vorlauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#0000a0",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Ruecklauf_Temp",
+                "TranslationId": "Rücklauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "m³/h₁",
+                "Color": "#808000",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Durchfluss",
+                "TranslationId": "Volumenstrom"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "kW",
+                "Color": "#008080",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_A.Leistung",
+                "TranslationId": "Wärmeleistung"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "D_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Fermenter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#fc7860",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Vorlauf_Temp",
+                "TranslationId": "Vorlauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#fc7270",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Ruecklauf_Temp",
+                "TranslationId": "Rücklauftemperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "m³/h₁",
+                "Color": "#808e10",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Durchfluss",
+                "TranslationId": "Volumenstrom"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "kW",
+                "Color": "#e612d8",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_WMZ_Fermenter_D.Leistung",
+                "TranslationId": "Wärmeleistung"
+              },
+              "Items": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Comment": "",
+      "NameTranslationId": "Gasanalyse",
+      "GroupItems": [
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Gassammler"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%",
+                "Color": "#804040",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_CH4_Messung",
+                "TranslationId": "CH4"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "ppm",
+                "Color": "#0080fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_H2S_Messung",
+                "TranslationId": "H2S"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%₁",
+                "Color": "#00fe00",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_B_B2101_Messtelle_O2_Messung",
+                "TranslationId": "O2"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Extox3"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%",
+                "Color": "#c0c0c0",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_CH4_Messung",
+                "TranslationId": "CH4"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "ppm",
+                "Color": "#de6e38",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_H2S_Messung",
+                "TranslationId": "H2S"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%₁",
+                "Color": "#0000fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_C_B2101_Messtelle_O2_Messung",
+                "TranslationId": "O2"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Extox4"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%",
+                "Color": "#9c00ba",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_Extox4_CH4_Messung",
+                "TranslationId": "CH4"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%₁",
+                "Color": "#fc6ae2",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_Extox4_O2_Messung",
+                "TranslationId": "O2"
+              },
+              "Items": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Comment": "",
+      "NameTranslationId": "Behälter",
+      "GroupItems": [
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "A_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Fermenter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#fe0080",
+                "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Gasdruck",
+                "TranslationId": "Druck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#0000a0",
+                "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Isttemp",
+                "TranslationId": "Temperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#fe84a8",
+                "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Fuellstand",
+                "TranslationId": "Füllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "",
+                "EmsFullName": "",
+                "TranslationId": "Tragluftdach"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "mbar",
+                    "Color": "#004040",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_Druck_Messung_TLD",
+                    "TranslationId": "Druck"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "ppm",
+                    "Color": "#008000",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_CH4_Messung_TLD",
+                    "TranslationId": "CH4"
+                  },
+                  "Items": []
+                }
+              ]
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "#",
+                "EmsFullName": "",
+                "TranslationId": "GasHMeter"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fea4c8",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_1",
+                    "TranslationId": "Messstelle 1"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fe0000",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_2",
+                    "TranslationId": "Messstelle 2"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fe00fe",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Messstelle_3",
+                    "TranslationId": "Messstelle 3"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#0000fe",
+                    "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B2101_GasHmeter_Mittelwert",
+                    "TranslationId": "Mittelwert"
+                  },
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "B_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Gärrestbehälter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#fe8000",
+                "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Gasdruck",
+                "TranslationId": "Druck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#808080",
+                "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Isttemp",
+                "TranslationId": "Temperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#008080",
+                "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Fuellstand",
+                "TranslationId": "Füllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "",
+                "EmsFullName": "",
+                "TranslationId": "Tragluftdach"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "mbar",
+                    "Color": "#feb0cc",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_Druck_Messung_TLD",
+                    "TranslationId": "Druck"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "ppm",
+                    "Color": "#0000fe",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_CH4_Messung_TLD",
+                    "TranslationId": "CH4"
+                  },
+                  "Items": []
+                }
+              ]
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "#",
+                "EmsFullName": "",
+                "TranslationId": "GasHMeter"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fe2aee",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_1",
+                    "TranslationId": "Messstelle 1"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#f6e808",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_2",
+                    "TranslationId": "Messstelle 2"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fee2ea",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Messstelle_3",
+                    "TranslationId": "Messstelle 3"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#804040",
+                    "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B2101_GasHmeter_Mittelwert",
+                    "TranslationId": "Mittelwert"
+                  },
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "C_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Gärrestbehälter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#0080c0",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Gasdruck",
+                "TranslationId": "Druck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#fe8040",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Isttemp",
+                "TranslationId": "Temperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#fe00fe",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Fuellstand",
+                "TranslationId": "Füllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "",
+                "EmsFullName": "",
+                "TranslationId": "Tragluftdach"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "mbar",
+                    "Color": "#fe18f8",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_Druck_Messung_TLD",
+                    "TranslationId": "Druck"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "ppm",
+                    "Color": "#feb010",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_CH4_Messung_TLD",
+                    "TranslationId": "CH4"
+                  },
+                  "Items": []
+                }
+              ]
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "#",
+                "EmsFullName": "",
+                "TranslationId": "GasHMeter"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#00fe00",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_1",
+                    "TranslationId": "Messstelle 1"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#f48ec8",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_2",
+                    "TranslationId": "Messstelle 2"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#004080",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Messstelle_3",
+                    "TranslationId": "Messstelle 3"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#800040",
+                    "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B2101_GasHmeter_Mittelwert",
+                    "TranslationId": "Mittelwert"
+                  },
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "D_B2101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Fermenter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#808000",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Gasdruck",
+                "TranslationId": "Druck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "°C",
+                "Color": "#804040",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Isttemp",
+                "TranslationId": "Temperatur"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#008040",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Fuellstand",
+                "TranslationId": "Füllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "",
+                "EmsFullName": "",
+                "TranslationId": "Tragluftdach"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "mbar",
+                    "Color": "#fe1a18",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_Druck_Messung_TLD",
+                    "TranslationId": "Druck"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "ppm",
+                    "Color": "#f038f8",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_CH4_Messung_TLD",
+                    "TranslationId": "CH4"
+                  },
+                  "Items": []
+                }
+              ]
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "#",
+                "EmsFullName": "",
+                "TranslationId": "GasHMeter"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fe0000",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_1",
+                    "TranslationId": "Messstelle 1"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#e26488",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_2",
+                    "TranslationId": "Messstelle 2"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#0000fe",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Messstelle_3",
+                    "TranslationId": "Messstelle 3"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#463e12",
+                    "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B2101_GasHmeter_Mittelwert",
+                    "TranslationId": "Mittelwert"
+                  },
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "G_B4101",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Gärrestbehälter"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#00fefe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Gasdruck",
+                "TranslationId": "Druck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#fe8040",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Fuellstand",
+                "TranslationId": "Füllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "",
+                "EmsFullName": "",
+                "TranslationId": "Tragluftdach"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "mbar",
+                    "Color": "#f42e5a",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_Druck_Messung_TLD",
+                    "TranslationId": "Druck"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "ppm",
+                    "Color": "#fe84a8",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_CH4_Messung_TLD",
+                    "TranslationId": "CH4"
+                  },
+                  "Items": []
+                }
+              ]
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "",
+                "Color": "#",
+                "EmsFullName": "",
+                "TranslationId": "GasHMeter"
+              },
+              "Items": [
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#646464",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_1",
+                    "TranslationId": "Messstelle 1"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#9ed8c6",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_2",
+                    "TranslationId": "Messstelle 2"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#fe8244",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Messstelle_3",
+                    "TranslationId": "Messstelle 3"
+                  },
+                  "Items": []
+                },
+                {
+                  "Data": {
+                    "Comment": "",
+                    "ReferenceDesignator": "",
+                    "Unit": "%",
+                    "Color": "#987c3c",
+                    "EmsFullName": "BGA.M1.Gemeinsam.VQ_B4101_GasHmeter_Mittelwert",
+                    "TranslationId": "Mittelwert"
+                  },
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Comment": "",
+      "NameTranslationId": "Sonstige",
+      "GroupItems": [
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Gemischtgas"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%",
+                "Color": "#008000",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_CH4_Messung",
+                "TranslationId": "CH4"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "ppm",
+                "Color": "#fe00fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_H2S_Messung",
+                "TranslationId": "H2S"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "BGA.M1.Gemeinsam.VQ_V5101_O2_Messung",
+                "ReferenceDesignator": "",
+                "Unit": "Vol.-%₁",
+                "Color": "#fe0000",
+                "EmsFullName": "",
+                "TranslationId": "O2"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Regelgas"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "mbar",
+                "Color": "#408080",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_Regelgasdruck",
+                "TranslationId": "Regelgasdruck"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "V5101",
+                "Unit": "mbar₁",
+                "Color": "#8000fe",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdruck",
+                "TranslationId": "Gasdruck Verdichter"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "%",
+                "Color": "#408080",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_Regelgasfuellstand",
+                "TranslationId": "Regelgasfüllstand"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "",
+                "Unit": "m³/h",
+                "Color": "#dc9816",
+                "EmsFullName": "BGA.M1.Gemeinsam.VQ_V5101_Gasdurchfluss",
+                "TranslationId": "Gasdurchfluss"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Pumpdrücke"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "A_P1604",
+                "Unit": "bar",
+                "Color": "#804000",
+                "EmsFullName": "BGA.M1.Anlage_A.VQ_A_P1604_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "B_P1604",
+                "Unit": "bar",
+                "Color": "#00fe00",
+                "EmsFullName": "BGA.M1.Anlage_B.VQ_B_P1604_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "C_P1604",
+                "Unit": "bar",
+                "Color": "#004000",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_P1604_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "D_P1604",
+                "Unit": "bar",
+                "Color": "#fe0080",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_P1604_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "C_P2202",
+                "Unit": "bar",
+                "Color": "#0080fe",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_P2202_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "D_P2202",
+                "Unit": "bar",
+                "Color": "#008080",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_P2202_Messwert_Druck",
+                "TranslationId": "Pumpe"
+              },
+              "Items": []
+            }
+          ]
+        },
+        {
+          "Data": {
+            "Comment": "",
+            "ReferenceDesignator": "",
+            "Unit": "",
+            "Color": "#",
+            "EmsFullName": "",
+            "TranslationId": "Waagen"
+          },
+          "Items": [
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "A_B1601",
+                "Unit": "kg",
+                "Color": "#804000",
+                "EmsFullName": "BGA.M1.Anlage_A.VQ_A_B1601_Messwert_Waage",
+                "TranslationId": "Istwert"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "B_B1601",
+                "Unit": "kg",
+                "Color": "#804000",
+                "EmsFullName": "BGA.M1.Anlage_B.VQ_B_B1601_Messwert_Waage",
+                "TranslationId": "Istwert"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "C_B1601",
+                "Unit": "kg",
+                "Color": "#e6a880",
+                "EmsFullName": "BGA.M1.Anlage_C.VQ_C_B1601_Messwert_Waage",
+                "TranslationId": "Istwert"
+              },
+              "Items": []
+            },
+            {
+              "Data": {
+                "Comment": "",
+                "ReferenceDesignator": "D_B1601",
+                "Unit": "kg",
+                "Color": "#f24c20",
+                "EmsFullName": "BGA.M1.Anlage_D.VQ_D_B1601_Messwert_Waage",
+                "TranslationId": "Istwert"
+              },
+              "Items": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

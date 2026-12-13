@@ -1,0 +1,22 @@
+[
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_0",
+    "Translation": "Leitwarte"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_0",
+    "Translation": "Control Center"
+  },
+  {
+    "LanguageIsoCode": "de-DE",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGA M1"
+  },
+  {
+    "LanguageIsoCode": "en-US",
+    "TranslationId": "TRANS_PLANT_1",
+    "Translation": "BGP M1"
+  }
+ ]

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Einstellungen{% endblock %}
+
+{% block content %}
+<h1>Willkommen in den Einstellungen!</h1>
+<p>Hier kannst du die Einstellungen deiner Anwendung anpassen.</p>
+
+<!-- Karussell   -->
+<h2>Interaktives Karussell</h2>
+<div id="carouselExample" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    {% for element in data['elements'] %}
+      <div class="carousel-item {% if loop.index == 1 %}active{% endif %}">
+        {% if element['type'] == 'chart' %}
+          <h3>{{ element['title'] }}</h3>
+          <img src="data:image/png;base64,{{ chart_base64 }}" class="d-block w-100" alt="Chart">
+        {% elif element['type'] == 'image' %}
+          <h3>{{ element['title'] }}</h3>
+          <img src="{{ element['src'] }}" class="d-block w-100" alt="{{ element['title'] }}">
+        {% elif element['type'] == 'text' %}
+          <h3>Textinhalt</h3>
+          <div style="max-height: 200px; overflow-y: scroll;">
+            <p>{{ element['content'] }}</p>
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+  <a class="carousel-control-prev" href="#carouselExample" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="sr-only">Zurück</span>
+  </a>
+  <a class="carousel-control-next" href="#carouselExample" role="button" data-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="sr-only">Weiter</span>
+  </a>
+</div>
+{% endblock %}
