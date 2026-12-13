@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <title>Metadata Editor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="navbar-left">
+            <a href="#">Home</a>
+        </div>
+        <div class="navbar-center"></div>
+        <div class="navbar-right">
+            <!-- Platzhalter -->
+        </div>
+    </nav>
+
+    <main>
+        {% block body %}{% endblock %}
+    </main>
+
+    <script src="{{ url_for('static', filename='editor.js') }}"></script>
+</body>
+</html>

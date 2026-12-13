@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metadata Editor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="navbar-left">
+            <a href="{{ url_for('index') }}">📋 Übersicht</a>
+            <a href="{{ url_for('export') }}">💾 Save in JSON</a>
+            <span>🔢 
+                {% if table_info %}
+                    {{ table_info.connectors.count }} Connectors | {{ table_info.items.count }} Items
+                {% else %}
+                    Connectors & Items
+                {% endif %}
+            </span>
+        </div>
+        <div class="navbar-right">
+            {% if not edit_mode %}
+                <!-- Nur auf Listen-Seiten: Tabs + Suche -->
+                <a href="?type=connectors" class="{% if entity_type == 'connectors' %}tab-active{% else %}tab-link{% endif %}">Connectors</a>
+                <a href="?type=items" class="{% if entity_type == 'items' %}tab-active{% else %}tab-link{% endif %}">Items</a>
+                <form method="GET" style="display: inline;">
+                    <input type="hidden" name="type" value="{{ entity_type|default('connectors') }}">
+                    <input type="search" name="search" value="{{ search_term or '' }}" placeholder="Suche...">
+                    <select name="page_size">
+                        {% for size in page_sizes %}
+                        <option value="{{ size }}" {% if size == page_size %}selected{% endif %}>{{ size }}</option>
+                        {% endfor %}
+                    </select>
+                    <button>🔍</button>
+                </form>
+            {% endif %}
+        </div>
+    </nav>
+
+    <main>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        {% if edit_mode %}
+            <!-- EDIT FORMULAIRE -->
+            {% if edit_mode == "connector" %}
+                <h1>🔧 Connector bearbeiten: {{ edit_connector[1] }}</h1>
+                <form method="POST" class="edit-form">
+                    <input type="hidden" name="id" value="{{ edit_connector[0] }}">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name:</label>
+                            <input type="text" name="name" value="{{ edit_connector[1] }}" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Adapter:</label>
+                            <input type="text" name="adapter_type_name" value="{{ edit_connector[2] }}">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label>Enabled:</label>
+                        <input type="checkbox" name="is_enabled" {% if edit_connector[3] %}checked{% endif %}>
+                        <label>Read Only:</label>
+                        <input type="checkbox" name="is_readonly" {% if edit_connector[4] %}checked{% endif %}>
+                    </div>
+                    <div class="form-group">
+                        <label>Description:</label>
+                        <textarea name="description">{{ edit_connector[5] }}</textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Polling (ms):</label>
+                        <input type="number" name="polling_interval_ms" value="{{ edit_connector[6] }}">
+                    </div>
+                    <div class="form-group">
+                        <label>Configuration:</label>
+                        <textarea name="configuration" rows="6">{{ edit_connector[7] }}</textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <a href="{{ url_for('index') }}" class="btn-cancel">❌ Abbrechen</a>
+                </form>
+            {% elif edit_mode == "item" %}
+                <h1>🔧 Item bearbeiten: {{ edit_item[2][:50] }}...</h1>
+                <form method="POST" class="edit-form">
+                    <input type="hidden" name="id" value="{{ edit_item[0] }}">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Connector ID:</label>
+                            <input type="text" name="connector_id" value="{{ edit_item[1] }}" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Data Type:</label>
+                            <input type="text" name="data_type_name" value="{{ edit_item[3] }}">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Name:</label>
+                        <input type="text" name="full_name" value="{{ edit_item[2] }}" style="width: 100%;">
+                    </div>
+                    <div class="form-group">
+                        <label>Description:</label>
+                        <textarea name="description">{{ edit_item[5] }}</textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Configuration:</label>
+                        <textarea name="configuration" rows="6">{{ edit_item[4] }}</textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <a href="{{ url_for('index') }}" class="btn-cancel">❌ Abbrechen</a>
+                </form>
+            {% endif %}
+        {% else %}
+            <!-- LIST VIEW MIT ENDLESS SCROLL -->
+            <div class="table-container">
+                <h1>📊 {{ "Connectors" if entity_type == "connectors" else "Items" }}</h1>
+                <div class="stats">
+                    {{ total_items }} Einträge{% if search_term %} (Suche: "{{ search_term }}"){% endif %}
+                </div>
+                
+                <div id="table-loading" class="loading" style="display: none;">⏳ Laden...</div>
+                <table id="data-table">
+                    <thead id="table-head"></thead>
+                    <tbody id="table-body"></tbody>
+                </table>
+                <div id="table-end" class="loading">🏁 Ende erreicht</div>
+            </div>
+        {% endif %}
+
+        {% if not edit_mode %}
+        <script>
+        let currentPage = 1, isLoading = false, hasMore = true, allData = [];
+        let entityType = "{{ entity_type or '' }}";
+        let searchTerm = "{{ search_term|default('') }}";
+        let pageSize = "{{ page_size|default(50)|int }}";
+
+        async function loadData(page = 1, append = false) {
+            if (isLoading) return;
+            console.log(`📥 Lade Seite ${page} (${append ? 'ANHÄNGEN' : 'NEU'})`);
+            
+            isLoading = true;
+            const loadingEl = document.getElementById('table-loading');
+            if (loadingEl) loadingEl.style.display = 'block';
+            
+            const url = `/api/data/${entityType}?page=${page}&size=${pageSize}&search=${encodeURIComponent(searchTerm)}`;
+            
+            try {
+                const response = await fetch(url);
+                const result = await response.json();
+                console.log('✅ Antwort:', result);
+                
+                if (append) {
+                    allData = allData.concat(result.data);
+                } else {
+                    allData = result.data;
+                    currentPage = 1;  // Reset nur bei neuem Laden
+                }
+                
+                renderTable(allData);
+                hasMore = result.has_more;
+                if (!append) {
+                    currentPage = 2;  // Nach erster Seite
+                } else {
+                    currentPage++;     // Nächste Seite
+                }
+                console.log(`📊 Status: page=${currentPage}, hasMore=${hasMore}, rows=${allData.length}`);
+
+                
+            } catch (e) {
+                console.error('❌ Fehler:', e);
+            } finally {
+                isLoading = false;
+                if (loadingEl) loadingEl.style.display = 'none';
+            }
+        }
+
+        function renderTable(data) {
+            const thead = document.getElementById('table-head');
+            const tbody = document.getElementById('table-body');
+            
+            if (entityType === 'connectors') {
+                thead.innerHTML = '<tr><th>ID</th><th>Name</th><th>Adapter</th><th>Status</th><th>Poll</th><th>Aktion</th></tr>';
+            } else {
+                thead.innerHTML = '<tr><th>ID</th><th>Conn.ID</th><th>Full Name</th><th>Type</th><th>Aktion</th></tr>';
+            }
+            
+            tbody.innerHTML = data.map(row => 
+                entityType === 'connectors' ? 
+                `<tr><td>${row[0]?.slice(0,8)}...</td><td>${row[1] || ''}</td><td>${row[2] || ''}</td>
+                <td><span class="${row[3] ? 'status-on' : 'status-off'}">${row[3] ? '✅' : '❌'}</span>${row[4] ? ' 🔒' : ''}</td>
+                <td>${row[6] || 0}</td><td><a href="/edit/connector/${row[0]}" class="btn-edit">✏️</a></td></tr>` :
+                `<tr><td>${row[0]?.slice(0,8)}...</td><td>${row[1]?.slice(0,8)}...</td>
+                <td>${row[2]?.slice(0,60)}...</td><td>${row[3] || ''}</td>
+                <td><a href="/edit/item/${row[0]}" class="btn-edit">✏️</a></td></tr>`
+            ).join('');
+        }
+
+        // 🔥 VERBESSERTER SCROLL-TRIGGER (ersetzt Zeile ~145)
+        let scrollTimeout;
+        window.addEventListener('scroll', () => {
+            clearTimeout(scrollTimeout);
+            scrollTimeout = setTimeout(() => {  // Debounce
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                const windowHeight = window.innerHeight;
+                const docHeight = document.documentElement.scrollHeight;
+                
+                console.log(`📏 Scroll: ${scrollTop}/${windowHeight}/${docHeight}`); // DEBUG
+                
+                if (scrollTop + windowHeight >= docHeight - 800 && hasMore && !isLoading) {
+                    console.log('🎯 SCROLL TRIGGER! → Seite', currentPage);
+                    loadData(currentPage, true);
+                }
+            }, 100);
+        }, { passive: true });
+
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadData(1, false);
+            
+            // Form-Reset
+            const form = document.querySelector('form');
+            if (form) {
+                // ✅ NEUES (aktualisiert ALLE Variablen)
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const formData = new FormData(e.target);
+                    
+                    // 🔥 ALLE Variablen neu setzen
+                    const newSearch = formData.get('search') || '';
+                    const newPageSize = parseInt(formData.get('page_size') || 50);
+                    
+                    // Globale Variablen aktualisieren
+                    searchTerm = newSearch;
+                    pageSize = newPageSize;
+                    currentPage = 1;
+                    allData = [];
+                    hasMore = true;
+                    
+                    console.log(`🔄 Reset: search="${newSearch}", size=${newPageSize}`);
+                    
+                    // Tabelle neu laden mit neuen Parametern
+                    loadData(1, false);
+                });
+            }
+        });
+        </script>
+        {% endif %}
+
+    </body>
+</html>

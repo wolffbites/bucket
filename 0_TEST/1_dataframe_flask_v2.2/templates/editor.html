@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metadata Editor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="navbar-left">
+            <a href="{{ url_for('index') }}">📋 Übersicht</a>
+            <span>🔢 
+                {% if table_info %}
+                    {{ table_info.connectors.count }} Connectors | {{ table_info.items.count }} Items
+                {% else %}
+                    Connectors & Items
+                {% endif %}
+            </span>
+        </div>
+        <div class="navbar-right">
+            {% if not edit_mode %}
+                <a href="?type=connectors" class="{% if entity_type == 'connectors' %}tab-active{% else %}tab-link{% endif %}">Connectors</a>
+                <a href="?type=items" class="{% if entity_type == 'items' %}tab-active{% else %}tab-link{% endif %}">Items</a>
+                <form id="search-form" method="GET" style="display: inline;">
+                    <input type="hidden" name="type" value="{{ entity_type|default('connectors') }}">
+                    <input type="search" name="search" value="{{ search_term or '' }}" placeholder="Suche...">
+                    <button>🔍</button>
+                </form>
+            {% endif %}
+        </div>
+    </nav>
+
+    <main>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash {{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        {% if edit_mode %}
+            {# serverseitiges Edit-Formular bleibt für direkte Links bestehen #}
+            {% if edit_mode == "connector" %}
+                <h1>🔧 Connector bearbeiten: {{ edit_connector[1] }}</h1>
+                <form method="POST" class="edit-form">
+                    <input type="hidden" name="id" value="{{ edit_connector[0] }}">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name:</label>
+                            <input type="text" name="name" value="{{ edit_connector[1] }}" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Adapter:</label>
+                            <input type="text" name="adapter_type_name" value="{{ edit_connector[2] }}">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label>Enabled:</label>
+                        <input type="checkbox" name="is_enabled" {% if edit_connector[3] %}checked{% endif %}>
+                        <label>Read Only:</label>
+                        <input type="checkbox" name="is_readonly" {% if edit_connector[4] %}checked{% endif %}>
+                    </div>
+                    <div class="form-group">
+                        <label>Description:</label>
+                        <textarea name="description">{{ edit_connector[5] }}</textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Polling (ms):</label>
+                        <input type="number" name="polling_interval_ms" value="{{ edit_connector[6] }}">
+                    </div>
+                    <div class="form-group">
+                        <label>Configuration:</label>
+                        <textarea name="configuration" rows="6">{{ edit_connector[7] }}</textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <a href="{{ url_for('index') }}" class="btn-cancel">❌ Abbrechen</a>
+                </form>
+            {% elif edit_mode == "item" %}
+                <h1>🔧 Item bearbeiten: {{ edit_item[2][:50] }}...</h1>
+                <form method="POST" class="edit-form">
+                    <input type="hidden" name="id" value="{{ edit_item[0] }}">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Connector ID:</label>
+                            <input type="text" name="connector_id" value="{{ edit_item[1] }}" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Data Type:</label>
+                            <input type="text" name="data_type_name" value="{{ edit_item[3] }}">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Name:</label>
+                        <input type="text" name="full_name" value="{{ edit_item[2] }}" style="width: 100%;">
+                    </div>
+                    <div class="form-group">
+                        <label>Description:</label>
+                        <textarea name="description">{{ edit_item[5] }}</textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Configuration:</label>
+                        <textarea name="configuration" rows="6">{{ edit_item[4] }}</textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <a href="{{ url_for('index') }}" class="btn-cancel">❌ Abbrechen</a>
+                </form>
+            {% endif %}
+        {% else %}
+            <div class="table-container">
+                <div class="table-header-section">
+                    <h1>📊 {{ "Connectors" if entity_type == "connectors" else "Items" }}</h1>
+                    <div class="stats">
+                        {{ total_items }} Einträge{% if search_term %} (Suche: "{{ search_term }}"){% endif %}
+                    </div>
+                </div>
+                
+                <div class="table-scroll-container">
+                    <div id="table-loading" class="loading" style="display: none;">⏳ Laden...</div>
+                    <table id="data-table">
+                        <thead id="table-head"></thead>
+                        <tbody id="pinned-tbody"></tbody>
+                        <tbody id="scroll-tbody"></tbody>
+                    </table>
+                    <div id="table-end" class="loading">🏁 Ende erreicht</div>
+                </div>
+            </div>
+
+            <!-- Info-Modal (Details als JSON) -->
+            <div id="info-modal" class="modal">
+              <div class="modal-content">
+                <span id="modal-close" class="modal-close">&times;</span>
+                <h2 id="modal-title">Details</h2>
+                <pre id="modal-body"></pre>
+              </div>
+            </div>
+
+            <!-- Edit-Modal (BEIDE Formulare mit disabled, nur eines wird enabled) -->
+            <div id="edit-modal" class="modal" tabindex="-1">
+              <div class="modal-content">
+                <span id="edit-modal-close" class="modal-close">&times;</span>
+                <h2 id="edit-modal-title">Bearbeiten</h2>
+                
+                <!-- Connector Formular (standardmäßig disabled) -->
+                <form id="edit-connector-form" method="POST" style="display: none;">
+                    <input type="hidden" name="id" id="edit-connector-id">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-connector-name">Name:</label>
+                            <input type="text" name="name" id="edit-connector-name" required disabled>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-connector-adapter">Adapter:</label>
+                            <input type="text" name="adapter_type_name" id="edit-connector-adapter" disabled>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label for="edit-connector-enabled">Enabled:</label>
+                        <input type="checkbox" name="is_enabled" id="edit-connector-enabled" disabled>
+                        <label for="edit-connector-readonly">Read Only:</label>
+                        <input type="checkbox" name="is_readonly" id="edit-connector-readonly" disabled>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-connector-description">Description:</label>
+                        <textarea name="description" id="edit-connector-description" disabled></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-connector-polling">Polling (ms):</label>
+                        <input type="number" name="polling_interval_ms" id="edit-connector-polling" disabled>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-connector-configuration">Configuration:</label>
+                        <textarea name="configuration" id="edit-connector-configuration" rows="6" disabled></textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <button type="button" class="btn-cancel">❌ Abbrechen</button>
+                </form>
+
+                <!-- Item Formular (standardmäßig disabled) -->
+                <form id="edit-item-form" method="POST" style="display: none;">
+                    <input type="hidden" name="id" id="edit-item-id">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-item-connector-id">Connector ID:</label>
+                            <input type="text" name="connector_id" id="edit-item-connector-id" required disabled>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-item-data-type">Data Type:</label>
+                            <input type="text" name="data_type_name" id="edit-item-data-type" disabled>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-item-full-name">Full Name:</label>
+                        <input type="text" name="full_name" id="edit-item-full-name" style="width: 100%;" disabled>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-item-description">Description:</label>
+                        <textarea name="description" id="edit-item-description" disabled></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="edit-item-configuration">Configuration:</label>
+                        <textarea name="configuration" id="edit-item-configuration" rows="6" disabled></textarea>
+                    </div>
+                    <button type="submit">💾 Speichern</button>
+                    <button type="button" class="btn-cancel">❌ Abbrechen</button>
+                </form>
+              </div>
+            </div>
+        {% endif %}
+    </main>
+
+    {% if not edit_mode %}
+    <script>
+        window.APP_CONFIG = {
+            entityType: "{{ entity_type or '' }}",
+            searchTerm: "{{ search_term|default('') }}"
+        };
+    </script>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+    <script src="{{ url_for('static', filename='table-features.js') }}"></script>
+    {% endif %}
+</body>
+</html>

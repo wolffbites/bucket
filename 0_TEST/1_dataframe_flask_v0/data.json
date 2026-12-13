@@ -1,0 +1,46 @@
+{
+  "ConnectorMetadataEntity": [
+    {
+      "Id": "2dabddac-e8f6-4916-bb1f-6b9bbae15c9c",
+      "Name": "asdf",
+      "AdapterTypeName": "InMemory",
+      "IsEnabled": true,
+      "IsReadOnly": false,
+      "Description": "",
+      "PollingIntervalMilliseconds": 0,
+      "Configuration": "",
+      "MetadataChangedTimeUtc": "2024-06-26T12:22:49.0777899Z"
+    },
+    {
+      "Id": "393aa5ec-091a-4d33-8022-1677c6cc6d4d",
+      "Name": "Spinne_Siemens_SPS",
+      "AdapterTypeName": "OpcUA",
+      "IsEnabled": false,
+      "IsReadOnly": false,
+      "Description": "",
+      "PollingIntervalMilliseconds": 100,
+      "Configuration": "{\"Url\":\"opc.tcp://172.30.231.126:5938\",\"Username\":\"\",\"Password\":\"\",\"PublishingInterval\":500,\"SamplingInterval\":500,\"SamplingQueueSize\":10,\"DiscardOldest\":true,\"TotalQueueSize\":10000}",
+      "MetadataChangedTimeUtc": "2024-06-26T12:25:59.2047368Z"
+    }
+  ],
+  "ItemMetadataEntity": [
+    {
+      "Id": "c3ef8c4c-054f-4686-a2e3-c64a8d18bb5d",
+      "ConnectorId": "393aa5ec-091a-4d33-8022-1677c6cc6d4d",
+      "FullName": "Spinne_Siemens_SPS.DB_Daten_FLOTECH_Linie_E.kWhPerM3.LowTrip",
+      "DataTypeName": "Int64 dasf",
+      "Configuration": "{\"NodeId\":\"ns=3;s=\\u0022DB_Daten_FLOTECH_Linie_E\\u0022.\\u0022kWhPerM3\\u0022.\\u0022LowTrip\\u0022\"}",
+      "Description": "",
+      "MetadataChangedTimeUtc": "2024-06-26T16:07:52.4343548Z"
+    },
+    {
+      "Id": "f2d6b903-08f8-4dd8-ba2b-0cacc91ff269",
+      "ConnectorId": "393aa5ec-091a-4d33-8022-1677c6cc6d4d",
+      "FullName": "Spinne_Siemens_SPS.DB_Daten_FLOTECH_Linie_E.kWhPerM3.LowAlarm",
+      "DataTypeName": "Double",
+      "Configuration": "{\"NodeId\":\"ns=3;s=\\u0022DB_Daten_FLOTECH_Linie_E\\u0022.\\u0022kWhPerM3\\u0022.\\u0022LowAlarm\\u0022\"}",
+      "Description": "Not used",
+      "MetadataChangedTimeUtc": "2024-06-26T16:07:52.4343548Z"
+    }
+  ]
+}

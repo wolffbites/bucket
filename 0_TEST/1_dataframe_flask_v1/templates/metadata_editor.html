@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h1>Connector- und Item-Metadaten</h1>
+
+<form method="POST" action="{{ url_for('save_metadata') }}">
+    <h2>Connectoren</h2>
+    <table class="editable-table">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>AdapterTypeName</th>
+            <th>IsEnabled</th>
+            <th>IsReadOnly</th>
+            <th>Description</th>
+            <th>PollingIntervalMilliseconds</th>
+            <th>Configuration</th>
+            <th>MetadataChangedTimeUtc</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for c in connectors %}
+            {# wir nutzen den Index im Array als Schlüssel #}
+            <tr>
+                <td>
+                    {{ c.Id }}
+                    <input type="hidden" name="connectors[{{ loop.index0 }}][Id]" value="{{ c.Id }}">
+                </td>
+                <td>
+                    <input type="text" name="connectors[{{ loop.index0 }}][Name]" value="{{ c.Name }}">
+                </td>
+                <td>
+                    <input type="text" name="connectors[{{ loop.index0 }}][AdapterTypeName]" value="{{ c.AdapterTypeName }}">
+                </td>
+                <td>
+                    <input type="checkbox" name="connectors[{{ loop.index0 }}][IsEnabled]" value="true"
+                           {% if c.IsEnabled %}checked{% endif %}>
+                </td>
+                <td>
+                    <input type="checkbox" name="connectors[{{ loop.index0 }}][IsReadOnly]" value="true"
+                           {% if c.IsReadOnly %}checked{% endif %}>
+                </td>
+                <td>
+                    <input type="text" name="connectors[{{ loop.index0 }}][Description]" value="{{ c.Description }}">
+                </td>
+                <td>
+                    <input type="number" name="connectors[{{ loop.index0 }}][PollingIntervalMilliseconds]"
+                           value="{{ c.PollingIntervalMilliseconds }}">
+                </td>
+                <td>
+                    <textarea name="connectors[{{ loop.index0 }}][Configuration]" rows="2">{{ c.Configuration }}</textarea>
+                </td>
+                <td>
+                    {{ c.MetadataChangedTimeUtc }}
+                    <input type="hidden" name="connectors[{{ loop.index0 }}][MetadataChangedTimeUtc]"
+                           value="{{ c.MetadataChangedTimeUtc }}">
+                </td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <h2>Items</h2>
+    <table class="editable-table">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>ConnectorId</th>
+            <th>FullName</th>
+            <th>DataTypeName</th>
+            <th>Configuration</th>
+            <th>Description</th>
+            <th>MetadataChangedTimeUtc</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for i in items %}
+            <tr>
+                <td>
+                    {{ i.Id }}
+                    <input type="hidden" name="items[{{ loop.index0 }}][Id]" value="{{ i.Id }}">
+                </td>
+                <td>
+                    <input type="text" name="items[{{ loop.index0 }}][ConnectorId]" value="{{ i.ConnectorId }}">
+                </td>
+                <td>
+                    <input type="text" name="items[{{ loop.index0 }}][FullName]" value="{{ i.FullName }}">
+                </td>
+                <td>
+                    <input type="text" name="items[{{ loop.index0 }}][DataTypeName]" value="{{ i.DataTypeName }}">
+                </td>
+                <td>
+                    <textarea name="items[{{ loop.index0 }}][Configuration]" rows="2">{{ i.Configuration }}</textarea>
+                </td>
+                <td>
+                    <input type="text" name="items[{{ loop.index0 }}][Description]" value="{{ i.Description }}">
+                </td>
+                <td>
+                    {{ i.MetadataChangedTimeUtc }}
+                    <input type="hidden" name="items[{{ loop.index0 }}][MetadataChangedTimeUtc]"
+                           value="{{ i.MetadataChangedTimeUtc }}">
+                </td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <div style="margin-top: 1rem;">
+        <button type="submit">Änderungen speichern</button>
+    </div>
+</form>
+{% endblock %}

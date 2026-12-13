@@ -1,0 +1,18 @@
+[
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCS_NotAus_Draussen",
+    "LevelTranslationId": "TRANS_ERROR_MESSAGE_LEVEL_CRITICAL",
+    "MessageTranslationId": "",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Sicherheitsschaltgerät",
+    "Bereich": "Draußen"
+  },
+  {
+    "EmsTrigger": "BGA.M1.Gemeinsam.PCS_NotAus_Gasverwertung",
+    "LevelTranslationId": "TRANS_ERROR_MESSAGE_LEVEL_CRITICAL",
+    "MessageTranslationId": "",
+    "ReferenceDesignator": "",
+    "EquipmentTranslationId": "Sicherheitsschaltgerät",
+    "Bereich": "Gasverarbeitung"
+  }
+]

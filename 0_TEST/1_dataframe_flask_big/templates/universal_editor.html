@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔮 Universal JSON Editor</title>
+    <style>
+        /* Dein bestehender CSS-Code hier + Ergänzungen */
+        body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 20px; background: #f8fafc; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .json-selector { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .file-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin-top: 15px; }
+        .file-item { border: 2px dashed #e2e8f0; padding: 15px; border-radius: 8px; cursor: pointer; transition: all 0.2s; }
+        .file-item:hover { border-color: #3b82f6; background: #eff6ff; }
+        .file-active { border-color: #10b981; background: #ecfdf5; }
+        .editor-section { background: white; padding: 24px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .json-tree { font-family: monospace; background: #1e293b; color: #e2e8f0; padding: 15px; border-radius: 8px; max-height: 400px; overflow: auto; }
+        .dynamic-form { display: grid; gap: 15px; }
+        .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+        .form-group { display: flex; flex-direction: column; }
+        .form-group label { font-weight: 600; margin-bottom: 5px; color: #374151; }
+        .form-group input, .form-group textarea, .form-group select { padding: 10px; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 14px; }
+        .form-group textarea { min-height: 80px; resize: vertical; font-family: monospace; }
+        .btn { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .btn-primary { background: #3b82f6; color: white; }
+        .btn-success { background: #10b981; color: white; }
+        .btn-danger { background: #ef4444; color: white; }
+        .btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background: #f8fafc; font-weight: 600; }
+        .json-path { font-size: 12px; color: #6b7280; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔮 Universal JSON Editor</h1>
+        
+        <div class="json-selector">
+            <h3>📁 JSON-Datei auswählen</h3>
+            <div class="file-grid" id="fileGrid">
+                <!-- Dynamisch gefüllt -->
+            </div>
+        </div>
+
+        <div id="editorSection" class="editor-section" style="display: none;">
+            <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+                <button class="btn btn-primary" onclick="loadJsonData()">🔄 Neuladen</button>
+                <button class="btn btn-success" onclick="saveJsonData()">💾 Speichern</button>
+                <button class="btn btn-danger" onclick="addNewEntry()">➕ Neuer Eintrag</button>
+            </div>
+            
+            <!-- JSON-Struktur-Vorschau -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div>
+                    <h4>📊 Daten-Tabelle</h4>
+                    <table id="dataTable"><tbody></tbody></table>
+                </div>
+                <div>
+                    <h4>🔍 Struktur-Vorschau</h4>
+                    <pre id="jsonPreview" class="json-tree">JSON wird hier geladen...</pre>
+                </div>
+            </div>
+            
+            <!-- Dynamisches Edit-Formular -->
+            <div id="editFormContainer" style="margin-top: 30px;"></div>
+        </div>
+    </div>
+
+    <script>
+        // 🔥 Dynamischer JSON Editor
+        let currentJsonData = null;
+        let currentJsonPath = [];
+        let availableFiles = [
+            { name: 'Connectors', path: '/api/json/connectors' },
+            { name: 'Items', path: '/api/json/items' },
+            // Weitere JSON-Dateien hier hinzufügen
+        ];
+
+        // 1. Dateien anzeigen
+        function initFileSelector() {
+            const grid = document.getElementById('fileGrid');
+            grid.innerHTML = availableFiles.map((file, i) => 
+                `<div class="file-item ${i===0 ? 'file-active' : ''}" onclick="loadFile('${file.path}', '${file.name}')">
+                    📄 ${file.name}
+                </div>`
+            ).join('');
+            loadFile(availableFiles[0].path, availableFiles[0].name);
+        }
+
+        // 2. JSON laden
+        async function loadFile(path, name) {
+            document.getElementById('fileGrid').querySelectorAll('.file-item').forEach(el => el.classList.remove('file-active'));
+            event?.target.classList.add('file-active');
+            
+            try {
+                const response = await fetch(path);
+                currentJsonData = await response.json();
+                currentJsonPath = [];
+                renderData();
+            } catch(e) {
+                alert('❌ Fehler beim Laden: ' + e.message);
+            }
+        }
+
+        // 3. Daten rendern (rekursiv für verschachtelte Strukturen)
+        function renderData(data = currentJsonData, path = []) {
+            if (!data || typeof data !== 'object') return;
+
+            const table = document.getElementById('dataTable');
+            const tbody = table.querySelector('tbody');
+            
+            if (Array.isArray(data)) {
+                // Array → Tabelle
+                tbody.innerHTML = data.map((item, i) => {
+                    const keys = Object.keys(item || {});
+                    const rowValues = keys.map(key => 
+                        typeof item[key] === 'object' ? '🔸 Objekt' : 
+                        item[key]?.toString().slice(0, 50) + (item[key]?.toString().length > 50 ? '...' : '')
+                    );
+                    return `<tr onclick="editEntry(${i})">
+                        <td>${i+1}</td>
+                        ${rowValues.map(v => `<td title="${v}">${v}</td>`).join('')}
+                        <td><button class="btn" onclick="editEntry(${i}, event)">✏️</button></td>
+                    </tr>`;
+                }).join('');
+                
+                document.getElementById('jsonPreview').textContent = JSON.stringify(data.slice(0,3), null, 2);
+            } else {
+                // Objekt → Key-Value-Tabelle
+                tbody.innerHTML = Object.entries(data).map(([key, value], i) => 
+                    `<tr onclick="navigateTo('${key}')">
+                        <td>${key}</td>
+                        <td>${typeof value === 'object' ? '🔸 ' + JSON.stringify(value).slice(0,50) + '...' : value}</td>
+                        <td><button class="btn" onclick="editKeyValue('${key}', ${i}, event)">✏️</button></td>
+                    </tr>`
+                ).join('');
+                
+                document.getElementById('jsonPreview').textContent = JSON.stringify(data, null, 2);
+            }
+        }
+
+        // 4. Navigation in verschachtelte Strukturen
+        function navigateTo(key) {
+            currentJsonPath.push(key);
+            const newData = getNestedData(currentJsonData, currentJsonPath);
+            renderData(newData, currentJsonPath);
+        }
+
+        function getNestedData(data, path) {
+            return path.reduce((obj, key) => obj?.[key], data);
+        }
+
+        // 5. 🔥 DYNAMISCHES FORMULAR generieren
+        function editEntry(index) {
+            const item = Array.isArray(currentJsonData) ? currentJsonData[index] : {};
+            const formHtml = Object.entries(item).map(([key, value]) => 
+                `<div class="form-group">
+                    <label>${key}</label>
+                    <input name="${key}" value="${value || ''}" />
+                </div>`
+            ).join('');
+            
+            document.getElementById('editFormContainer').innerHTML = `
+                <h4>📝 ${Array.isArray(currentJsonData) ? `Eintrag ${index+1}` : 'Bearbeiten'}</h4>
+                <div class="dynamic-form">${formHtml}</div>
+                <div style="margin-top: 20px;">
+                    <button class="btn btn-success" onclick="saveEntry(${index})">💾 Speichern</button>
+                    <button class="btn" onclick="cancelEdit()">❌ Abbrechen</button>
+                </div>
+            `;
+        }
+
+        // 6. Speichern
+        function saveEntry(index) {
+            const form = document.getElementById('editFormContainer');
+            const inputs = form.querySelectorAll('input[name]');
+            const newData = {};
+            
+            inputs.forEach(input => {
+                newData[input.name] = input.value;
+            });
+            
+            if (Array.isArray(currentJsonData)) {
+                currentJsonData[index] = newData;
+            }
+            
+            renderData();
+            cancelEdit();
+        }
+
+        function cancelEdit() {
+            document.getElementById('editFormContainer').innerHTML = '';
+        }
+
+        // 7. JSON speichern
+        async function saveJsonData() {
+            const response = await fetch('/api/json/save', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ data: currentJsonData, path: currentJsonPath })
+            });
+            alert('✅ JSON gespeichert!');
+        }
+
+        // 8. Initialisierung
+        document.addEventListener('DOMContentLoaded', initFileSelector);
+    </script>
+</body>
+</html>

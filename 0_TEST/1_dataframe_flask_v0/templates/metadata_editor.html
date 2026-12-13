@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h1>Connector- und Item-Metadaten</h1>
+
+<div class="tabs">
+    <button class="tab-button active" data-target="#connectors">Connectoren</button>
+    <button class="tab-button" data-target="#items">Items</button>
+</div>
+
+<div id="connectors" class="tab-content active">
+    <table class="editable-table">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>AdapterTypeName</th>
+            <th>IsEnabled</th>
+            <th>IsReadOnly</th>
+            <th>Description</th>
+            <th>PollingIntervalMilliseconds</th>
+            <th>Configuration</th>
+            <th>MetadataChangedTimeUtc</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for c in connectors %}
+            <tr data-entity-type="ConnectorMetadataEntity" data-id="{{ c.Id }}">
+                <td>{{ c.Id }}</td>
+                <td contenteditable="true" data-field="Name">{{ c.Name }}</td>
+                <td contenteditable="true" data-field="AdapterTypeName">{{ c.AdapterTypeName }}</td>
+                <td contenteditable="true" data-field="IsEnabled">{{ c.IsEnabled }}</td>
+                <td contenteditable="true" data-field="IsReadOnly">{{ c.IsReadOnly }}</td>
+                <td contenteditable="true" data-field="Description">{{ c.Description }}</td>
+                <td contenteditable="true" data-field="PollingIntervalMilliseconds">{{ c.PollingIntervalMilliseconds }}</td>
+                <td contenteditable="true" data-field="Configuration">{{ c.Configuration }}</td>
+                <td>{{ c.MetadataChangedTimeUtc }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<div id="items" class="tab-content">
+    <table class="editable-table">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>ConnectorId</th>
+            <th>FullName</th>
+            <th>DataTypeName</th>
+            <th>Configuration</th>
+            <th>Description</th>
+            <th>MetadataChangedTimeUtc</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for i in items %}
+            <tr data-entity-type="ItemMetadataEntity" data-id="{{ i.Id }}">
+                <td>{{ i.Id }}</td>
+                <td contenteditable="true" data-field="ConnectorId">{{ i.ConnectorId }}</td>
+                <td contenteditable="true" data-field="FullName">{{ i.FullName }}</td>
+                <td contenteditable="true" data-field="DataTypeName">{{ i.DataTypeName }}</td>
+                <td contenteditable="true" data-field="Configuration">{{ i.Configuration }}</td>
+                <td contenteditable="true" data-field="Description">{{ i.Description }}</td>
+                <td>{{ i.MetadataChangedTimeUtc }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<p class="hint">
+    Änderungen werden beim Verlassen der Zelle automatisch gespeichert (blur‑Event).
+</p>
+
+{% endblock %}
